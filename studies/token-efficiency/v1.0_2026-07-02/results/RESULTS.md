@@ -1,5 +1,15 @@
 # Token-Efficiency Benchmark — Final Results v1.0
 
+> **Correction notice (2026-07-27).** The interpretation and recommendations below
+> are superseded. Re-deriving
+> every claim at a uniform 95% confidence level found that dependency-aware compression
+> carries a small but statistically significant quality penalty (-0.20 on a 10-point scale,
+> 95% CI [-0.35, -0.06]), so "compression is free" overstates the result. That holds even
+> with Claude Sonnet 5 excluded, i.e. on the three tiers this slice itself measured
+> (-0.17 [-0.31, -0.03]). Insight remains statistically unaffected. **The measurements in
+> this slice are unchanged and still valid**; only their interpretation changed. See
+> [`../../CORRECTIONS.md`](../../CORRECTIONS.md).
+
 **Dataset version:** v1.0 · **Date:** 2026-07-02 · **Issue:** #533
 **Coverage:** 3 tiers (Opus 4.8, Sonnet 4.6, Haiku 4.5) × 4 arms (control/T2/T3/T1) × 4 companies × 3 seeds. Fully generated; **4-way Opus-judged AND 100% gpt-5.5 cross-judged**; intra-run coherence audited on all cells.
 

@@ -1,5 +1,15 @@
 # How Much Context Can You Compress Before Quality Breaks? — Token Efficiency Study (v1.0)
 
+> **Correction notice (2026-07-27).** The interpretation and recommendations below
+> are superseded. Re-deriving
+> every claim at a uniform 95% confidence level found that dependency-aware compression
+> carries a small but statistically significant quality penalty (-0.20 on a 10-point scale,
+> 95% CI [-0.35, -0.06]), so "compression is free" overstates the result. That holds even
+> with Claude Sonnet 5 excluded, i.e. on the three tiers this slice itself measured
+> (-0.17 [-0.31, -0.03]). Insight remains statistically unaffected. **The measurements in
+> this slice are unchanged and still valid**; only their interpretation changed. See
+> [`../../CORRECTIONS.md`](../../CORRECTIONS.md).
+
 **Study #533. Dataset v1.0. Written 2026-07-02.** Companion: `TokenEfficiency_Results_v1.0_2026-07-02.md` (numbers sheet), `full_aggregate.py` (aggregator), `TokenEfficiency_Study_2026-06-19/PROTOCOL.md` (pre-registration).
 
 ---

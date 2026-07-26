@@ -33,6 +33,22 @@ Future slices append as siblings (e.g. `v1.1_<date>_sonnet-5/`); the Sonnet 4.6 
 
 Full rules: [`methodology/STANDARDS.md`](methodology/STANDARDS.md).
 
+## Run one of these analyses yourself
+
+Every figure in this repo came from the same 18-module analysis you can run on any company
+or product idea. **[SeanPropApp](https://seanpropapp.com)** is bring-your-own-key: you
+connect your own Anthropic or OpenAI key (or run it on a Claude subscription through the
+local CLI bridge), you pay your provider directly, and the app never sees your analysis
+content.
+
+- **[Run an analysis](https://seanpropapp.com)**
+- **[Read the methodology](https://seanpropapp.com/methodology)** the 18 modules follow
+- **[Benchmark narratives](https://seanpropapp.com/benchmark)** built on this data
+
+If you are checking our numbers rather than running the app, start at
+[`INDEX.json`](INDEX.json) and read each study's `CORRECTIONS.md` before quoting a
+headline.
+
 ## License
 
 Data is published for transparency and citation. See the app's [methodology](https://seanpropapp.com/methodology) for how the analyses are produced.

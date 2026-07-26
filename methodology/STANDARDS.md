@@ -21,3 +21,22 @@ State the tested scope explicitly and do not over-generalise (models, companies,
 ## 5. Publication integrity
 
 Publish only what a user can reproduce today with the stated inputs. Results are point-in-time snapshots; every number carries its experiment date and model versions. Be factual over promotional.
+
+## Corrections
+
+Published interpretations sometimes turn out to be wrong. When that happens:
+
+1. **Data files are never rewritten.** A slice is a point-in-time snapshot, and silently
+   editing one destroys the time series this corpus exists to provide.
+2. **The correction is recorded in the study's `CORRECTIONS.md`**, stating what was
+   published, what is now established, and why the two differ.
+3. **The affected slice gets a correction notice at the top** of its narrative files,
+   linking to that record. A reader who lands directly on an old file must not read a
+   superseded claim as current.
+4. **Headline claims are updated wherever they appear**, including `INDEX.json`, so the
+   catalog and the study never disagree.
+5. **What did not survive is listed too**, not only what improved. A correction that
+   reports only the findings that got stronger is not a correction.
+
+A correction is not a failure of the study; publishing a claim and leaving it uncorrected
+would be.
