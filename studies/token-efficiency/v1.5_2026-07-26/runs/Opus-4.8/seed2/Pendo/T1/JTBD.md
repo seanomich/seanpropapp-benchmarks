@@ -1,0 +1,26 @@
+**Selected personas for JTBD deep dive** (B2B selection rules: 2+ Buying Office, 2+ User, 1 flex; prioritized by budget pool and pain intensity)
+
+1. **VP Engineering / Head of Platform** (Buying Office, Fit 5) — core LaunchDarkly economic buyer; controls release-governance budget and the larger usage-based spend.
+2. **CPO / VP Product** (Buying Office, Fit 5) — core Pendo economic buyer; owns adoption, analytics, and roadmap ROI narrative.
+3. **CPTO / Digital-Transformation Leader** (Buying Office, Fit 4) — the single dual-budget buyer the entire combined thesis depends on; included precisely to stress-test whether the job they have actually spans both tools.
+4. **Platform / DevOps Engineer** (User, Fit 4) — daily LaunchDarkly operator; lives the release-risk pain most acutely.
+5. **Product Ops / Adoption Manager** (User, Fit 4) — daily Pendo operator; owns the post-release "did anyone use it, did it work" job.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional / Social JTBD | Current Workaround | Switching Trigger |
+|---------|------|------|------|------|
+| VP Eng / Head of Platform | When I ship a risky release, I want to roll out progressively and kill it instantly, so I can decouple deploy from release without outages. | Eliminate 3am-pager dread; be seen as the leader who made shipping safe and boring. | LaunchDarkly standalone, plus homegrown flags and manual runbooks. | LaunchDarkly pricing/usage pain at renewal, or a mandate to consolidate tooling under one platform owner. |
+| CPO / VP Product | When I launch a feature, I want to prove adoption and impact, so I can justify R&D spend to the board. | Avoid looking like a cost center; be the data-backed product leader, not the gut-feel one. | Pendo for analytics/guides, plus spreadsheets stitching release dates to usage curves. | Board demand for R&D ROI, or a renewal where bundling Pendo + flags lowers blended cost. |
+| CPTO / Digital-Transformation Leader | When I own the full software lifecycle, I want one governed release-to-adoption view, so I can manage velocity and outcomes together. | Stop being blamed for tool sprawl; be the exec who unified a fragmented stack. | Separate Eng and Product tooling with manual exec reporting layered on top. | A consolidation directive or a high-profile failed launch that exposes the release-to-adoption blind spot. May not exist below enterprise. |
+| Platform / DevOps Engineer | When I gate a rollout, I want reliable targeting and fast flag cleanup, so I can avoid flag debt and incidents. | Not be the engineer who broke prod; be trusted with the deploy pipeline. | LaunchDarkly daily, plus scripts and config files for cleanup and audit. | SDK reliability or latency issues, or a cheaper open-source flag stack (Unleash, Flagsmith) clearing the bar. |
+| Product Ops / Adoption Manager | When a feature ships, I want to see who adopted it and where they drop off, so I can drive in-app guidance and feedback. | Be the operator who turns data into action, not the one chasing screenshots. | Pendo daily, plus manual coordination with Eng to learn what actually shipped. | Pendo seat/MAU cost scrutiny, or proof that release-aware adoption data is materially better than today's disconnected view. |
+
+**Critical Assessment**
+
+The two highest-intensity, best-funded jobs (VP Eng's "ship without breaking prod" and CPO's "prove R&D ROI") are real and separately fundable, but they are distinct jobs held by distinct buyers, and neither persona currently hires a single platform to do both. The acquisition only solves the RIGHT problem if the CPTO persona exists with budget authority over both Engineering and Product, which the ICP flags as the central unverified assumption and likely absent below enterprise. For the standalone VP Eng and CPO, "release-to-adoption lifecycle" is a vision narrative, not a job they are paying to fill today, so the combined entity risks selling a category that no single budget holder is mandated to buy. The genuine, validated wedge is narrower and concrete: giving Product Ops and Product leaders release-aware adoption data (which feature shipped, to whom, with what uptake), a job currently done by manual Eng-to-Product coordination. That is worth building toward, but it is a feature-level integration benefit, not the platform-scale thesis the deal valuation implies; if cross-sell attach lands below 15–20 percent, the combination reduces to two strong point tools sold to adjacent buyers who do not share a wallet.
+
+Sources
+- [Jobs To Be Done (Christensen)](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - JTBD framework structuring functional, emotional, and social jobs.
+- [When Code Gets Cheap, What Comes After SaaS? (Sean O'Neill)](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - informs the point-solution vs defensible-platform tension in the critical assessment.
+- Prior modules (ICP, Initial Framing, Market Sizing) - persona fit scores, dual-buyer risk, and cross-sell attach threshold.

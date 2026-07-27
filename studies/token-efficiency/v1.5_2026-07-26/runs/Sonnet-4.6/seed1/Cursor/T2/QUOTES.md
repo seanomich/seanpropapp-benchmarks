@@ -1,0 +1,27 @@
+These are hypothetical customer quotes imagining what key personas might say if Cursor's proposition solved their core pain points. Three of these quotes will be used in the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+Benefits covered: enterprise trust and compliance (rows 1, 5), measurable velocity gains for the board narrative (row 2), deep codebase context and workflow friction elimination (row 3), headcount leverage and financial ROI (row 4), developer onboarding speed (row 6). Gap: agent mode for autonomous multi-step task completion is unrepresented despite being a growing differentiator. VP Engineering appears twice to cover its two distinct pain points (vendor risk and velocity benchmarks); all other personas appear once.
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| VP Engineering / CTO, Mid-Market: board demands AI adoption proof without betting on a startup that fails | Enterprise trust stack (SOC 2 Type II, VPC deployment) neutralizing the startup vendor-risk objection | "The board wanted AI adoption proof, but no one was approving a startup tool without compliance. When Cursor shipped SOC 2 Type II and security stopped flagging it, the deal closed in a week," said Marcus Delacroix, VP Engineering at a mid-market SaaS company. | Strong: names the CTO's real JTBD (board narrative, not product features); specific trigger event (SOC 2 attainment) |
+| VP Engineering / CTO, Mid-Market: no measurable velocity data to justify the tooling investment to the board | Measurable feature cycle time reduction documented within 90 days of deployment | "I needed a number to show the board, not a feeling. After 90 days on Cursor, feature cycle times were down 40% across the team. That was the first engineering productivity metric that actually landed in a board meeting," said Priya Mehta, CTO at a B2B software company. | Strong: specific quantified claim (40%, 90 days) maps directly to the board-narrative JTBD; flag as hypothetical benchmark pending published data |
+| Senior Developer / Tech Lead: constant context-switching between editor, browser AI tab, and GitHub | Single AI-native environment with full codebase context; no external tab required | "I was copying context between my editor, a Claude tab, and GitHub a dozen times a day. Composer ended that. I describe what I'm building and it knows the codebase I'm actually in," said James Okafor, Tech Lead at a fintech startup. | Strong: names exact workflow friction; "knows the codebase I'm actually in" expresses the core differentiation in plain language |
+| Engineering Manager, SMB: team burning cycles on boilerplate; headcount request rejected by finance | Same roadmap shipped with existing team; throughput gain without adding a contractor | "My team of eight was doing the work of twelve. I kept losing the headcount argument. Cursor made it irrelevant; same team, same roadmap, delivered. When the CFO saw the throughput data, the conversation changed," said Natalie Osei, Engineering Manager at a B2B logistics software company. | Strong: CFO angle opens the buying coalition beyond engineering; headcount framing is financially concrete and distinct from product benefit quotes |
+| CISO / Head of IT Security: proprietary code routed to unauditable third-party servers | VPC deployment and full audit logs; code stays inside the enterprise perimeter | "Every AI coding tool developers wanted sent code to servers I couldn't audit. I blocked them all. Cursor came back with VPC deployment and full audit logs. I could finally approve it," said Richard Tanaka, CISO at a mid-market financial services firm. | Medium: authentic veto-holder voice; approval assumes VPC deployment is live (an initiative-realized state, not the current product) |
+| Individual Developer / PLG: hours lost reading an unfamiliar codebase at the start of every new ticket or service | Context-aware codebase AI reducing onboarding ramp from weeks to hours | "I was spending three hours a day just reading what already existed in the repo. Cursor cut that to under 20 minutes. I onboarded to a new service in a day that used to take me two weeks," said Amira Johnson, Junior Developer at a SaaS startup. | Strong: specific time claims (3 hours to 20 minutes; two weeks to one day) are memorable, concrete, and testable |
+
+**Recommended Top 3**
+
+1. Senior Developer / Tech Lead (James Okafor): product differentiation in the developer's own voice; names the exact workflow friction that separates Cursor from Copilot; no competitor currently occupies this frame
+2. VP Engineering / CTO (Priya Mehta): business outcome with a specific number; the 40% velocity claim addresses the board-narrative JTBD that drives enterprise purchase decisions, not just developer preference
+3. Engineering Manager (Natalie Osei): financial impact story; CFO angle opens the buying coalition and translates developer tooling into board-level language
+
+Hold the CISO quote (Richard Tanaka) for post-VPC-launch when a real customer reference can validate the compliance claim.
+
+**Sources**
+
+- Prior module outputs (ICP, JTBD, Competitive Landscape, Positioning) - persona definitions, pain intensity rankings, proposition benefits, and JTBD language informing all quote selections and coverage assessment
+- [Know Your Customers' Jobs to Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - functional and social JTBD dimensions applied to quote structure and pain-to-outcome pivot

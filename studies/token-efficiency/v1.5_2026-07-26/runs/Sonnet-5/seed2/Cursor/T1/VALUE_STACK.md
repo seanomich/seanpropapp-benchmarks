@@ -1,0 +1,33 @@
+**The Value Stack** shows where value is created and captured across the technology stack serving software engineering organizations, from the enterprise buyer down through applications, platforms, and foundation models, and it's the framework needed to see whether Cursor's current advantages survive as code production costs keep falling.
+
+**Value chain today, before AI-native coding at scale:** the End Customer (a software/fintech/SaaS company, 50 to 2,000+ engineers) pays for engineering headcount (est $150K-$250K/engineer loaded cost), cloud infrastructure (AWS/Azure/GCP), collaboration/DevOps SaaS (GitHub, Jira, Linear), and IDE/AI-coding tools (GitHub Copilot, JetBrains). In return they receive shipped software, faster cycle time, and reduced hiring pressure, real, non-zero value capture, since faster shipping is what justifies the spend. GitHub Copilot ($19-39/seat/mo, Microsoft-bundled) currently captures the largest share of the AI-coding budget line via default distribution. Anthropic and OpenAI capture value as foundation model suppliers, billed on API usage, and are now moving downstream into first-party CLI agents (Claude Code, Codex CLI), collapsing the distinction between "model supplier" and "application layer." Cursor sits inside this chain today as a challenger application layer: it aims to displace Copilot's autocomplete/chat by winning on multi-file agentic UX, and it creates a new value layer (model-agnostic routing) that didn't previously exist as a distinct offering.
+
+| Value Stack Layer | Cursor's Role | Current Value Capture | 24-Month Outlook |
+|---|---|---|---|
+| End Customer (enterprise buyer) | Pays for tooling, captures productivity | High (rising) | Winner (more output per dollar) |
+| Internal IT / DIY builds | Not a target; some orgs build thin wrappers on labs' APIs | Low today | Holds/rises as DIY gets cheaper |
+| Vertical SaaS with Real Moats | Aspirational (governance/audit not built) | None yet | Winner, if built; Cursor isn't there |
+| System of Record / Context | Not yet; no proprietary context/audit data asset | None | Contested, highest-value layer |
+| Focused Applications (AI-native) | Cursor's actual position today | Medium, UX-led | Loser unless moat added |
+| Commodity Application SaaS | Core autocomplete/chat already matched free (Cline, Aider) | Low, falling | Loser (price collapses) |
+| Horizontal Platforms / APIs | Not Cursor's layer; labs own this | N/A | N/A |
+| Foundation Models | Cursor is a customer, not a supplier (Anthropic, OpenAI) | High, rising | Winner |
+
+Precisely: Cursor sits today as a **Focused Application** (per the Value Stack framework), not a Vertical SaaS with Real Moats and not a System of Record. Its differentiation is UX and workflow, not proprietary data or switching costs, which is the most exposed position on this table.
+
+**Part B.** The Code Cost Curve is the observed halving, roughly every 12 months, of the cost to produce equivalent code output, driven by GenAI coding tools ([When Code Gets Cheap: What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/)).
+
+1. **Gets cheaper:** predictive autocomplete, single-file chat editing, and boilerplate multi-file scaffolding, already replicated free by Cline, Aider, and Continue.dev on the same underlying models. Basic agentic loops (plan, edit, test) are next; OSS agent frameworks are closing this gap within 12 months.
+
+2. **Gets more valuable:** a trusted audit trail for AI-generated code changes, proprietary retrieval/context accuracy across large regulated codebases, cross-enterprise benchmarking data on agent reliability, and governance infrastructure (SSO, SOC 2, on-prem) that satisfies security review. None of these are commoditized by falling model costs; if anything they get scarcer as more AI-written code needs auditing.
+
+3. **Timeline pressure:** at 12 months, commodity autocomplete pricing power is already gone. At 24 months, if governance/audit and a first-party CLI aren't shipped (per Gap Analysis), Cursor's Focused Application position degrades toward Commodity Application SaaS as Microsoft bundles equivalent agentic capability into Copilot and Anthropic/OpenAI's native CLIs absorb the Agentic Tool Builder segment. By 36 months, absent a System of Record moat, Cursor's standalone value proposition is materially weaker.
+
+**Part C.** Winners: Anthropic and OpenAI (own the scarce reasoning layer and are moving downstream), Microsoft/GitHub (distribution bundling advantage), and enterprise buyers (falling cost per unit of software shipped). Losers: commodity IDE-autocomplete vendors with no governance or proprietary data layer, and, as with any technology substituting for labor at scale, junior/early-career software engineers face near-term wage and hiring pressure as agentic tools absorb work previously used to train them; this is a 1-3 year displacement risk, not a prediction that total engineering demand falls long-term. Cursor sits between: winning on UX today, structurally exposed at the commodity layer, with no proprietary moat yet built. What must change: ship governance/audit (System of Record potential) and a first-party API before the 24-month window closes, per Gap Analysis.
+
+**Part D.** The Jevons Paradox holds that as a resource becomes more efficient to use, total consumption of it rises rather than falls ([Jevons paradox](https://en.wikipedia.org/wiki/Jevons_paradox)). As code gets cheaper, total software output should rise, more products get built, not fewer. Cursor currently sits closer to the commodity-pressure end of the spectrum: its core autocomplete function is already price-matched by free alternatives, so rising demand for AI-assisted coding does not automatically translate into Cursor capturing more revenue per unit of code produced. Shifting toward surplus-capture economics requires owning something scarce that rising AI-code volume makes more, not less, necessary: an audit/compliance layer that enterprises need precisely because more code is now AI-generated, and proprietary cross-codebase context data that improves with scale and can't be replicated by an OSS clone overnight.
+
+**Sources**
+- [When Code Gets Cheap, What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - Code Cost Curve definition and Value Stack layer framework used throughout Parts A-B.
+- [Jevons paradox (Wikipedia)](https://en.wikipedia.org/wiki/Jevons_paradox) - definition used in Part D.
+- Prior module digests (Competitive Landscape, Gap Analysis, JTBD) - Cursor's current capability gaps and timeline estimates carried forward, no new research this module.

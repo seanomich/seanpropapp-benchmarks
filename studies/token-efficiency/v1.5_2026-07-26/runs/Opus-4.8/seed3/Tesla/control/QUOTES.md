@@ -1,0 +1,29 @@
+These are hypothetical customer quotes that imagine what our key personas might say if the Optimus Home proposition fully delivered on its promise; they are illustrative, not validated, and should be read as directional voice-of-customer hypotheses rather than evidence. Three of these quotes will be selected for the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+Collectively these quotes cover the proposition's core benefits: delayed facility placement and safety reassurance (adult child), dignity and independence (senior), labor-cost relief and incident protection (operator), physical-load reduction (nursing staff), and the evidence-and-cost case (payer). The deliberate weighting toward the adult child and senior is correct, since they hold the near-term self-pay wallet and the desirability gate. One benefit is intentionally under-represented because it is not yet evidenced: reimbursable, liability-covered safety supervision. The payer quote is therefore framed as conditional belief, not lived outcome, to avoid overclaiming a capability Tesla has not built. The younger-disability beachhead is represented once because, although it is the cleanest entry wedge, it is an adjacency rather than the headline eldercare narrative. No persona is over-represented beyond the justified adult-child emphasis.
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona and Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| Adult child / caregiver - dread of the next fall, aides who no-show | Safety monitoring + delayed facility placement | "I was driving over at 2am because the aide cancelled again, and I'd already toured two care homes. Now Dad's still in his own house, it caught a fall in March, and I sleep. We're not paying $80k a year for a facility," said Marcus Bell, son and primary caregiver. | Strong - opens on real pain, pivots to measurable cost avoided |
+| Adult child / caregiver - guilt about outsourcing care | Augments, does not replace, family presence | "I felt like I was sticking a machine on my mother instead of showing up. But it does the lifting I physically can't, so when I visit I'm her daughter again, not her nurse," said Priya Anand, daughter of a stroke survivor. | Medium - strong emotional truth, no hard metric |
+| Aging-in-place senior - losing independence, fear of surveillance | Dignity and staying home | "I told my kids I didn't want a camera watching me like I'm a child. This just helps me reach the high shelves and get up, and doesn't fuss. I'm still in my own home, which is the whole point," said Eleanor Hart, retired teacher living alone. | Strong - authentic resistance, honest about trade-off |
+| Assisted-living ops VP - caregiver shortage spiking labor cost | Labor-cost relief below agency rates | "We were burning overtime and $42-an-hour agency temps just to cover lifts. A small fleet now handles routine transfers, our cost per task dropped, and my staff stopped quitting from back injuries," said David Okafor, operations director at a regional senior-living group. | Medium - credible but claims unproven cost-per-task |
+| Care-ops / nursing staff - physical strain, fear of replacement | Reduced injury load, augmentation not replacement | "Honestly I thought it was here to take my job. It takes the heavy lifts that wreck my back, so I do the part that needs a human, talking to residents. I'm less wrecked at the end of a shift," said Rosa Medina, certified nursing assistant. | Medium - addresses displacement fear, softer on metrics |
+| Younger disability adjacency - mobility limits, want autonomy | Practical assistance without frailty stigma | "I'm 34 and in a chair, and I don't want pity-tech. This fetches, carries, and helps me transfer so I'm not waiting on a PA for every small thing. I got hours of my day back," said Tom Reyes, software contractor with a spinal injury. | Strong - clean beachhead, specific and unsentimental |
+| Payer medical director - avoidable admissions, no billing code | Evidence-backed cost-of-care reduction | "I can't cover something on a brochure. But if the fall and admission data hold up the way the early pilots suggest, this is the first home intervention I could actually build a code around," said Dr. Helen Voss, plan medical director. | Weak - intentionally conditional, no validated outcome yet |
+
+**Recommended Top 3**
+
+1. **Adult child / caregiver (Marcus Bell)** - Leads with the wallet-defining job: safety plus delayed facility placement with a concrete cost avoided. This is the strongest, most quantified pain-to-outcome arc and speaks to the true economic buyer.
+2. **Aging-in-place senior (Eleanor Hart)** - Covers the desirability and dignity dimension and authentically voices the surveillance objection, balancing the buyer quote with the end user's acceptance. Different persona, different concern.
+3. **Assisted-living ops VP (David Okafor)** - Opens the B2B2C institutional channel and the labor-substitution business case, demonstrating reach beyond self-pay households. Third distinct persona, third distinct concern.
+
+These three span the consumer buyer, the consumer end user, and the institutional channel while addressing safety-plus-cost, dignity, and labor economics respectively. The payer quote is deliberately excluded from the press release because its conditional framing would expose the unevidenced reimbursement claim.
+
+Sources:
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - persona pains and switching triggers underpinning each quote.
+- Amazon Working Backwards: https://www.aboutamazon.com/news/workplace/working-backwards - customer-quote convention for the forthcoming press release.

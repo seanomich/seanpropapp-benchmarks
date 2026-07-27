@@ -1,0 +1,29 @@
+**Selected Personas for JTBD Deep Dive**
+
+1. **VP Product / Chief Product Officer** - Largest budget pool for product tools; owns feature roadmap velocity vs. stability tension; will champion bundled solution if adoption visibility is proven.
+
+2. **VP Engineering / Engineering Leader** - Co-budgetary authority; deployment control is core to their job; can block adoption if integration introduces technical debt.
+
+3. **CIO / VP Technology** - Enterprise purchasing authority and governance lens; compliance/audit requirements drive deal size in regulated verticals; consolidation appeal highest for enterprises.
+
+4. **Product Analyst / Data Analyst** - Daily user of both tools; most intense pain point (fragmented data); highest switching leverage if integration eliminates manual workflows.
+
+5. **Release Manager / DevOps Lead** - Practitioner closest to feature flag system; executes rollout playbooks; highest daily usage intensity; adoption depends on integration quality.
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---------|------|------|------|------|
+| VP Product / CPO | When I ship features across users, I want to control rollout gradually and observe adoption in real time, so I can maximize feature success without destabilizing production | Anxiety: shipping features that fail silently or break workflows. Social: be seen as the leader who ships thoughtfully and measures impact, not recklessly | Manual rollout playbooks, spreadsheet customer tracking, sporadic analytics queries to measure adoption | Integrated visibility into which users see which features and how they respond; elimination of adoption tracking coordination |
+| VP Engineering | When I deploy code, I want to control which users and cohorts see it independently of my CI/CD pipeline, so I can reduce risk and maintain audit trails for compliance | Anxiety: deploys causing outages and slow rollbacks. Social: be the engineering leader who deploys frequently and confidently, maintaining control and compliance posture | Code branches per customer, slow CI/CD gates, homegrown flag systems or tools like CloudBees, manual DevOps coordination | Feature visibility control decoupled from deployment; integration with monitoring reduces post-launch firefighting; streamlined audit trail |
+| CIO / VP Technology | When I evaluate vendors, I want to consolidate compliance, governance, and audit responsibilities across fewer tools, so I can reduce vendor sprawl and demonstrate control to auditors | Anxiety: tool sprawl creating compliance gaps and audit failures. Social: be seen as the tech leader keeping organization secure, compliant, and operationally lean | Multiple point tools, manual governance policies via contracts, spreadsheet-based vendor tracking and compliance documentation | Consolidated platform with proven compliance certifications, centralized RBAC and audit logging, single contract; no introduction of technical debt |
+| Product Analyst | When I measure feature adoption post-launch, I want to query flag state and user behavior from a single interface without manual data joins, so I can answer questions quickly and iterate faster | Anxiety: fragmented data slowing decisions and limiting credibility. Social: be seen as the analyst providing fast, reliable insights that drive product decisions | Query flag system for rollout state, pull analytics separately, manually join data in SQL or spreadsheets, custom reports per launch | Native integration of flag state with behavioral analytics, built-in adoption dashboards that eliminate manual joins, faster turnaround on questions |
+| Release Manager / DevOps | When I execute a feature rollout, I want simple, reliable tools integrated with my CI/CD and monitoring pipelines, so I can execute playbooks predictably and reduce manual errors and firefighting | Anxiety: manual procedures creating human error and service instability. Social: be the operations professional who executes flawlessly and keeps systems stable | Manual flag toggles in LaunchDarkly UI, separate monitoring queries, Slack-based coordination with engineering and product teams | Automated rollout playbooks integrated with CI/CD, built-in alerting on adoption and performance impact, reduced tool context-switching |
+
+**Critical Assessment**
+
+The Pendo-LaunchDarkly acquisition addresses a legitimate workflow gap: teams using both tools today lack integrated visibility and control. However, the JTBD analysis reveals two critical risks to deal value. First, the VP Product and CIO personas are buying a consolidation story (vendor sprawl reduction) rather than a new capability story. If Pendo delivers 80% of the value through best-of-breed positioning with clean API integration, buyers may not tolerate bundled pricing or locked-in feature parity. Second, Release Manager and Product Analyst personas are the actual users of the integrated workflow but lack purchasing power - if VP Engineering and VP Product view integration as a nice-to-have coordination tool rather than a top-3 pain point, attachment rates will be lower than projected. The true lever is whether bundled feature management demonstrably reduces post-launch firefighting and accelerates time-to-insight enough to justify switching costs. If the integration is API-first and non-invasive, switching triggers weaken considerably. If it requires product compromises or introduces technical debt, VP Engineering veto risk rises sharply.
+
+**Sources**
+
+- Jobs To Be Done Framework: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done

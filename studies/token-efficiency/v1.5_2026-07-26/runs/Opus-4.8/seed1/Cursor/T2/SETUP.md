@@ -1,0 +1,16 @@
+**Cursor (Anysphere Inc.)** builds an AI-native code editor (a VS Code fork) where AI authoring is the primary interface, not a sidebar plugin. Core surfaces: multi-file agent mode, Tab autocomplete, Composer, and a CLI/background-agent layer. The classification provided (B2B / Digital) is broadly right, with an important nuance below.
+
+**(a) What I understand:** The initiative is Cursor's AI-native coding environment, analyzed for a specific-initiative investor lens. From my knowledge to early 2026 (not independently re-verified here, web research was unavailable in this session): Anysphere scaled revenue from roughly est $1M ARR (2023) to widely reported est $500M-$1B annualized run-rate (2025), making it one of the fastest-scaling software companies on record. Reported valuation moved from est $9-10B (mid-2025) toward est $29B (late 2025/early 2026). The critical strategic tension: Cursor sits on top of frontier models it does not own (Anthropic Claude, OpenAI, Google), so gross margin and roadmap are exposed to its largest suppliers, who are also becoming competitors.
+
+**(b) Competitor research:** No competitor URLs were provided in the inputs, and web access was not available this session, so the following is from my own knowledge and should be verified in later modules. Direct rivals: GitHub Copilot (Microsoft, default distribution into VS Code/enterprise), Windsurf/Codeium (talent/IP partially absorbed by Google and Cognition in 2025), Replit (agentic, prosumer/education), Sourcegraph Cody (enterprise codebase context), Zed, JetBrains AI, Augment Code (enterprise), and Cognition's Devin. The sharpest emerging threat is model providers shipping their own first-party coding agents: Anthropic's Claude Code, OpenAI's Codex CLI, and Google's Gemini CLI, which compress the layer Cursor occupies.
+
+**Input Information Key Unknowns**
+- Enterprise vs individual/prosumer revenue split is not provided; this materially changes the defensibility verdict (enterprise seats with admin, SSO, and code-context lock-in are far stickier than prosumer subscriptions).
+- No competitor URLs were supplied, and live web research was unavailable; competitor positioning needs validation.
+- Cursor's gross margin and model-cost pass-through economics are unstated; central to the "defensible as model providers move in" question.
+- Whether the relevant unit is Cursor's editor alone or its broader agent/CLI platform ambition (IDE vs full SDLC platform) is undefined.
+- Contributors and any internal data room access are unspecified.
+
+**(d) Business model classification:** **B2B-led Hybrid (prosumer + enterprise) / Digital / Subscription (seat-based) with usage-based model-cost exposure / Established-sector competition.** B2B-Hybrid because revenue spans individual Pro subscriptions and a fast-growing enterprise tier. Digital because software is the entire product. Subscription with usage exposure because seat pricing sits atop variable inference cost. Established-sector competition because the AI coding-assistant market already exists with funded incumbents, defined buyer budgets ("AI coding tools" is a live line item), and clear comparison sets, Cursor competes on the existing value curve, it did not create the category.
+
+**Use Case:** AI Coding Tool Investment Thesis

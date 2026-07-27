@@ -1,0 +1,32 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating the single question the investment thesis turns on: will buyers pay a premium for Cursor's context and governance layer rather than defaulting to Copilot or going direct to the labs, and does per-seat value hold as raw generation commoditizes. This matters because Cursor's est $500M+ ARR is bottom-up and prosumer-led; the PE re-rating depends entirely on converting that into governed, margin-durable enterprise revenue. The two-track approach sequences fast: an Early Adopter track (weeks 1-4) with AI-forward startups and agentic tool-builders already running DIY wrappers, to get rapid product-market-fit signal and case studies, then a Core TAM track (weeks 3-8) testing mid-market/enterprise budget holders to confirm the larger business case and premium willingness-to-pay.
+
+**Top 5 riskiest assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Mid-market/enterprise buyers will displace or out-spend their Copilot default and pay a premium for Cursor's context + governance. **Core TAM. [Desirability + Viability]** | Thesis collapses: bottom-up love never monetizes; Cursor stays a prosumer tool with a capped exit multiple. | 12-15 VP Eng/CTO + 5 CISO/Procurement interviews at 500-2,000-eng orgs; include 5 who chose/renewed Copilot over Cursor. Behavioral check: actual paid-conversion data from existing prosumer accounts inside large orgs. | 50%+ confirm a funded line to add/expand Cursor alongside or over Copilot; 3+ signed enterprise expansions or LOIs. Weeks 3-8. |
+| Spend-per-developer holds as model costs fall toward bundled-free. **Both. [Viability]** | Per-seat pricing compresses; TAM dollar value shrinks even as usage grows; gross margin thesis fails. | Pricing conjoint / Van Westendorp with 30+ buyers across segments; cohort analysis of existing accounts' usage-bill trajectory and seat retention as cheaper alternatives launched. | Premium retained vs free/bundled at <15% projected seat churn; behavioral data shows expansion, not downgrade. Weeks 4-8. |
+| Buyers value context + governance over raw generation quality. **Both. [Desirability]** | Cursor is judged a "skin over someone else's model"; differentiation evaporates as labs match UX. | Concept test: present Cursor governance/context vs a raw lab CLI to 15 buyers and 15 daily engineers; force-rank purchase drivers. Win/loss interviews with churned accounts. | Context/governance ranks top-2 purchase driver for buyers in 60%+ of interviews. Weeks 2-6. |
+| Agentic/CLI value can be captured by Cursor before labs lock in the programmatic workflow. **Early Adopter. [Desirability + Feasibility]** | Highest-growth job migrates to commodity model calls; Cursor loses the fastest-expanding budget. | 10-12 integration engineers / agentic tool-builders already stitching raw APIs or using Claude Code/Codex CLI; prototype test of Cursor CLI with spend caps in their CI. | 50%+ prefer governed Cursor CLI over raw APIs; 3+ run a real CI pilot. Weeks 1-4. |
+| A credible self-hosted/air-gapped offering would unlock the est $2-3B regulated pool at convertible economics. **Core TAM (adjacency). [Desirability + Feasibility]** | Capex on on-prem chases demand that prefers Copilot's incumbency or never converts; capital misallocated. | 8-10 CISO/platform leads in defense, regulated finance, healthcare; problem interviews on true air-gap requirement and budget; assess build/acquire cost internally. | 5+ confirm hard air-gap requirement AND budget at est $250K+; clear willingness to switch from on-prem Copilot. Weeks 4-8. |
+
+**Evidence note (SAY/DO):** Assumption 1's strongest available evidence (est $500M+ ARR, viral expansion) is behavioral at the prosumer layer but only attitudinal at the enterprise layer; treat stated enterprise WTP with a 30-50% skepticism discount and weight signed LOIs and live paid-conversion data over interview enthusiasm. Assumption 5 is purely attitudinal today and carries the highest fabrication risk: validate with budget commitment, not stated interest.
+
+**Interview script (Assumption 1 - the most devastating if wrong)**
+Target: VP Engineering / CTO at a 500-2,000-engineer org currently paying for GitHub Copilot.
+
+1. Walk me through how AI coding tools entered your org and how that spend is decided today. Who actually controls the budget line?
+2. You pay for Copilot. What is it doing well, and where does it fall short of what your engineers actually need on your codebase?
+3. Tell me about the last time engineers adopted a tool from the bottom up. What did it take to turn that into an approved, governed contract, and what blocked it?
+4. If your teams were already using Cursor unofficially, what specifically would you need to see to add it as a paid, governed line item rather than just keeping Copilot?
+5. How do you think about paying for two AI coding tools versus standardizing on one? What would justify the premium, if anything?
+6. When you evaluate these tools, how much weight goes to codebase-context and governance/spend-control versus raw code-generation quality? Why?
+7. If we proposed a paid enterprise pilot next quarter, what would have to be true for you to sign, and who else would have to say yes?
+
+Sources:
+- [IDEO Desirability/Feasibility/Viability](https://designthinking.ideo.com) - risk-type classification of each assumption
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - interview-script and problem-interview design
+- [Hidden Revenue Leaks (Sean O'Neill)](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - testing assumptions over internal consensus (NIHITO)
+- [When Code Gets Cheap, What Comes After SaaS? (Sean O'Neill)](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - moat-migration basis for assumptions 2 and 3

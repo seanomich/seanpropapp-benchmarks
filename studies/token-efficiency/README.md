@@ -42,7 +42,8 @@ Full narrative and charts: https://seanpropapp.com/benchmark/token-efficiency
 | Slice | Date | Models | Status |
 |---|---|---|---|
 | [`v1.0_2026-07-02`](v1.0_2026-07-02/) | 2026-07-02 | Claude Haiku 4.5, Claude Sonnet 4.6, Claude Opus 4.8 | published; interpretation superseded |
-| [`v1.5_analysis`](v1.5_analysis/) | 2026-07-26 | adds Claude Sonnet 5 | analysis and method only, not a data slice |
+| [`v1.5_2026-07-26`](v1.5_2026-07-26/) | 2026-07-26 | Claude Haiku 4.5, Claude Sonnet 4.6, Claude Sonnet 5, Claude Opus 4.8 | published, full corpus |
+| [`v1.5_analysis`](v1.5_analysis/) | 2026-07-26 | the 95% re-derivation | analysis and method for the slice above |
 
 Each slice is a point-in-time snapshot. **Old slices are never overwritten**, so the `v1.0`
 measurements stand exactly as published; where later analysis changes what they mean, the
@@ -51,6 +52,50 @@ change is recorded in [`CORRECTIONS.md`](CORRECTIONS.md) rather than edited into
 Note on arm names: `v1.0` labels `T2` as "Foundation-Full" and `T1` as "Max Compression".
 Those are now **Core-Kept** and **Compact All**. The codes are unchanged, so the data
 remains joinable.
+
+## What this corpus is good for beyond the published finding
+
+The slice below is not just the evidence for one result. It is **three independent runs of
+the same 18-module analysis, on the same four companies, at the same model version**,
+repeated across four model versions. The generator pins no temperature and no seed, so each
+run is a genuine replicate. That makes two questions answerable that a single run cannot
+touch, and both are open research questions for anyone building long-horizon LLM work.
+
+### How much does a long analysis vary run to run, at a fixed model version?
+
+Substantially, and not in the direction most people assume. Scoring the first module across
+the three seeds, on a 0 to 10 scale:
+
+| Model version | Run-to-run SD, first module | Observed range |
+|---|---|---|
+| Claude Opus 4.8 | **0.60** | 6.0 to 8.0 |
+| Claude Haiku 4.5 | 0.94 | 1.0 to 7.0 |
+| Claude Sonnet 4.6 | 1.38 | 0.5 to 7.0 |
+| Claude Sonnet 5 | **1.67** | 0.5 to 7.5 |
+
+The strongest model is also the steadiest, by a factor of nearly three against the least
+steady. Haiku's mean is low but its spread is tighter than either Sonnet. If you are
+budgeting for a single long-arc analysis, the variance matters as much as the mean, and it
+is not predictable from benchmark leaderboards.
+
+### Does that variability change as a model line advances?
+
+Here it got **worse**, not better: Claude Sonnet 4.6 to Claude Sonnet 5 moved run-to-run SD
+from 1.38 to 1.67, while mean quality rose. A newer model in the same family was better on
+average and less repeatable. One family across one version step is not a law, and that is
+precisely why the corpus is published: the same fixed inputs can be re-run against future
+model versions to turn a single observation into a time series.
+
+### Why the first module is the interesting one
+
+Its quality correlates with downstream insight across the rest of the chain at r = 0.59
+(t = 4.91, df = 46), a larger effect than any compression strategy, model choice, or module
+grouping measured in this study. In a chained pipeline the variance that matters most is
+concentrated at the start, so run-to-run spread on step one is not a curiosity, it is the
+dominant lever.
+
+All three observations come from the same files published here, and
+[`v1.5_analysis/stats_output.txt`](v1.5_analysis/stats_output.txt) contains the figures.
 
 ## Run this analysis yourself
 

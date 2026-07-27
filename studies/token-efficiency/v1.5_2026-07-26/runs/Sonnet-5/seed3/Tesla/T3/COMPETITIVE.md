@@ -1,0 +1,33 @@
+**Part A: Vendor Competitor Benchmarking**
+
+| Competitor (D/A/E) | Target Customer | Value Prop & Differentiator | Pricing Model | Key Weakness |
+|---|---|---|---|---|
+| 1X Technologies NEO (Direct) | Consumer/home, early enterprise pilots | Purpose-built home humanoid; soft, low-force design marketed for in-home safety; NVIDIA-backed | Hardware + planned subscription (unconfirmed pricing) | No eldercare clinical validation; unproven in uncontrolled home settings; pre-revenue |
+| Labrador Systems Retriever (Direct) | Senior living operators, aging-in-place | Non-humanoid mobile shelf-robot; carries items, reduces falls from reaching/carrying; senior-living pilots underway | Subscription, est $700-1,500/mo (public pilot pricing) | Narrow task scope; no companionship/monitoring; small company, limited scale |
+| Intuition Robotics ElliQ (Direct) | State aging agencies, Medicaid waiver programs | AI companion device; loneliness/engagement focus; state-funded deployments (NY, others) | State-subsidized + consumer tiers | No physical assist capability; screen-free companion only, doesn't address staffing/labor gap |
+| Figure AI (Adjacent) | Industrial/logistics (BMW pilot); no eldercare product | General-purpose humanoid, strong VC/OpenAI-adjacent backing, rapid iteration | Enterprise pilot deals, undisclosed | Zero home/eldercare focus or regulatory groundwork today |
+| Agility Robotics / Apptronik (Adjacent) | Warehouse/logistics | Proven bipedal locomotion in commercial (non-clinical) settings; earlier real-world deployment than Optimus | Fleet lease, undisclosed | No home-safety engineering or clinical partnerships; industrial-only track record |
+| Unitree (Emerging) | Consumer/hobbyist, price-sensitive | Sub-$20K humanoid hardware; China manufacturing scale threatens to commoditize the hardware layer | Direct hardware sale | No software/care layer, no US regulatory or clinical presence; brand trust gap for eldercare |
+| PERS incumbents + Alexa Together (Emerging, non-robotic) | Individual/family payers, senior living | Decades of trust, FDA-adjacent track record, cheap ($20-50/mo), Amazon distribution scale | Consumer subscription | No physical assistance; alert-only, doesn't solve labor shortage |
+| SafelyYou / CarePredict (Emerging, non-robotic) | Senior living operators | AI camera/wearable fall prediction; already integrated with EHR/nurse-call in live facilities | Facility SaaS contract | No physical intervention capability; software-only ceiling |
+| **Tesla Optimus (Row A: current, no eldercare pivot)** | Tesla factories; future industrial buyers | Vertically integrated hardware/AI stack, FSD-derived autonomy, Tesla manufacturing scale | Unclear; industrial lease/sale model implied | Zero eldercare product, clinical framework, or regulatory pathway; unproven outside factory |
+| **Tesla Optimus (Row B: future, eldercare realized)** | Senior living, home health, eventually consumer | Only humanoid combining general mobility, manipulation, and Tesla-scale manufacturing cost curve; potential FSD-style subscription attach | Hardware + software subscription (hypothesis) | Entirely hypothetical; requires FDA pathway, clinical trials, and trust-building incumbents already have |
+
+**10-K/10-Q note:** Tesla is the only publicly traded player here. Its filings do not break out Optimus as a segment; R&D/capex is bundled into consolidated Automotive/Energy lines with no eldercare-specific disclosure, no customer-concentration data, and no unit economics. Absence of segment reporting is itself informative: Optimus generates no material revenue and carries no disclosed liability reserve for a caregiving use case. Amazon's Alexa Together sits inside Devices & Services with no standalone disclosure either. All other named competitors are private; no filings exist to mine.
+
+**Part B: Non-Vendor Threats (Digital value chain lens)**
+
+Optimus's actual "digital" surface is not the robot body but the software layer JTBD flagged as a hard blocker: fleet telemetry, EHR/nurse-call integration, and monitoring dashboards. That layer is DIY-able; the humanoid hardware is not.
+
+- **GenAI custom development:** Medium. A senior-living operator's IT team could build a monitoring/alert dashboard with Copilot/Cursor-class tools in weeks, replicating the software layer competitors like CarePredict already sell. It cannot replicate physical assistance.
+- **Autonomous agentic tools:** Low. No agent can currently scope or build FDA-adjacent clinical safety documentation or hardware integration; this remains 24-36+ months out even for the software shell.
+- **Most vulnerable:** dashboards, alerting, basic telemetry visualization, the exact deliverable IT/Robotics Integration Engineer is demanding before approval.
+- **Hard to replicate:** the physical manipulation/mobility capability itself, Tesla's manufacturing cost curve, and any future FDA clearance data, none of which GenAI coding tools touch.
+- **Pacing:** software-layer pricing pressure could arrive within 12 months as ElliQ/CarePredict-style incumbents extend their own dashboards; full physical-assist replacement by DIY remains a 3+ year, capital-intensive proposition unrelated to coding speed.
+
+**Part C: Competitive Position Assessment**
+
+Optimus has no genuine right to win today: it lacks a product, FDA pathway, clinical data, or distribution relationship that any competitor in Part A already has. Its only differentiated asset is Tesla's manufacturing/AI cost curve, a hardware-cost advantage, not a market-access advantage. Biggest gaps: clinical safety validation (Director of Nursing veto per JTBD module), regulatory classification, and the integration API/SDK layer with zero current existence. An underserved beachhead may exist in mid-market senior-living chains (10-50 facilities) that are too small for custom integration budgets but priced out of white-glove pilots from Labrador/ElliQ, if Optimus can ship a narrow, non-medical-device task (mobility/lifting assist only, no monitoring claims) to avoid FDA classification entirely. The one thing Tesla must get right: earn the Director of Nursing's trust with independent clinical safety data before any GTM motion, because as coding and even hardware-adjacent software costs fall, the only remaining moat in this category is regulatory/clinical credibility, precisely the asset every named incumbent already has and Optimus currently lacks.
+
+**Sources**
+- No live web search performed this session; competitor positioning, pricing, and Tesla filing characterization drawn from training knowledge (through early 2026) per prior modules' research caveat - unverified, directional only, requires independent verification before investment use.

@@ -15,6 +15,18 @@ DIRS={"TokenEfficiency_Study_2026-06-19":("Opus",1),"TokenEfficiency_Opus_seed2_
 "TokenEfficiency_Study_Sonnet_CLEAN_2026-06-20":("Sonnet4.6",1),"TokenEfficiency_Sonnet_seed2_2026-06-21":("Sonnet4.6",2),"TokenEfficiency_Sonnet_seed3_2026-06-21":("Sonnet4.6",3),
 "TokenEfficiency_Haiku_seed1_2026-06-22":("Haiku",1),"TokenEfficiency_Haiku_seed2_2026-06-28":("Haiku",2),"TokenEfficiency_Haiku_seed3_2026-06-28":("Haiku",3),
 "TokenEfficiency_Sonnet5_seed1_2026-07-09":("Sonnet5",1),"TokenEfficiency_Sonnet5_seed2_2026-07-09":("Sonnet5",2),"TokenEfficiency_Sonnet5_seed3_2026-07-09":("Sonnet5",3)}
+
+# LAYOUT RESOLUTION (added when this corpus was published).
+# The keys above are the ORIGINAL working directory names, kept verbatim so this
+# script remains the exact one that produced stats_output.txt. The published corpus
+# uses a legible layout instead, <Model>/seed<N>/, because "Opus-4.8/seed2" tells a
+# reader more than "TokenEfficiency_Opus_seed2_2026-06-21". If the published layout
+# is present under BM, remap onto it; otherwise fall back to the original names, so
+# the same script reproduces from either tree.
+_PUBLISHED={"Haiku":"Haiku-4.5","Sonnet4.6":"Sonnet-4.6","Sonnet5":"Sonnet-5","Opus":"Opus-4.8"}
+if os.path.isdir(os.path.join(BM,"Opus-4.8")):
+    DIRS={os.path.join(_PUBLISHED[tier],"seed%d"%seed):(tier,seed)
+          for (tier,seed) in DIRS.values()}
 CO=["Tesla","Pendo","DocuSign","Cursor"]; TIERS=['Haiku','Sonnet4.6','Sonnet5','Opus']
 ARMS=['control','T2','T3','T1']
 ARMLABEL={'control':'Full','T2':'Core-Kept','T3':'Dependency-Aware','T1':'Compact All'}

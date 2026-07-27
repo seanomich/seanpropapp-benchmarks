@@ -1,0 +1,21 @@
+**TAM/SAM/SOM Analysis**
+
+**TAM** (Total Addressable Market: global revenue opportunity at 100% share across all relevant segments): The combined target category is "product operations" software: feature management/progressive delivery, experimentation, and product analytics/digital adoption tooling used by software-building organizations. No major analyst firm (Gartner, Forrester) publishes a standalone feature-flagging TAM; it is typically folded into "Application Release Orchestration" or broader DevOps platform spend (analyst estimates for that parent category run est $8–12B). Isolating the feature management + experimentation sub-segment (LaunchDarkly, Optimizely, Split/Harness, Statsig, Eppo, Flagsmith) plus product analytics/DAP (Pendo, Amplitude, Mixpanel, WalkMe) suggests a combined addressable pool of roughly est $4–5B today, growing 20–25% CAGR toward est $10–12B by 2030, driven by continuous-delivery adoption and AI-assisted software teams shipping more frequently. Confidence: low-to-moderate; this is a training-era estimate assembled from adjacent category sizing, not a verified third-party figure, since no live web data was available this session.
+
+**SAM**: Restricting to organizations with active engineering teams practicing CI/CD, digital-native or digitally-transformed enterprises, and mid-market-to-enterprise accounts (roughly 200+ employees) where both feature-flag governance and in-app product analytics have budget owners, SAM is est $1.5–2B. Excluded: pure consumer/no-code app builders, organizations without dedicated product/engineering orgs, and geographies outside Pendo/LaunchDarkly's current NA/EMEA-weighted footprint.
+
+**SOM**: A 12–24 month realistic capture, assuming combined go-to-market and cross-sell into overlapping customer bases (both vendors sell to product/engineering leaders at similar company profiles), is est $150–250M incremental ARR, primarily from cross-sell into each other's installed base rather than new-logo acquisition, given no evidence of new joint sales capacity being built.
+
+| Segment | Est. Annual Spend Pool | # Target Organizations | Avg Deal Size | Accessibility |
+|---|---|---|---|---|
+| Enterprise SaaS/software (combined analytics + flagging) | est $700–900M | est 8,000–10,000 | $60–120K | High |
+| Mid-market digital product teams | est $400–500M | est 25,000–35,000 | $20–40K | Medium |
+| Regulated (FinServ, Healthcare, Gov/FedRAMP) | est $250–350M | est 2,000–3,000 | $80–150K | Low |
+| Digitally-transforming enterprises (non-native tech) | est $200–300M | est 5,000–7,000 | $50–90K | Medium |
+
+**Go-to-Market Sequencing**: Highest-budget segment (enterprise SaaS) and most accessible segment (also enterprise SaaS) coincide here, since that is where both companies already sell, unlike typical beachhead-vs-core mismatches. Beachhead: existing Pendo enterprise accounts lacking feature-flag governance, an immediate cross-sell motion. Long-term engine: mid-market expansion, contingent on unified pricing/packaging. Regulated segment (LD's FedRAMP position) is a differentiated but slower-moving expansion path.
+
+**Key Assumptions & Risks**: (1) Category-adjacent sizing substitutes for unavailable standalone market data, materially uncertain; verified analyst TAM data or LaunchDarkly/Pendo ARR disclosures would sharpen this significantly. (2) Assumes meaningful customer-base overlap between the two companies; unverified without actual account-matching data. (3) Assumes cross-sell motion executes without significant sales-org disruption; integration risk (per Prompt 1) could suppress SOM capture in year one.
+
+**Sources**
+- No live web verification was available this session; figures are training-era estimates derived from adjacent DevOps/product-analytics category sizing and flagged as low-to-moderate confidence per the credibility principle. Recommend validating against current Gartner Application Release Orchestration Market Guide, Forrester DevOps sizing, and LaunchDarkly/Pendo investor materials if available.

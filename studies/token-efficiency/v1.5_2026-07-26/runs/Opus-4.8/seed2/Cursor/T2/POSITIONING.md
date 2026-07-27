@@ -1,0 +1,22 @@
+Cursor is the AI-native coding environment that turns a company's own codebase into the highest-leverage way to ship software, for professional engineering teams in large, production codebases. Unlike GitHub Copilot's autocomplete-first ubiquity and the model providers' headless CLI agents, Cursor owns the flow-state, codebase-aware editing surface that improves with every accepted edit and is becoming the system of record for how AI writes a company's code.
+
+**1. Recommended Positioning**
+Cursor is the AI-native coding environment that lets professional engineering teams ship production software faster by making their entire codebase understood, editable, and governable in one flow. Unlike GitHub Copilot (autocomplete bundled into Microsoft's estate) and model-provider agents like Claude Code and Codex CLI (powerful but editor-less and editor-bypassing), Cursor is the workflow and data layer where human and agent edits converge, learning from millions of real edit-accept signals no model provider can see.
+
+**2. Positioning if We Were 10x Bolder**
+Cursor is the system of record for AI software development: the platform where every line a company ships, written by human or agent, in the editor or in CI, is planned, applied, governed, and audited. Unlike point tools that assist a single developer, Cursor is the control plane for an organization's entire engineering output, the layer above the interchangeable frontier models that owns the workflow, the proprietary apply models, and the institutional memory of how this company builds.
+
+**3. Critique**
+Recommended: Strong because it sits on Cursor's proven, measurable edge (in-editor multi-file quality, PLG love) and points the moat at the data flywheel, not the UX. Risky because "ship faster" is the same claim every competitor makes; the differentiation rests on the flywheel being durable, which the competitive module flagged as eroding, not durable. Must hold: the edit-accept data and proprietary apply models compound into quality rivals cannot match.
+10x Bolder: Strong because "system of record / control plane" reframes Cursor from a feature the providers can absorb into infrastructure they cannot, and justifies enterprise ACVs and usage pricing. Risky because it promises governance, headless execution, and audit depth Cursor does not yet ship (the JTBD and competitive gaps). Must hold: Cursor wins the governance and headless layer before Copilot Enterprise and the CLI agents lock it.
+
+**4. 10x Alternative Positioning**
+Cursor is where your senior engineers' judgment becomes your codebase's permanent advantage. Every accepted edit trains a model of how your team builds, so Cursor gets measurably better at your code the longer you use it, something a model provider serving everyone generically can never do. This is bolder because it stakes everything on a single, falsifiable claim: per-customer learning. It is more effective because it makes switching cost the headline (leave and you abandon a model trained on your codebase) and turns the data flywheel into the buying reason, not a footnote. The edge: it dares competitors to prove their generic agent knows your code better than the tool that has watched your team write it.
+
+**5. What Are We NOT?**
+Cursor is NOT a no-code/"vibe coding" app builder for non-developers (that is Replit's game). It is NOT an air-gapped, on-prem tool for classified or defense workloads (cede to Tabnine). It is NOT a raw model API or a generic chat assistant. A prospect expecting autonomous, fully headless agents replacing engineers, or the cheapest per-seat license, will be disappointed: Cursor is for human-led teams shipping real production code who value flow and codebase mastery over either hand-holding or unattended automation.
+
+Sources:
+- When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - value-stack and data-flywheel basis for the system-of-record positioning.
+- Helmer's 7 Powers: https://7powers.com - cornered-resource lens behind the per-customer learning claim.
+- April Dunford positioning framing: https://www.aprildunford.com/obviously-awesome - competitive-alternative positioning template.

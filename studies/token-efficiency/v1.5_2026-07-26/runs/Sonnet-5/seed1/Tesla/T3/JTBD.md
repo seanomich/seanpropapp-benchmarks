@@ -1,0 +1,29 @@
+**Persona Selection (Top 5 for JTBD Deep Dive)**
+
+Given Initial Framing's binding reclassification of this initiative as Hybrid/B2B2C with a Physical-Operational value chain (not the configured B2B/Digital default), selection blends institutional buying-office, frontline user, and consumer personas rather than a pure B2B split.
+
+1. **Institutional Facility Buying Office (Administrator/COO)**: largest single-account budget pool ($150-300K/facility) and highest formal buy influence.
+2. **Home Care Agency Owner/Operator**: largest aggregate spend pool ($150B) and most acute staffing pain.
+3. **Facility Care Staff/CNAs**: highest-intensity daily pain point (physical strain, injury risk) and the persona whose adoption resistance determines real-world usage.
+4. **Family Caregiver/Household Decision-Maker**: the GTM beachhead segment per Market Sizing's DTC-first sequencing decision.
+5. **Compliance/Risk & Liability Officer**: excluded from ICP's "buying office" label but carries the highest practical veto power; no other persona in the ICP can unilaterally block deployment the way this one can.
+
+Robotics Fleet Integration Engineer (Agentic persona) is excluded: ICP rated it 1/5 fit with no announced SDK/API, making it speculative rather than a near-term budget pool or pain point.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| Institutional Facility Buying Office (COO/Administrator) | When I face CNA turnover and new minimum-staffing mandates, I want added labor capacity without added headcount, so I can protect margin and stay compliant | Fears board scrutiny of an unproven capex bet and personal liability if a resident is harmed; wants to be seen as a disciplined innovator, not reckless | Overtime, temp-staffing agencies, sign-on bonuses, tolerated service-quality decline | A peer facility's insured, CMS-recognized pilot with documented safety data |
+| Home Care Agency Owner/Operator | When I can't fill open aide shifts, I want to cover gaps without raising client rates, so I can retain contracts under thin reimbursement margins | Fears reputational damage from missed visits; wants referral sources to see reliability, not a "replacing caregivers with robots" story | Per-diem staffing agencies, overtime, waitlisting, high tolerated aide churn | Verified per-visit cost below the est $30-35/hr aide wage, bundled with liability insurance |
+| Facility Care Staff / CNAs | When I'm doing repetitive lifts/transfers all shift, I want backup on the physically hardest tasks, so I can avoid injury and stay in this job | Job-security anxiety dominates; wants to be seen as still essential. Say/do gap: staff may say they'd welcome help but resist if it feels like surveillance or a performance evaluation tool | Buddy-lifting, gait belts/mechanical lifts, informal task-sharing | Union or leadership assurance the tool augments rather than scores/replaces staff, plus hands-on training |
+| Family Caregiver / Household Decision-Maker | When I can't be physically present for my aging parent, I want fall detection, mobility assist, and companionship, so I can reduce guilt and worry | Guilt management, not cost, is the dominant driver; wants siblings/relatives to see them as an attentive child. Say/do gap flagged: stated openness to "a robot helping mom" likely overstates actual willingness to trust one with intimate care; elasticity is real against ElliQ (est $30-60/mo) or Life Alert (est $20-50/mo) pricing | Wearable alert pendants, camera monitoring, part-time paid aide, unpaid sibling rotation | Trusted clinician/facility referral plus a price near existing subscription alert services, not a $20-30K hardware purchase |
+| Compliance/Risk & Liability Officer | When a new resident-facing device is proposed, I want a documented safety/regulatory pathway and insurance coverage, so I can approve it without exposing the org to malpractice risk | Career risk from approving something that later injures a resident; wants to be seen as a diligent gatekeeper, not an obstacle to innovation | Blanket rejection of uncertified devices; sticking to FDA-cleared/CMS-recognized equipment only | A liability insurance product underwriting robotic care assistance, plus peer-reviewed safety data or a CMS/HCPCS reimbursement code |
+
+**Critical Assessment**
+
+Four of five personas (facility buyer, agency owner, CNA, compliance officer) share the same unmet job: "give me a certified, insurable, non-displacing solution," a trust and regulatory problem, not a capability gap. Optimus's roadmap, as currently understood, addresses functional tasks (lifting, monitoring, mobility assist) while the actual blocking job (de-risking adoption, protecting staff from displacement fear, satisfying a compliance officer with veto power) remains untouched by anything in the public product narrative. Even the intended DTC beachhead, the family caregiver, is driven primarily by guilt-reduction and trust rather than feature richness, and Tesla's brand (fast-moving, experimental, Autopilot-safety scrutiny) may actively work against the trust-building an intimate elder-care product requires, compared to slower, clinically-credentialed incumbents like ElliQ or Diligent Robotics' Moxi. This is a clear mismatch: the initiative is positioned to solve a secondary problem (labor substitution) while the primary, higher-leverage job (making the purchase safe to approve and safe to use) is unaddressed, and no persona in this table can be won on functional capability alone.
+
+**Sources**
+- Clayton Christensen, Jobs To Be Done framework: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - structure for Primary/Emotional JTBD columns
+- Prior module outputs (ICP, Initial Framing, Market Sizing) - persona definitions, budget pools, GTM sequencing, and binding Hybrid/B2B2C reclassification referenced throughout

@@ -1,0 +1,29 @@
+**NIHITO: Nothing Important Happens In The Office.** Every claim in the Pendo/LaunchDarkly press release, the JTBD pain points, the positioning, the $60-100M SOM, is a hypothesis until tested with real prospects, clients, and non-buyers. This plan sequences that testing before further deal capital commits.
+
+**Executive Summary:** We are validating whether the cross-sell thesis underpinning this acquisition (product and engineering budgets co-buying one unified platform) is real, or whether Pendo is solving a secondary problem for a buying office (VP Engineering) that JTBD flagged as resistant. The two-track approach front-loads Early Adopter validation (the Product Manager's already-observed manual-join pain, weeks 1-4) to generate fast signal and case studies, then runs Core TAM validation (VP Engineering buy-in, CTO consolidation behavior, attach rate) in weeks 3-8 to confirm whether the larger $60-100M business case survives contact with real budget holders. If VP Engineering rejects the combined tool, the deal's growth motion shrinks from platform cross-sell to a narrower product-team upsell, materially changing the investment thesis.
+
+| Assumption to Test | Risk if Wrong | Validation Approach | Success Criteria & Timeline |
+|---|---|---|---|
+| **[Core TAM]** VP Engineering/Platform Lead will accept a product-team-adjacent unified tool rather than resist budget encroachment **[Desirability + Viability]** | Cross-sell thesis collapses; growth motion shrinks to CPO-only upsell, well below modeled SOM | Interview 12-15 current LaunchDarkly engineering buyers (mix of Pendo-overlap and non-overlap accounts); competitor-customer interviews with Harness/Split buyers on how consolidation landed | 8+ of 15 express openness to a shared system in unprompted follow-up (behavioral: will take a demo call), not just polite survey agreement. Weeks 1-6 |
+| **[Early Adopter]** Product Manager's manual export/join pain is acute enough to drive a purchase or renewal decision, not just a workflow annoyance **[Desirability]** | Weakest link in the deal narrative if PMs tolerate the workaround; press release's central proof point is unsupported | 15-20 PM interviews at current Pendo accounts already using flags elsewhere; ask for time logs or Jira tickets evidencing the join, not just recall | 60%+ can produce concrete time/cost evidence (behavioral), not just state frustration (attitudinal). Weeks 1-4 |
+| **[Both]** A combined API/schema can ship without breaking existing agent-built CI/CD integrations **[Feasibility]** | Post-merger API fragmentation turns integration-dependent accounts into churn, undermining the "lock-in" the deal is meant to create | Technical interviews with 8-10 Integration/Platform Engineers running agent-generated pipelines against both tools today; prototype a unified schema and test against real pipeline configs | Prototype handles 90%+ of sampled real-world pipeline calls without schema-breaking changes. Weeks 4-10 |
+| **[Core TAM]** Cross-sell attach rate into Pendo's existing base will approach the generic 10-20% SaaS benchmark **[Viability]** | If real overlap is thinner, SOM drops sharply and the acquisition premium is unsupported by realistic revenue capture | Run a 90-day pilot cohort (per Elevator Pitch B) with 20-30 existing Pendo accounts offered LaunchDarkly at cross-sell pricing; track actual opt-in, not stated interest | Actual signed pilot attach rate of 10%+ within cohort (behavioral, not survey-based). Weeks 3-8, pilot continues to week 16 |
+| **[Core TAM]** CTO/economic buyers will view the combination as a capability upgrade, not just a vendor-count cut favoring whichever bundle is cheapest **[Desirability + Viability]** | If CTOs default to lowest-bundle-price logic, Pendo loses deals to any competitor bundle (e.g., a future Amplitude/Optimizely combination) regardless of fit | Interview 8-10 CTOs/CIOs at target accounts on recent consolidation decisions; analyze 3-5 real past vendor-consolidation RFPs for price-vs-capability weighting | Majority of interviews cite capability, integration depth, or data as deciding factor over price alone in at least 2 of 3 recent real decisions. Weeks 4-8 |
+
+**SAY/DO discipline:** All interview-based findings above are attitudinal until corroborated by the pilot cohort (attach rate) or artifact evidence (time logs, RFP scoring, pipeline test results), which are behavioral. Apply a discount to any stated willingness-to-pay for the bundle; treat pilot conversion, not survey enthusiasm, as the real signal for the Viability column.
+
+**Interview Script, Assumption #1 (VP Engineering/Platform Lead acceptance), the most devastating if wrong:**
+
+1. Walk me through the last tool your team added or replaced in the deployment/delivery stack. What triggered that decision?
+2. Who else had to sign off, and did product or analytics stakeholders have any input?
+3. If a product-analytics vendor acquired your flag-management tool, what's your first reaction, and why?
+4. What would have to be true for you to actively recommend a combined tool to your CTO, versus tolerating it?
+5. Tell me about a time a "product" tool was pushed into your engineering workflow. What happened?
+6. If kill-switch speed and reliability stayed identical, does anything else about this combination concern you?
+7. Who in your organization would block this, and what would change their mind?
+
+**Sources**
+
+- Internal FAQ, JTBD, Market Sizing, and ICP modules (this analysis) - basis for all assumptions and risk framing.
+- Sean O'Neill, Hidden Revenue Leaks: https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ - applied to the discipline of testing stated pain against behavioral evidence before committing further capital.
+- IDEO Desirability/Feasibility/Viability framework: https://designthinking.ideo.com - basis for risk-type classification in the table.

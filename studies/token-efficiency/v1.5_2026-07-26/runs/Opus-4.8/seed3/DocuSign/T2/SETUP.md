@@ -1,0 +1,16 @@
+DocuSign is a Nasdaq-listed agreement technology company (FY2025 revenue est $3.0B, est 1.6M+ customers spanning solo prosumers to the Fortune 500). E-signature remains the dominant cash engine, but management has repositioned the company around Intelligent Agreement Management (IAM), launched in 2024, which layers AI-driven repository (Navigator), workflow orchestration (Maestro), and an App Center on top of the signature core. The 2024 acquisition of Lexion brought AI contract-intelligence and email-to-agreement capabilities in-house. This module assesses the **AI Contract Negotiation Workspace** initiative: a hypothesized move upstream from "sign the final document" into the redlining, clause negotiation, and pre-execution decision-making where contract value is actually created or lost.
+
+**(a) Company and initiative understanding.** The strategic question is whether DocuSign can shift from a transaction endpoint (the moment of signature, a commoditizing act) toward being central to how agreements are negotiated and decided. This is a defensive necessity as much as a growth play: e-signature is under pricing pressure and AI threatens to commoditize document handling. Owning negotiation deepens stickiness, raises ACV, and moves DocuSign into Contract Lifecycle Management (CLM) territory it has historically under-penetrated. Treat the workspace as a working hypothesis, not a shipped product.
+
+**(b) Competitor research (none supplied; researched independently).** The negotiation/AI-contracting set: **Ironclad** (digital contracting + AI "Rivet" redlining, strong enterprise legal), **Icertis** and **Sirion** (enterprise CLM with AI), **Spellbook** and **Robin AI** (LLM-native redlining copilots in Word), **Luminance** (autonomous AI negotiation/analysis), **Evisort** (acquired by Workday, 2024), and **LinkSquares**. Adobe Acrobat Sign remains the signature-layer rival. Net: the negotiation layer is more contested and more legal-workflow-specific than signature; incumbents already embed in Microsoft Word where lawyers live. DocuSign's edge is distribution and the post-signature repository, not native drafting.
+
+**Input Information Key Unknowns**
+- No competitor URLs were provided; the competitive set above is my own and should be confirmed for scope (CLM incumbents vs. AI-native copilots are different threat classes).
+- Scope of "Workspace": net-new build, Lexion/Navigator extension, or M&A thesis? This materially changes feasibility framing.
+- Target buyer: enterprise legal/GC, procurement, or SMB self-serve - DocuSign serves all three but they imply different products.
+- Whether monetization is seat-based, usage-based, or platform-tier upsell.
+- Geographic and regulatory scope (EU/data-residency relevant for legal AI).
+
+**(d) Business model classification.** **B2B / Digital / Subscription (shifting toward usage/platform-tier) / Repositioning within an established category.** B2B: sold to organizations' legal, procurement, sales-ops functions. Digital: software and contract-data flows are the product. Subscription: recurring seats/envelopes, with AI likely adding usage-based pricing. Repositioning: CLM and AI redlining are established categories with incumbents and buyer budgets; DocuSign is moving up its own value chain, not creating new demand.
+
+**Use Case:** New Product Idea Analysis

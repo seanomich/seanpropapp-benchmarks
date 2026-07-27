@@ -1,0 +1,29 @@
+**Selected Personas for JTBD Deep Dive (B2B: 2 Buying Office, 2 User, 1 Agentic)**
+
+1. **VP Eng / CTO (Buying Office)** - controls the seat budget and the "AI coding tools" line item; closest to the largest budget pool.
+2. **Security / Platform Eng (Buying Office gate)** - can block enterprise expansion regardless of developer love; the highest-leverage friction point.
+3. **Staff / Senior Engineer (Key User)** - Cursor's strongest, most intense daily pain and the viral wedge that drives bottoms-up adoption.
+4. **Eng Manager / Team Lead (Key User + influence)** - converts individual love into standardized team spend; owns velocity accountability.
+5. **Agentic Tool Builder / Integration Eng (Agentic User)** - the rising persona where seat spend migrates to agent-task spend; existential to the IDE moat.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| VP Eng / CTO | When I face a hiring freeze or output mandate, I want to raise shipped-work per engineer, so I can hit roadmap without growing headcount. | Anxiety: funding an unproven tool that gets cut at review. Wants to be seen as the leader who modernized engineering, not chased hype. | Copilot enterprise rollout, or tolerating ungoverned bottoms-up Cursor on personal cards. | Demonstrable velocity/ROI data plus admin, SSO, and predictable model-cost billing at seat scale. |
+| Security / Platform Eng | When code leaves our perimeter to third-party models, I want guaranteed no-train, audit logs, and access control, so I can approve adoption without exfiltration risk. | Anxiety: being the name on a breach. Wants to be seen as the enabler who said yes safely, not the blocker. | Blocking or sandboxing the tool; manual DLP review; allowing only the free tier with restrictions. | Signed no-train agreement, SOC2/audit surface, and BYO-model or self-host option for sensitive repos. |
+| Staff / Senior Engineer | When I navigate a large unfamiliar codebase or do a multi-file refactor, I want the AI to hold real context and edit accurately, so I can ship faster with less review burden. | Anxiety: shipping hallucinated edits that erode peer trust. Wants to be seen as a 10x builder, not someone babysitting a flaky tool. | Copilot autocomplete plus ChatGPT/Claude in a browser tab, copy-pasting context manually. | A noticeably better context/agent experience than Copilot; switching is one download, near-zero cost. |
+| Eng Manager / Team Lead | When I onboard juniors and standardize tooling, I want consistent adoption and usage visibility, so I can prove and defend team velocity gains. | Anxiety: uneven adoption making the team look slow. Wants to be the lead whose team ships visibly faster. | Spreadsheets, informal polling, anecdotal velocity claims; ad hoc tool choices per developer. | Team analytics and admin controls that quantify gains; org-plan pricing that beats per-seat sprawl. |
+| Agentic Tool Builder / Integration Eng | When I automate repetitive PRs and wire agents into CI, I want a robust programmatic/CLI surface, so I can run dev tasks without a human in the editor. | Anxiety: betting infra on a thin API that breaks. Wants to be seen as the automation pioneer who scaled the team's output. | Model-provider first-party CLIs (Claude Code, Codex CLI, Gemini CLI) and custom scripts against raw model APIs. | A mature, stable Cursor CLI/agent API at parity with first-party tools; otherwise they bypass Cursor entirely. |
+
+**Agentic/Integration Note:** The Agentic Tool Builder consumes Cursor as an API/CLI, not a UI, so editor polish is irrelevant to them. If Cursor's programmatic surface lags first-party CLIs from the model providers, this persona routes around the IDE to the raw model, and the value (and margin) migrates to whoever owns the agent runtime. This is the clearest path by which Cursor's moat erodes from below: agent-task spend bypasses the seat the editor monetizes.
+
+**Note on consumer rigor:** This is a B2B/Digital analysis, so SAY/DO and price-elasticity caveats apply to procurement intent, not consumer surveys. The relevant behavioral evidence is revealed: actual paid conversion and retention by segment, not stated CTO enthusiasm. The Switching Triggers above are hypotheses; only Cursor's net revenue retention by persona would validate them.
+
+**Critical Assessment**
+
+Cursor is solving the right problem for the Staff/Senior Engineer (real context, accurate multi-file edits) and that job is genuinely intense, which is why bottoms-up adoption scaled so fast. The risk is that the loved job is also the least defensible: it is a one-download switch with near-zero lock-in, and the personas who hold the budget (CTO) and the veto (Security) have jobs Cursor serves more weakly, admin proof, governance, and no-train guarantees. The most dangerous mismatch is the Agentic persona: their primary job is migrating from "editor seat" to "agent-task," and that job is currently better served by the same model providers who are Cursor's suppliers and emerging competitors. So Cursor delivers strongly on the highest-pain job while the highest-budget and fastest-growing jobs remain partially unmet, exactly the gap incumbents (Copilot's enterprise default) and model providers (first-party CLIs) are positioned to fill. The investment question is not whether developers love Cursor; it is whether Cursor can convert that love into governed enterprise contracts and a defensible agent surface before the layer it occupies is compressed from both above and below.
+
+**Sources**
+- Jobs To Be Done (Christensen framing, situational JTBD format): https://hbr.org/2016/09/know-your-customers-jobs-to-be-done
+- When Code Gets Cheap, What Comes After SaaS? (Sean O'Neill) - seat-to-agent-task spend migration and moat erosion from below: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/

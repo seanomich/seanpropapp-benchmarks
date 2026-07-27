@@ -1,0 +1,29 @@
+These are hypothetical customer quotes that imagine what key personas might say if the Pendo + LaunchDarkly proposition solved their pain points. They are illustrative, not validated testimonials. Three of these quotes will be carried into the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+The quotes collectively cover the proposition's load-bearing benefits: safe progressive delivery (VP Eng), board-level R&D ROI via release-aware adoption data (CPO), and elimination of manual Eng-Product coordination (Product Ops) - the validated wedge. The CPTO "single governed lifecycle" quote is included to represent the combined-platform thesis, but it is the weakest because that dual-budget persona is unverified and often absent below enterprise. Over-representation risk: VP Eng and CPO each appear twice; this is intentional, as they are the two best-funded buyers. Under-represented: experimentation/growth-team benefits (versus Statsig/Amplitude) and regulated-enterprise governance/audit value are not voiced and would strengthen later-stage positioning.
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| CPO / VP Product - cannot prove which shipped features actually got adopted | Release-aware adoption data; % features hitting 30-day adoption target | "Every board meeting I was guessing whether last quarter's roadmap landed. Now I see which release reached which users and that 71% of features hit their 30-day adoption target. R&D spend finally has a scoreboard," said Elena Roth, CPO at a mid-market SaaS company. | Strong - maps to validated wedge and a measurable board metric |
+| Product Ops / Adoption Mgr - manual Eng-Product stitching to learn what shipped | Auto-joined release-to-adoption data, no coordination | "I used to chase engineers in Slack to find out what shipped and to whom, then rebuild it by hand. Now release events join to adoption automatically, so I cut that reporting from three days a sprint to near zero," said Marcus Feld, Product Ops Lead at a B2B software firm. | Strong - directly removes the manual pain the wedge targets |
+| VP Eng / Head of Platform - risky releases break prod, no instant rollback | Progressive rollout + instant kill; deploy decoupled from release | "A bad rollout used to mean a war room and an all-night roll-back. Now we ship to 1% first and kill a bad release in seconds, and our change-failure incidents dropped by half," said Priya Anand, VP Engineering at an enterprise software company. | Medium - real and valued, but this is standalone LaunchDarkly value, not the combined thesis |
+| VP Eng - tool sprawl and rising per-context flag costs | Consolidation onto one governed release-to-adoption platform | "We were paying for flags in one tool and analytics in another, with bills climbing every quarter. Consolidating onto one platform cut our blended tooling spend and gave my team and product one shared view," said Priya Anand, VP Engineering at an enterprise software company. | Medium - consolidation appeals, but savings depend on real cross-sell attach |
+| CPO - no causal link between a release and the user outcome | Cross-domain dataset: release to user to adoption to feedback | "I could see usage and I could see deploys, but never the line connecting them. Now I know a specific release drove a 12-point lift in feature stickiness, so I can defend or cut investments with evidence, not anecdotes," said Elena Roth, CPO at a mid-market SaaS company. | Strong - articulates the proprietary data moat in customer terms |
+| Platform / DevOps Engineer - flag debt and unreliable targeting | Reliable targeting plus fast flag cleanup | "Stale flags piled up and targeting misfired in production more than I'd admit. Cleanup is now part of the workflow and our flag debt is down by two-thirds, so I trust what's actually live," said Tomas Lindqvist, Senior Platform Engineer at a fintech company. | Medium - genuine operator pain, but commoditized by OSS; thinner differentiation |
+| CPTO / Digital-Transformation Leader - fragmented ownership across Eng and Product | One governed lifecycle, single accountable view | "Engineering owned releases, product owned adoption, and no one owned the whole story. Now I have one governed release-to-adoption view across both teams, so accountability for outcomes sits in one place," said David Mensah, Chief Product and Technology Officer at a software company. | Weak - depends on the unverified single dual-budget buyer; may not exist below enterprise |
+
+**Recommended Top 3**
+
+1. **CPO (Elena Roth)** - the release-aware adoption / R&D scoreboard quote. It voices the validated wedge, names the proof metric (30-day adoption target), and speaks to the budget holder whose board pressure funds the deal.
+2. **Product Ops (Marcus Feld)** - the eliminated-manual-coordination quote. It substantiates the wedge from the daily-user angle with a concrete time saving, making the benefit tangible rather than strategic.
+3. **VP Eng (Priya Anand)** - the progressive-rollout / instant-kill quote. It covers the distinct engineering buyer and a different concern (release safety), giving the press release credible balance across both sides of the platform.
+
+These three span three personas and three concerns: proving ROI, removing manual toil, and shipping safely.
+
+**Sources**
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - persona job and pain framing for quote construction.
+- [When Code Gets Cheap, What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - data-moat framing underpinning the cross-domain dataset quote.

@@ -1,0 +1,34 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether DocuSign can convert a signature/admin relationship into a legal-ops/GC negotiation buyer, and whether its executed-agreement corpus can become a benchmark customers will pay for, before agentic tools commoditize redlining. This matters because the entire $40-80M incremental ARR thesis and the PE re-rating from "signature utility" to "agreement-intelligence platform" rest on these two unproven leaps. The two-track approach runs Early Adopter validation first (weeks 1-4: high-pain mid-market legal-ops already attempting DIY GenAI redlining) to generate fast product-market-fit signal and case studies, then Core TAM validation (weeks 3-8: the broader mid-market and enterprise legal/GC budget pools) to confirm the business case and de-risk the investment thesis.
+
+**Top 5 riskiest assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Signature/admin relationship converts to a legal-ops/GC buying relationship (the adjacency gap). **Core TAM. [Desirability + Viability]** | Fatal. No buyer, no budget; product delights users but never converts. Whole thesis collapses. | 20-25 interviews: existing DocuSign IAM/CLM account GCs and Heads of Legal Ops + 8-10 Ironclad/Sirion customers (chose alternatives). Probe who owns/funds negotiation line. | 60%+ confirm legal-ops/GC (not IT/admin) controls a fundable negotiation/CLM budget line they would point at DocuSign. Weeks 3-6. |
+| The executed-agreement corpus can become a queryable, privacy-compliant benchmark customers trust and pay for. **Core TAM. [Feasibility + Viability]** | Core moat is illusory; product becomes commoditized redlining with no defensible edge versus AI-natives. | Concept test of de-identified benchmark output ("92% of comparable counterparties accepted this cap") with 15 GCs + privacy/security review; legal/InfoSec sign-off interviews. | 50%+ say benchmark changes their decision AND passes confidentiality/antitrust objections. Weeks 4-8. |
+| High-pain mid-market legal-ops already attempting DIY GenAI redlining will adopt fast and become references. **Early Adopter. [Desirability]** | Slow adoption, no early case studies; core TAM pitch loses proof points and momentum. | 12-15 interviews + clickable prototype test with legal-ops/contract managers already using Copilot/ChatGPT for redlines. Observe actual workflow, not stated intent. | 5+ commit to a paid pilot; 70% complete core task in prototype unaided. Weeks 1-4. |
+| Buyers will pay per legal/deal-team user (not per signature) at $20-60K mid-market ACV. **Both. [Viability]** | Pricing model breaks unit economics; SOM and payback assumptions invalid. | Van Westendorp + paid-pilot LOIs with 15 prospects. Behavioral, not survey-only: require signed pilot order, not stated WTP. | 8+ signed paid pilots at target ACV band; pilot price within 30% of stated WTP. Weeks 4-8. |
+| Cycle-time and out-of-policy-clause outcomes (11 days to under 3) are achievable with this corpus/product. **Both. [Feasibility]** | Headline claims unprovable; references and PR collapse; credibility damage. | Instrumented pilots measuring baseline vs. post-deployment cycle time and deviation rates across 4-6 design-partner accounts. | 3+ accounts show 40%+ cycle reduction and measurable deviation drop. Weeks 5-12 (extends past window). |
+
+**Evidence-type note.** Assumptions 1-3 currently rest on indirect/attitudinal evidence only (relationship counts, low CLM attach rate, paid incumbents proving budget exists). That is weak signal. Each must be upgraded to behavioral validation: a signed paid pilot or LOI, not a survey answer. Apply a 30-50% skepticism discount to any stated willingness-to-pay; treat a signed pilot order as the only credible WTP proof. Validate in each target geography (NA and Western Europe separately) given data-residency and confidentiality sensitivities; do not extrapolate US legal-buying behavior to the EU.
+
+**Interview script (for Assumption 1: the buying-office adjacency gap, the most devastating if wrong).** Target: GCs and Heads of Legal Ops at mid-market firms, mix of existing DocuSign accounts and Ironclad/Sirion customers. Open-ended, non-leading:
+
+1. Walk me through the last time a contract negotiation took longer or went worse than it should have. What actually happened, step by step?
+2. Who in your organization owns the tools and budget for contract negotiation and redlining today, and how is that different from who owns e-signature?
+3. The last time you bought or seriously evaluated a contract/negotiation tool, who initiated it, who decided, and who signed the check?
+4. When you think "DocuSign," what job does it do for you, and would you instinctively turn to them for negotiation help? Why or why not?
+5. If a tool could tell you what terms comparable counterparties have actually accepted before you send a redline, what would that change, and what would worry you about it?
+6. What budget line would a negotiation-intelligence tool come out of, and what would you have to stop funding to pay for it?
+7. What would have to be true for you to run a paid pilot in the next two quarters?
+
+Probe for revealed behavior (past purchases, current spend) over aspiration; if an answer is "we would love that," redirect to "when did you last pay for something like that?"
+
+**Sources**
+- IDEO Desirability/Feasibility/Viability framework: https://designthinking.ideo.com - risk-type classification of each assumption.
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - interview script grounded in functional jobs, not features.
+- Amazon Working Backwards (PR-FAQ origin of these risks): https://www.aboutamazon.com/news/workplace/working-backwards
+- When Code Gets Cheap, What Comes After SaaS? (Sean O'Neill): https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - data/trust moat as the validation priority over commoditizing features.
+- Prior Market Sizing, ICP, JTBD, Competitive Landscape, and Future Press Release outputs (this analysis package); confidence medium, no live web scan through early 2026.

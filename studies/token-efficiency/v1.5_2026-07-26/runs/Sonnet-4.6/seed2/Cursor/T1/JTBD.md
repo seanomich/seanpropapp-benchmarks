@@ -1,0 +1,31 @@
+**Selected Personas for JTBD Deep Dive**
+
+1. **CTO/VP Eng, Enterprise** (Buying Office) - Controls largest tooling budget; enterprise defensibility thesis lives or dies with this persona's conviction
+2. **IT/Security/Procurement, Enterprise** (Buying Office) - Conversion gatekeeper for the $3-4B enterprise TAM; no deal closes without sign-off here
+3. **Eng Manager/Team Lead, Mid-Market** (User) - Daily adoption champion closest to the velocity signal that drives renewals and team expansions
+4. **Individual Engineer, PLG** (User) - Confirmed beachhead with $500M ARR; richest revealed-behavior switching data available
+5. **DevOps/Platform Eng, Agentic** (User/Ecosystem) - Emerging high-value segment; programmatic API access unlocks org-scale task-based revenue beyond seats
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| CTO/VP Eng, Enterprise | When facing a headcount freeze with board pressure on output, I want auditable productivity data so I can defend tooling spend and sustain delivery pace | Anxiety: being outpaced by peer firms already standardized on AI IDEs. Social: seen as a modernizing leader, not a laggard | GitHub Copilot under existing Microsoft enterprise contract; or ad-hoc ChatGPT plus Copilot with no unified policy | A peer CTO publishes verified velocity metrics from Cursor; or a missed delivery cycle forces a tooling review |
+| IT/Security/Procurement, Enterprise | When evaluating an AI developer tool for deployment, I want proof that code never leaves approved infrastructure so I can approve procurement without IP or compliance exposure | Anxiety: being the person who approved a tool that caused a breach. Social: seen as enabling innovation, not just blocking it | Block unapproved AI tools via policy; permit Copilot only, which passes existing Microsoft enterprise security controls | On-prem inference ships and passes internal security review; SOC 2 report plus audit logs clear legal and compliance |
+| Eng Manager/Team Lead, Mid-Market | When planning sprint capacity, I want engineers spending time on hard problems rather than boilerplate so I can hit delivery commitments without headcount expansion | Anxiety: pushing team toward burnout on repetitive tasks. Social: known as a leader who attracts and retains top engineers | GitHub Copilot for autocomplete; ChatGPT tab-switching; no single tool handles multi-file context natively | Measures a PR throughput increase from a Cursor pilot; or loses a star engineer citing better tooling elsewhere |
+| Individual Engineer, PLG | When working in an unfamiliar codebase or shipping solo, I want an AI that holds full context without re-explanation so I can move at senior-engineer pace regardless of ramp time | Anxiety: being visibly slower than peers. Social: perceived as high-velocity and capable regardless of seniority or tenure | GitHub Copilot autocomplete; tab-switching between ChatGPT and editor; Stack Overflow; internal docs search | First use of Composer on a multi-file refactor that would have taken hours; or a direct peer demonstration |
+| DevOps/Platform Eng, Agentic | When automating developer workflow tasks at org scale, I want to invoke AI agents via API without maintaining a bespoke model pipeline so I can ship internal productivity tools without a dedicated AI team | Anxiety: building fragile homegrown automation that breaks with every model update. Social: team known for shipping leverage, not infrastructure plumbing | Custom OpenAI/Anthropic API integrations; LangChain-style orchestration scripts; or no automation at all | Background Agent API reaches stable, versioned release with task-based pricing and webhook support |
+
+**Agentic/Integration Note**
+
+The DevOps/Platform Eng persona requires a documented, stable Background Agent API with task-level pricing, webhook callbacks, and audit trail support. Without this surface, enterprise platform teams build directly against foundation model providers (Anthropic, OpenAI), bypassing Cursor entirely. This is simultaneously Cursor's clearest retention risk with its most technically capable buyers and its best path to consumption-based revenue that decouples growth from seat count - a structural upgrade to the business model that the ICP module flagged as the 12-month signal worth tracking.
+
+**Critical Assessment**
+
+The JTBD analysis exposes a meaningful gap between where Cursor has proven product-market fit and where enterprise budget is concentrated. The $500M ARR via PLG reflects revealed behavior: Individual Engineers genuinely prefer Cursor's multi-file context awareness over Copilot's line-completion model, and they are paying for it. That is a real job, solved well. However, the CTO and IT/Security personas, who control the enterprise tier representing the largest TAM segment, have a different primary job: proving auditable ROI and maintaining IP/compliance controls. Neither job is addressed by Cursor's current product narrative, which is experience-oriented and resonates with users but does not land with procurement. Cursor is not solving the wrong problem; it is solving a secondary problem for the people who write the large checks. Closing the enterprise conversion gap requires third-party productivity benchmarks and production-ready data controls, not better autocomplete, and that investment must be prioritized before Microsoft formalizes Copilot's enterprise contract motion.
+
+**Sources**
+
+- [Jobs To Be Done - HBR, Christensen 2016](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - Framework for primary and emotional JTBD structure applied throughout table
+- [Cursor Pricing](https://www.cursor.com/pricing) - Tier structure and pricing used to inform switching triggers and workaround framing
+- [Hidden Revenue Leaks - Sean O'Neill](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - Informs assumption-testing discipline applied in Critical Assessment

@@ -1,0 +1,15 @@
+**PITCH A - For Existing and Prospective Clients**
+
+Your legal team loses days per contract because redlines live in email and Word while signature lives in DocuSign, forcing manual re-entry and version chaos every cycle. The AI Contract Negotiation Workspace resolves redlines inside the same system that signs the agreement, using benchmark data from the largest corpus of negotiated-and-signed contracts available, so counsel sees what similar counterparties actually accepted, not a generic template guess. If you already run DocuSign IAM or Navigator, this is a zero-switching-cost upgrade, not a new vendor evaluation. Waiting means your next CLM renewal locks you into Ironclad or Icertis for another multi-year term, or leaves your legal team assembling a fragile DIY stack from Microsoft Copilot clause-checkers with no audit trail.
+
+*Likely objection:* "We don't trust redlining accuracy from a vendor we associate with signing, not legal judgment."
+*Rebuttal:* Accuracy is earned through disclosed benchmark data at GA, not asserted through brand trust, and DocuSign's advantage is that its corpus reflects contracts actually negotiated and executed, not scraped public templates. Pilot it against your own contract history before committing budget; the outcome should be verifiable, not taken on faith.
+
+**PITCH B - For the PE Board, Executives, and Shareholders**
+
+This is a low-capital-risk expansion into an est $1.2-1.8B SAM, monetized primarily through upsell into DocuSign's existing 1M+ customer base at near-zero incremental CAC. Near-term SOM is est $40-80M ARR within 12-24 months, funded mostly by attach-rate conversion, not new logo acquisition, which de-risks the initial return profile while data accumulates. Longer-term, this strengthens exit positioning by shifting DocuSign's narrative from "signature company facing commoditization" to "negotiation data company with a defensible corpus moat," directly countering the bear case that Microsoft Copilot and DIY agentic tools erode the core business. New logo growth is secondary in year one but becomes the long-term wedge into Ironclad's and Icertis's enterprise base once benchmark accuracy is proven.
+
+*Likely objection:* "Attach-rate and accuracy data don't exist yet; this is a thesis, not a proof point."
+*Rebuttal:* That is precisely why the fund should gate further capital on a disclosed GA accuracy benchmark and a documented negotiation-state API before scaling go-to-market spend beyond the existing IAM base. The capital ask is small relative to the moat-defense value: this either produces evidence that justifies expansion, or it fails cheaply and quickly against a base that already pays for DocuSign.
+
+Sources: Prior-module research (Market Sizing & TAM, ICP, Competitive Landscape, Positioning Statement modules); no fresh external sources consulted for this module.

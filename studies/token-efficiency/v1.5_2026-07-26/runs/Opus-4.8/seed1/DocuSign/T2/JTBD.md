@@ -1,0 +1,28 @@
+**Top 5 personas selected for JTBD deep dive (B2B rules applied)**
+
+- **VP Sales Ops / Revenue Ops** (Buying Office) - owns the DocuSign relationship and feels deal-velocity pain most acutely; fastest, largest near-term wallet.
+- **General Counsel / VP Legal** (Buying Office) - controls the legal/risk budget and can veto AI redlining; core to upstream credibility.
+- **Contract Manager / Legal Ops** (User) - primary daily user where Lexion-derived redlining maps directly; highest usage intensity.
+- **In-house Counsel / Paralegal** (User) - first-pass review workload; the persona Spellbook/Copilot is actively capturing.
+- **Integration Engineer / RevOps Developer** (Agentic) - load-bearing for defensibility as buy-side AI agents begin negotiating against the Workspace.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| VP Sales Ops / RevOps | When a deal stalls in legal review, I want standard contracts to self-serve through negotiation, so I can close faster and hit quota. | Stop being blamed for slow cycles; be seen as the leader who unblocked revenue. | Manual chasing of legal over email/Slack; CPQ + Word redlines; signature via DocuSign. | A quarter lost to legal bottleneck, or a renewal/QBR where AM credibly demos cycle-time reduction. |
+| General Counsel / VP Legal | When contract volume outpaces my team, I want to enforce playbooks and surface risk automatically, so I can control exposure without adding headcount. | Eliminate fear of a missed liability clause; be seen as enabler, not blocker. | Junior counsel + outside firms; clause libraries in Word; tribal knowledge. | A risk incident or audit, hiring freeze with rising volume, or board pressure to cut legal spend. |
+| Contract Manager / Legal Ops | When I redline the tenth NDA this week, I want auto-comparison and fallback-clause suggestions, so I can finish faster with fewer errors. | Relief from drudgery; recognition as the dependable operator who never misses a version. | Word track-changes, manual clause hunting, spreadsheet version logs, shared drives. | Tooling that demonstrably cuts redline time and lives where signature already happens. |
+| In-house Counsel / Paralegal | When I do repetitive first-pass review, I want AI to flag deviations and propose edits, so I can focus on judgment calls. | Avoid looking junior or slow; be trusted with higher-value work. | Spellbook/Copilot inside Word; manual review; senior-counsel escalation. | A peer team adopting an AI copilot, or review backlog that makes the status quo untenable. |
+| Integration Engineer / RevOps Dev | When a deal triggers in CRM/CPQ, I want to launch and track negotiation via API, so I can embed it in the deal desk without humans rekeying. | Avoid brittle-integration blame; be seen as the builder who automated the pipeline. | Custom webhooks, Zapier glue, point integrations to e-signature APIs only. | Mature, documented negotiation APIs/MCP endpoints; or a competitor exposing them first. |
+
+**Agentic/Integration Note:** The negotiation Workspace must expose first-class negotiation APIs and MCP (Model Context Protocol) endpoints, not just signature APIs, covering clause retrieval, redline proposal/acceptance, playbook checks, and status events. If the Workspace cannot be driven programmatically, two failure modes follow: internal deal-desk automation routes around it (humans rekey, value leaks), and buy-side AI agents negotiate against a counterparty that has no machine interface, forcing DocuSign back into a manual, human-paced posture precisely where speed becomes the battleground. API surface is therefore a moat input, not a feature.
+
+**Critical Assessment**
+
+The strongest, best-funded job here belongs to VP Sales Ops (deal velocity), not the General Counsel (risk control) the initiative implicitly centers, and these jobs pull in opposite directions: sales wants self-serve speed, legal wants enforced control, and an AI Negotiation Workspace that optimizes one will be vetoed or ignored by the other. The Workspace genuinely serves the daily-user jobs (Contract Manager, paralegal) where redlining drudgery is acute, but that is also the most commoditizable layer, already contested by Spellbook and Microsoft 365 Copilot inside Word, where many of these users already work. The likely real problem DocuSign is uniquely positioned to own is not "negotiate the contract" (crowded, upstream, low-credibility for DocuSign) but "connect negotiation to the execution event it already controls," meaning the differentiated job is workflow continuity and machine-to-machine negotiation, not AI drafting quality. If the initiative is scoped as a better redline tool, it addresses a secondary concern against entrenched incumbents; if scoped as the programmable connective tissue between negotiation and signature (the agentic API thesis), it attacks a job no one else owns. The investor flag: validate win-rate and IAM attach data before assuming buyers accept DocuSign upstream, because the JTBD evidence here is hypothesis, not validated customer behavior.
+
+**Sources**
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - JTBD situation/motivation/outcome and emotional-job framing (Christensen)
+- [DocuSign IAM / Lexion newsroom](https://www.docusign.com/newsroom) - capability mapping to user personas
+- [Hidden Cost of Unusable B2B Software](https://www.linkedin.com/pulse/hidden-cost-unusable-b2b-software-sean-o-neill-mpiue/) - daily-user UX as adoption driver for Contract Manager/paralegal jobs

@@ -1,0 +1,31 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether multi-site senior-living operators will buy a non-contact lift-and-transport humanoid at all-in cost below a marginal agency hour, and whether the clinical-director veto and liability framework can be cleared. This matters because the entire $15-30B SAM and the PE thesis rest on organizational permission, not on robot capability, which remains unproven. We sequence Early Adopter validation first (weeks 1-4: Japanese institutional chains and US post-acute/discharge units with acute labor pain and innovation appetite) to generate signal and a reference case, then Core TAM validation (weeks 3-8: large US Sunbelt senior-living chains) to confirm the fundable business case. Behavioral evidence (signed paid-pilot LOIs, caregiver-hour displacement) outranks any stated interest.
+
+**Top 5 riskiest assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Clinical/Care Directors will approve a non-contact humanoid given a Tesla-owned liability framework. **[Desirability + Viability]** *(Core TAM + Early Adopter)* | Single veto kills deployment regardless of CFO budget; SAM collapses. This is the central blind spot. | 15-20 interviews with Directors of Clinical/Care Services across target chains, plus 5 risk/insurance officers. Present liability term sheet and non-contact scope. Probe incident-evidence threshold. | 60%+ say liability framework + non-contact scope removes their veto and name the clinical evidence they would require. Weeks 1-5. |
+| Operators will pay all-in cost below one marginal agency hour AND that price covers true teleop cost-to-serve. **[Viability]** *(Core TAM)* | Unit economics are illusory; if teleop labor exceeds savings, no sustainable margin. | 12-15 CFO/VP Ops interviews on agency-rate pain and price ceilings; internal teleop time-and-motion modeling from any factory data. Behavioral test: paid-pilot LOI, not stated WTP. | 50%+ commit to a paid pilot at modeled price; teleop hours/unit modeled below price headroom. Weeks 3-8. |
+| Dexterity/reliability reach care-grade on non-contact lift-and-transport in a live facility. **[Feasibility]** *(both)* | Core job undeliverable; thesis defers years. Gating unknown from framing. | Supervised in-situ task trial (transport, fetch, mobility-support) in 1-2 partner wings; measure completion rate, intervention frequency, navigation safety around frail residents. | 90%+ task completion, zero resident-contact incidents over 60-90 day supervised trial. Weeks 4-8 (parallel pilot). |
+| Early adopters (Japan institutional / US post-acute) adopt faster with fewer switching barriers than core TAM. **[Desirability]** *(Early Adopter)* | We sequence wrong, burn months courting slow buyers, lose first-reference momentum. | 10-12 interviews with Japanese chain ops leaders (subsidy timing) and US discharge/rehab directors; compare decision speed, capex authority, union exposure vs Sunbelt chains. | Identify 2-3 sites willing to host a paid pilot within 90 days. Weeks 1-4. |
+| Caregivers/unions frame Optimus as assist-not-replace rather than job threat. **[Desirability]** *(both)* | Floor-level sabotage, grievances, or staffing-mandate conflict stall pilots post-purchase. | 15-20 caregiver/aide interviews + 3-4 union rep conversations at target sites; test framing, teleop-handoff friction, observed strain-reduction. Behavioral: shadow shifts. | Majority describe net strain reduction; no union opposition flagged that blocks pilot. Weeks 2-6. |
+
+**Evidence-quality flags.** Family/resident WTP and any survey-stated operator interest are attitudinal; apply a 30-50% skepticism discount and treat as unvalidated until backed by a signed paid pilot. Assumptions 1, 2, and 5 currently rest on internal hypothesis only and must reach behavioral evidence (LOIs, observed shifts, live trial) before scaling capital. Validate Japan locally; do not extrapolate US clinical or labor signals into Japanese cultural acceptance, or vice versa.
+
+**Interview script - Assumption #1 (clinical-director veto, most devastating if wrong).** Audience: Directors of Clinical/Care Services and risk officers.
+
+1. Walk me through the last time a new piece of equipment or technology was introduced on your floor. Who had to sign off, and what would have killed it?
+2. When you hear "humanoid robot moving residents," what is your immediate concern, and what is the worst-case scenario you picture?
+3. Today, when a resident is transferred or transported, what goes wrong, how often, and who is accountable when it does?
+4. If the vendor contractually owned all liability for any incident, how would that change your position, and what would you still need to see?
+5. The robot would never perform a hands-on clinical act (no bathing, feeding, medication) and only does non-contact transport. Does narrowing the scope this way reassure you or raise new questions?
+6. What specific evidence (incident rates, trial duration, regulatory sign-off) would you personally require before allowing this in a live wing?
+7. Whose objection, besides yours, would most likely stop this, and what would change their mind?
+
+**Sources**
+- [IDEO Desirability/Feasibility/Viability](https://designthinking.ideo.com) - framework for classifying risk type per assumption.
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - structuring switching-trigger interview probes.
+- [Hidden Revenue Leaks - Sean O'Neill](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - testing assumptions before scaling capital.
+- [Leaders must Walk the Value Chain - Sean O'Neill](https://www.linkedin.com/pulse/leaders-must-walk-value-chain-sean-o-neill/) - direct observation and in-situ validation over internal consensus.

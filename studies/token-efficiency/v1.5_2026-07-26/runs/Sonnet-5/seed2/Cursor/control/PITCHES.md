@@ -1,0 +1,13 @@
+**PITCH A - For Existing and Prospective Clients**
+
+Your engineers are already choosing between Copilot's bundled autocomplete and manually stitching together Claude or GPT access with zero audit trail. Cursor gives you one governed surface, interactive editing, background agents, and CLI automation, where every model's output is tracked in a single record. You route work to whichever frontier model performs best today, without re-platforming when a better one ships next quarter. Teams report faster multi-file refactors and less context-switching versus autocomplete-only tools. Waiting locks you into a single-vendor roadmap for a full contract cycle while competitors already shipping on Cursor pull ahead on cycle time.
+
+**Objection:** "We'll build this internally against the model APIs directly."
+**Rebuttal:** Replicating Cursor's low-latency fast-apply edit engine and years of codebase-indexing tuning takes a mid-market team an estimated 6-12 months to reach "good enough," and even then you have no cross-model governance layer. That's engineering capacity spent rebuilding infrastructure instead of shipping your product.
+
+**PITCH B - For the PE Board, Executives, and Shareholders**
+
+Cursor sits in the fastest-growing segment of enterprise software spend, AI-native development tools, with a proven bottom-up motion converting individual developer adoption into six and seven-figure enterprise contracts. Usage-based pricing on agentic workloads lifts ACV above flat-fee SaaS comparables as background agents multiply billable tasks per seat. Security-conscious mid-market and unbundled enterprise accounts (est $11B SAM) remain underserved by Microsoft's near-zero-cost bundle, giving clear new-logo runway. Capital accelerates the shift from commoditizable inference wrapper to a governed, model-agnostic trust and audit layer, the differentiator most defensible against incumbents and Cursor's own model suppliers, and the narrative exit buyers will pay a premium for.
+
+**Objection:** "Microsoft can bundle Copilot into every enterprise agreement and erase this opportunity."
+**Rebuttal:** The unbundled, security-conscious mid-market and multi-model enterprise segment ($11B SAM) explicitly avoids single-lab lock-in and isn't Microsoft's target buyer today. Cursor's defensibility depends on closing the audit and governance gap before Anthropic or OpenAI build it natively, which is the execution risk this capital is meant to fund.

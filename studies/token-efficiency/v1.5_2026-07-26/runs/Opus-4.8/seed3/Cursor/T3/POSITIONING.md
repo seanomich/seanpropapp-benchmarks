@@ -1,0 +1,21 @@
+**RECOMMENDED POSITIONING**
+For software teams shipping under competitive pressure, Cursor is the AI-native coding environment that turns frontier models into reliable, codebase-aware engineering velocity. Unlike GitHub Copilot's bundled autocomplete or model-owner CLIs like Claude Code and Codex, Cursor delivers the most loved agentic flow and is becoming the programmable surface and admin layer teams standardize on, from first prompt to production pipeline.
+
+**POSITIONING IF WE WERE 10x BOLDER**
+Cursor is the operating system for software creation. For any organization that builds software, Cursor is where humans and agents write, review, and ship code together, on a surface you can govern, meter, and run anywhere, including on-prem and sovereign. Unlike the model labs that sell raw intelligence and the incumbents that bundle yesterday's autocomplete, Cursor owns the workflow layer and the edit-acceptance data that makes coding agents trustworthy, becoming the control plane every engineering org runs its agent fleet through.
+
+**Critique of each**
+Recommended is strong because it is defensible from today's reality (real bottom-up love, real agentic UX lead) and points at the right moat (programmable surface plus admin layer). The risk: it still sits atop models Cursor does not own, so the differentiation is UX and data, not cost. Assumption that must hold: Cursor converts beloved usage into a versioned agent/CLI surface and proprietary edit-acceptance data before labs commoditize the layer beneath it.
+The 10x bolder version is strong because "control plane for agent fleets" reframes Cursor from editor (a feature labs can ship) to infrastructure (a system of record they cannot easily clone), and it unlocks the est $6-9B enterprise and sovereign pool. The risk: it demands capital-intensive model ownership or fine-tuning, on-prem engineering, and an enterprise motion Cursor has not yet proven. Assumption that must hold: developers and platform teams accept a single governed surface rather than stitching together best-of-breed agents themselves.
+
+**10x Alternative Positioning**
+Cursor is the only place your AI agents are allowed to touch production code. Not an editor, a governance and trust layer: every agent action is policy-checked, logged, attributed, and reversible, so a VP Eng can let agents write 60% of the code without losing their job when one ships a breach. Unlike Copilot and the raw model CLIs that optimize for generation speed, Cursor optimizes for accountable autonomy. This is riskier because it stakes the brand on enterprise trust infrastructure Cursor has not yet built, and it could alienate the prosumer base that loves Cursor for speed, not controls. It may be more effective because trust, not generation quality, is the actual gate on the highest-value budget, and "accountable autonomy" is a claim no model owner is positioned to make credibly.
+
+**What are we NOT?**
+Cursor is not a no-code or "build an app from one prompt" tool for non-engineers (that is Replit/Lovable territory). It is not a fully autonomous software engineer that replaces the developer (that is Devin's bet). It is not a raw model or API vendor, and it is not a Microsoft/AWS-style bundled procurement default. A prospect expecting Cursor to be the cheapest option, a sovereign air-gapped deployment today, or a hands-off agent that needs no human in the loop will be disappointed. We win where skilled engineers stay in control and want agentic leverage with governance, not where the goal is removing engineers entirely.
+
+The crisp client outcome: measurable engineering velocity gain (cycle-time and throughput per developer) with auditable agent governance, the proof point a VP Eng can defend in a board review versus free, bundled Copilot.
+
+**Sources**
+- [When Code Gets Cheap, What Comes After SaaS? (Sean O'Neill)](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - workflow/data moat thesis behind the control-plane positioning.
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - anchoring positioning in buyer jobs (VP Eng ROI, Security trust).

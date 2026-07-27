@@ -1,0 +1,25 @@
+**Selected personas for JTBD deep dive** (B2B rule: 2+ Buying Office, 2+ User, 1 flex)
+
+1. **CPO / VP Product (Buying Office, H)** - Largest analytics budget pool and the natural champion for the unified lifecycle thesis; selected as the primary economic buyer.
+2. **CTO / VP Platform Engineering (Buying Office, H)** - The new, skeptical buyer who controls release infra spend; whether this deal is cross-sell or just consolidation turns on winning this persona.
+3. **Product Manager / PLG Lead (User, daily)** - Highest-frequency value and retention driver; feels the flag-to-analytics hand-off pain most acutely.
+4. **Platform / Release Engineer (User, daily)** - LaunchDarkly's core daily user; validates whether the combined platform earns engineering trust at the workbench level.
+5. **Director Product Ops / Digital Ops (flex, M)** - The emerging shared budget owner; this persona is the single most important test of the entire investment thesis (consolidated spend vs. two siloed line items).
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| CPO / VP Product | When I justify product investment to the board, I want to connect release decisions to adoption and revenue outcomes, so I can prove feature ROI. | Anxiety: being seen as "feelings-driven." Wants to be the data-credible peer of the CFO/CTO. | Manual stitching of Pendo/Amplitude data to release logs in spreadsheets and BI. | Board-level demand for feature-level ROI plus a renewal forcing tool rationalization. |
+| CTO / VP Platform Engineering | When I ship to production, I want to control blast radius and roll back safely, so I can protect reliability and velocity. | Fear of the outage that names them. Wants to be seen as the steward of safe, fast delivery. | LaunchDarkly (or Split/Harness) standalone, governed entirely within engineering. | A reliability incident, or a mandate to standardize release governance org-wide, not analytics. |
+| Product Manager / PLG Lead | When I roll out a feature, I want to flag, target, and read adoption in one flow, so I can iterate without cross-tool hand-offs. | Frustration of context-switching; wants to look fast and rigorous to peers and leadership. | Toggling between LaunchDarkly and Pendo/Amplitude, reconciling IDs by hand. | A unified flag-plus-analytics flow that removes reconciliation work; team-wide PLG mandate. |
+| Platform / Release Engineer | When I instrument a rollout, I want flags wired cleanly into CI/CD with low overhead, so I can ship without babysitting deploys. | Wants respect as efficient, not slowed by "PM tooling." Fear of bloated, mistrusted platforms. | LaunchDarkly SDKs in pipeline; analytics treated as someone else's concern. | Only switches if the combined tool keeps engineering-grade DX; rejects anything PM-branded that adds friction. |
+| Director Product Ops | When I run the measure-release-iterate loop org-wide, I want one consolidated platform and contract, so I can cut vendor sprawl and ownership gaps. | Wants to be seen as the leader who unified a fragmented stack; fear of owning a failed consolidation. | Coordinating two vendors, two contracts, two data models manually across teams. | A consolidation mandate in a down budget where one combined contract beats two renewals. |
+
+**Critical Assessment**
+
+The deal solves a genuine workflow job for the two daily-user personas: the PM and release engineer feel the flag-to-analytics hand-off as real, recurring friction, and a unified flow is credible value. The problem sits with the buying office. The CPO's primary job (prove ROI) and the CTO's primary job (safe delivery) are largely well-served today by best-of-breed point tools, and bolting Pendo analytics onto LaunchDarkly does not deepen the CTO's core reliability job at all. For the buying office, the switching trigger is a consolidation mandate, not a burning unmet need, which means the combined proposition reads as "nice-to-have integration" rather than "must-have platform" for the budget holders, even while it is must-have for daily users. The investment risk is a JTBD mismatch: the personas with the most intense pain (PM, engineer) are not the budget holders, and the budget holders' primary jobs remain adequately served separately. Unless the Director Product Ops persona genuinely emerges as a consolidated budget owner, the deal addresses a secondary concern (cross-functional visibility) while each economic buyer's primary job stays met by independent tools, making this consolidation rather than expansion. Validate cross-buyer win rates before underwriting platform synergy.
+
+**Sources**
+- [Know Your Customers' Jobs to Be Done (Christensen et al., HBR)](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - JTBD framework and "When I... I want to... so I can..." structure used for the table.
+- Persona set, buy-influence, and budget-ownership classifications drawn from the prior Ideal Customer Profile module (this analysis package).

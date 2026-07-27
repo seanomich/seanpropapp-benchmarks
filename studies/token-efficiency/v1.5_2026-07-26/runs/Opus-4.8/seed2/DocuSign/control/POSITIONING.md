@@ -1,0 +1,24 @@
+**RECOMMENDED POSITIONING**
+DocuSign AI Contract Negotiation Workspace is the system of record for how agreements get decided, not just signed, giving mid-market and enterprise legal and revenue teams one governed, AI-assisted workspace to draft, redline, and reach terms before signature. Unlike Ironclad and standalone CLM tools (heavy to deploy) or Word plus Copilot (ungoverned and document-bound), DocuSign connects negotiation to signature and storage in a single trusted chain of custody, with playbook governance and cross-deal visibility no document or point tool can match.
+
+**POSITIONING IF WE WERE 10x BOLDER**
+DocuSign is the agreement intelligence platform that every contract, and every AI agent, must transact through. We are the neutral, trusted layer of record for business agreements globally: humans and agents draft, negotiate, and execute against our governed API, and our proprietary clause-benchmark corpus tells you whether your terms are market-standard before you commit. Unlike CLM vendors and legal-AI point tools that automate tasks inside someone else's stack, DocuSign owns the authoritative record and the negotiation rails the entire agreement economy depends on.
+
+**Critique of each**
+The Recommended version is strong because it is grounded in DocuSign's real right to win (signature anchor, installed base, chain of custody) and beatable competitors at the mid-market beachhead. Its risk: it still reads as workflow convenience, and the assumption that must hold is that AI redline is at least competitive with Copilot and Harvey, or Reviewers never leave Word. The 10x version reframes DocuSign from utility to indispensable infrastructure for the agentic era, justifying a re-rating. Its risk is profound: it depends on shipping an open, adopted negotiation API and on the unproven clause-benchmark data moat, and overreach could alienate the legal buyer who wants a tool, not a platform tax. The assumption: agents proliferate and choose to write back to DocuSign rather than route around it.
+
+**10x Alternative Positioning**
+"DocuSign reads every redline before you sign and tells you, in seconds, whether your terms beat the market or expose you, because we have seen more signed agreements than anyone alive." This is uncomfortably specific: it stakes the brand on data-driven term judgment, not collaboration features. It could be more effective because it attacks the one job CLM and Copilot cannot do (no one else has DocuSign's corpus of executed agreements), converts a defensive signature utility into proprietary negotiation intelligence, and gives sales a measurable hook: faster cycles plus quantified term leakage avoided. It is riskier because it is a claim DocuSign must actually deliver (corpus mining, benchmarking, privacy/consent), and failure to ship it would be visibly hollow.
+
+**What are we NOT?**
+We are not a deep enterprise procurement CLM (we cede Icertis/SAP supplier-contracting and ERP-grade obligation management). We are not a general document editor competing with Word on authoring. We are not a horizontal legal-AI assistant for law firms (Harvey's turf). We are not a free embedded feature; buyers wanting zero-cost redline inside Word should expect Copilot, not us. A prospect expecting heavy supplier-side procurement workflow, or a standalone best-in-class drafting LLM divorced from execution, will be disappointed. Our edge is the governed negotiation-to-signature spine for deal-side legal and revenue teams.
+
+**Category Design**
+Category to own: Agreement Decision Management, the governed layer where contract terms are decided, sitting upstream of signature and adjacent to CLM. Today buyers compare this to "Word plus a CLM repository" or "AI redline assistant." Value-innovation axes: eliminate version chaos and post-signature term surprises; reduce CLM deployment weight and Reviewer rework; raise cross-deal visibility, playbook governance, and chain-of-custody trust; create proprietary clause benchmarking and an agent-addressable negotiation API. Education burden: buyers must come to believe that negotiation, not signature, is where value leaks, and that the system owning execution is the rightful system for deciding terms, and that agents need a trusted record to transact against.
+
+**Tangible client outcome:** measurably shorter negotiation cycle time and quantified reduction in off-playbook term leakage per deal, the metrics RevOps and GCs can point to.
+
+Sources
+- [When Code Gets Cheap, What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - moat as data and chain-of-custody, not UI
+- Blue Ocean Strategy (Kim and Mauborgne): https://www.blueoceanstrategy.com - eliminate-reduce-raise-create grid for category design
+- [DocuSign FY2025 10-K](https://investor.docusign.com) - installed base and IAM positioning underpinning right to win

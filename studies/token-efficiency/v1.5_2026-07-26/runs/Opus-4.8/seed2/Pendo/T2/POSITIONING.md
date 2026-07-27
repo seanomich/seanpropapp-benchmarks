@@ -1,0 +1,21 @@
+**RECOMMENDED POSITIONING**
+For product and engineering organizations that ship continuously, the combined Pendo + LaunchDarkly is the governed product-operations platform that closes the loop between what you release and what users do next, so teams stop guessing and ship measured outcomes. Unlike Amplitude (analytics-led, blind to release control) or Harness/Split (pipeline-led, blind to product adoption), it is the only platform that links a feature flag directly to its adoption and revenue signal inside one governed system of record.
+
+**POSITIONING IF WE WERE 10x BOLDER**
+Pendo + LaunchDarkly is the operating system for software change: every release, human or AI-generated, is gated, measured, and learned from through one programmable control plane. Unlike point tools that observe software after the fact, it is the system where shipping, safety, and outcome-measurement are a single governed action, callable by humans and agents alike, becoming the accountability layer for how all software gets shipped.
+
+**Critique**
+
+The recommended statement is strong because it is honest about the one defensible asset: the closed loop between release state and adoption, sold into accounts already running both. Its risk is that the differentiating wedge (flag-to-adoption experimentation) is exactly the layer Statsig-inside-OpenAI is commoditizing. The assumption that must hold: a single consolidated CPTO budget actually exists and co-purchases at scale, which prior modules flag as attitudinal, not behaviorally proven.
+
+The 10x bolder statement is strong because it reframes the deal away from "two categories merged" toward owning software change governance, a durable position as AI agents flood the SDLC and need flags-as-guardrails. Its risk is over-reach: it requires winning the developer/platform persona Pendo has never sold to, and a headless, API-first architecture that a UI-first PM culture could starve. The assumption that must hold: the combined entity keeps LaunchDarkly's developer trust and SDK reliability intact post-acquisition rather than degrading the acquired base.
+
+**10x Alternative Positioning**
+"Pendo + LaunchDarkly is the only platform that lets you ship an AI feature, gate it the moment it misbehaves, and prove its business impact before your competitor finishes writing a PRD. If you cannot tie every rollout to a kill switch and a revenue number, you are flying blind, and in the agent era, blind is fatal."
+
+This is riskier because it stakes the entire brand on AI-feature rollout safety, a beachhead (AI/ML platform and DevEx teams gating model rollouts) that no incumbent owns but that is still emerging. It may be more effective because it is uncomfortably specific: it names a buyer with acute, unserved pain (safe rollout plus measured outcome for AI features), exploits LaunchDarkly's most durable asset (programmatic, agent-callable control), and sidesteps the contested generic-experimentation fight. It trades total addressable market for an ownable edge.
+
+**What are we NOT?**
+We are NOT a standalone product analytics tool competing with Amplitude on dashboard depth, and NOT a CI/CD or DevOps pipeline competing with Harness on build orchestration. We are NOT a cheap feature-flag utility: prospects seeking commodity flags should use OpenFeature, Unleash, or hyperscaler-native config, and expecting us to win on flag price is a mistake. We are NOT a marketing experimentation/DXP suite (Optimizely's territory). We deliberately avoid the SMB long tail below our price floor and the pure-developer-tooling buyer who wants release control with no product-measurement layer. Our reason to exist is the governed loop between release and outcome; anyone who does not value that loop is not our customer.
+
+**Tangible client outcome:** fewer bad releases reaching full population (measurable rollback/incident reduction), and a faster, evidence-based kill-or-scale decision per feature (cycle-time from ship to validated outcome). If a buyer cannot point to those two numbers, the platform has not earned its consolidation premium, and that is the red flag to resolve before the press release.

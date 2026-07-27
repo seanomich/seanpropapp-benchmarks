@@ -1,0 +1,18 @@
+**What I understand about the company and initiative**
+Tesla Optimus is Tesla's general-purpose humanoid robot program (Gen 2/Gen 3 as of early 2026): roughly 5'8", est 125 lbs, vision-based autonomy inherited from Tesla's FSD/Dojo AI stack and dexterous hands. Tesla's stated path is internal factory deployment first, then external sale at a long-run target price Musk has floated near $20,000–$30,000. The initiative under review repositions this industrial/general platform toward elder care and in-home assistance: mobility support, fall detection, fetching/lifting, medication and routine prompting, and companionship for aging-in-place households. Treat this as an unvalidated hypothesis. Optimus today is demonstrated in controlled settings; sustained unsupervised autonomy in a cluttered, safety-critical home with frail occupants is unproven, and Tesla has shown no eldercare-specific product, regulatory clearance, or care-sector go-to-market.
+
+**Competitor research (no URLs were provided; researched independently)**
+No competitor URLs were supplied in the inputs. Relevant set from my own knowledge: humanoid platforms - 1X Technologies (NEO, explicitly home/domestic), Figure AI (Figure 03, BMW pilots), Apptronik (Apollo, Mercedes/GXO), Agility Robotics (Digit, logistics-focused), Boston Dynamics (electric Atlas), Unitree (G1, est $16k, low-cost). Eldercare-specific, non-humanoid incumbents who already own the "budget line": ElliQ by Intuition Robotics (tabletop companion, Medicaid/state-agency channels), Labrador Systems (Retriever assistive home robot), plus telecare/PERS and home-health staffing. 1X is the closest direct threat: it is purpose-building a domestic humanoid and is ahead of Tesla on the home use case specifically.
+
+**Input Information Key Unknowns**
+- Persona vs. config conflict: persona is Investor/Advisor, but inputs label this B2B/Digital, which contradicts a physical consumer robot. Confirm intended persona framing.
+- No competitor URLs provided: confirm whether 1X, Figure, ElliQ should be the benchmark set.
+- Business model intent unspecified: direct-to-consumer purchase, RaaS subscription, or sold via insurers/health systems/care facilities? This materially changes sizing and GTM.
+- Geography/regulatory scope undefined: US (CMS/Medicaid reimbursement) vs. Japan/EU eldercare markets behave very differently.
+- "Repositioned" ambiguity: is this a real Tesla initiative, or an investor thesis to stress-test? Confirm it is hypothetical.
+
+**Business model classification**
+B2C (with strong B2B2C channel potential) / Physical-Operational + Digital Hybrid / Hardware sale plus recurring autonomy subscription (RaaS) / New-category creation.
+Justification: the buyer is the household or a care-payer, not a business (B2C, overriding the B2B config tag, which fits Optimus's legacy factory use, not this initiative). Value rests on both manufacturing a fleet of embodied robots and the autonomy software moat (Hybrid, not Digital-only as configured). Revenue likely blends upfront hardware with recurring software/care subscriptions. And no in-home general-purpose humanoid eldercare market yet exists with defined budgets, reimbursement, or liability frameworks, so this is category creation, where regulatory capture and first-mover scale are upside, and "does the market form at all" is itself the critical bet.
+
+**Use Case:** New Market Entry Analysis

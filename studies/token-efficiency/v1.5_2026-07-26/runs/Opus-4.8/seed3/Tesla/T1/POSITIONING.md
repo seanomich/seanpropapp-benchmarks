@@ -1,0 +1,24 @@
+**RECOMMENDED POSITIONING**
+For multi-site senior-living operators facing >20% caregiver vacancy and rising lifting-injury costs, Optimus is a safety-validated humanoid labor platform that performs non-contact lift-and-transport and mobility-support tasks at an all-in cost below the marginal hour of agency staffing. Unlike purpose-built point devices (Labrador, Toyota HSR) and general-purpose humanoid peers (1X, Figure, Apptronik), Optimus pairs Tesla's vertically integrated $20K–30K hardware cost edge and FSD-lineage perception with a fleet-ops and clinical-outcome data layer that proves lower injury rates and owns the liability other vendors avoid.
+
+**POSITIONING IF WE WERE 10x BOLDER**
+Optimus is the labor utility for the aging world: a subscription workforce that lets any care operator add physical capacity on demand, the way cloud added compute. Unlike staffing agencies, lift vendors, and humanoid hardware sellers, Optimus is not a robot you buy but a guaranteed unit of safe care-labor you meter, underwritten by the largest cross-facility safety dataset ever assembled, turning chronic labor scarcity into an elastic, ratable operating expense.
+
+**Critique**
+- Recommended: Strong because it anchors to the one fundable, evidentially defensible job (non-contact transport) and the only durable separators (cost, manufacturing, owned liability/data). Risky because it narrows the story to a task today's lift vendors partly serve. Must-hold assumption: dexterity/reliability reach care-grade on non-contact tasks AND clinical directors accept the liability framework. Without organizational permission, ROI is irrelevant.
+- 10x Bolder: Strong because labor-as-a-utility reframes capex resistance into opex and captures the full $1.2–1.5T spend pool. Risky because RaaS economics depend on unproven teleop cost-to-serve and a guarantee no humanoid can yet honor. Must-hold: Optimus can underwrite outcome guarantees (injury rates, uptime) backed by data, not hardware. Over-promising here invites a single catastrophic incident to end the category.
+
+**10x Alternative Positioning**
+Optimus is the robot that never lifts a resident, and that is exactly why facilities trust it. It does the back-breaking non-contact work (transport, fetch, ferry, monitor) so your scarce human caregivers do only the human work, touch, judgment, comfort. Unlike every rival racing to demo a humanoid feeding or bathing someone, Optimus refuses the contact tasks where dexterity fails and lawsuits begin. This is more effective because it converts Optimus's biggest weakness (immature contact dexterity) into a deliberate, defensible discipline, neutralizes the clinical-director veto, and reframes "limited" as "responsible." The risk: competitors brand it as a glorified cart and out-market the contact-care vision.
+
+**What are we NOT?**
+We are NOT a companion or emotional-support robot (ElliQ's job); not a consumer home appliance sold direct to families (WTP unvalidated, SAY not DO); not a contact-ADL caregiver performing bathing, feeding, or medication administration (dexterity and regulatory clearance unmet); not a general-purpose household humanoid. A prospect expecting hands-on personal care, in-home consumer purchase, or a turnkey staff replacement will be disappointed, and we should disqualify them early.
+
+**Category Design**
+Category to own: Care-Labor Infrastructure (safe physical capacity, metered). Today buyers compare us to staffing agencies, ceiling/Hoyer lifts, and humanoid-robot demos. Eliminate: per-incident lifting injury and agency-rate volatility. Reduce: caregiver physical strain and turnover; capex risk via subscription. Raise: documented incident-rate evidence, liability ownership, fleet uptime guarantees. Create: cross-facility safety-and-throughput dataset and an outcome-underwritten labor guarantee no point device or hardware seller offers. Education burden: buyers must come to believe a humanoid can be safer than human lifting (proven by data, not specs), that liability sits with the vendor, and that narrow non-contact scope is a feature, not a limitation. Until that belief forms, every sale is fought against "it's just an expensive lift."
+
+Sources
+- Helmer's 7 Powers: https://7powers.com (scale economies, cornered resource framing for data moat)
+- Blue Ocean Strategy (Kim and Mauborgne): https://www.blueoceanstrategy.com (eliminate-reduce-raise-create grid)
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done (primary non-contact job anchoring)
+- When Code Gets Cheap, What Comes After SaaS? (Sean O'Neill): https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ (defensibility migrating off hardware into data/service layer)

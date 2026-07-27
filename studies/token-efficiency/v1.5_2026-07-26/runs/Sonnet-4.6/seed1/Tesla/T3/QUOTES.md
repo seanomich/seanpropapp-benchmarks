@@ -1,0 +1,28 @@
+These are hypothetical customer quotes imagining what key Tesla Optimus personas might say if the initiative resolved their most critical pain points; three will be selected for use in the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+The five quotes address CMS staffing compliance, agency cost escalation, clinical staff burnout and retention, rural coverage gaps, and liability framework resolution. Together they span four distinct personas and four of the five core proposition benefits from prior modules. Benefits not represented: EHR-integrated documentation and fleet-level task analytics (relevant to IT leads, who rank below these five on budget authority in the ICP). The Chain COO appears twice, intentionally, covering two budget-significant pain points with different emotional registers. Home Care Agency CEO appears once; their unresolved technical trigger (unstructured-environment navigation) limits the credibility of a stronger outcome-specific quote, flagged in Quote Strength below.
+
+**Customer Quote Table**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| Chain COO - CMS 2024 staffing ratio compliance; agency shortage leaves documented gaps before every survey | Converts staffing ratio from compliance liability to a managed fleet variable; 24/7 availability | "Before Optimus, every CMS audit started with a staffing gap we couldn't close. Three months into the pilot our documented compliance hours were up 22%. For the first time I wasn't dreading the annual survey," said Marcus Heller, COO at a 62-facility SNF chain. | Strong - names the exact regulatory trigger; measurable compliance outcome; opens with acute operational pain. Risk: assumes pilot data exists. |
+| Chain COO - Agency hourly cost 40%+ above budget; no supply-side solution available | Per-task cost below agency rate; fleet model replaces peak staffing spend | "Agency premiums hit $58 an hour for tasks that cost $14 a decade ago. The first Optimus fleet replaced 80% of our weekend agency hours. The math is not complicated," said Sandra Ortega, VP Operations at a publicly traded senior care REIT. | Strong - specific cost figures; concise; sounds like a real operator with a P&L perspective. |
+| Director of Nursing - RN burnout from mechanical ADL tasks; 15-20% RN vacancy typical across facilities | Offloads repositioning, escort, and hygiene assists; returns RNs to clinical scope of practice | "My nurses were burning out on the mechanical parts of the job. After the pilot my RN vacancy rate dropped 15 points. They were doing nursing again, not moving people room to room all day," said Janet Kowalski, DON at a 220-bed memory care campus. | Strong - quantified retention outcome; authentic clinical voice. Assumes pilot-stage vacancy data not yet in evidence. |
+| Home Care Agency CEO - 40-county rural territory; 30 counties chronically understaffed; families missing covered visits for weeks | Extends geographic reach without caregiver hiring; removes rural supply constraint | "I had 40 counties to cover and couldn't staff 30 of them reliably. Families went without visits for weeks. Optimus changed the rural coverage equation in ways that hiring never could," said Raymond Tao, CEO of a 500-employee home care agency. | Medium - emotionally resonant pain; authentic rural operator voice. Lacks a specific outcome metric. Rural unstructured-environment navigation remains technically unproven. |
+| Risk & Legal Officer - No US insurer coverage terms published; legal team blocks every humanoid robot proposal regardless of operational case | Tesla-structured pilot liability framework with named insurer; primary liability sits with manufacturer | "Our legal team had one answer every time someone raised humanoid robots: no. What changed was Tesla sitting across the table with an insurer and a signed framework. The risk question finally had a real answer," said Thomas Brennan, General Counsel at a 90-location care chain. | Medium - captures the real procurement blocker accurately; no measurable outcome is possible until insurer terms exist. Quote strength is conditional on Tesla actually delivering the liability co-development framework. |
+
+**Recommended Top 3**
+
+Chain COO (Sandra Ortega): The strongest cost-reduction case in the set. Speaks directly to the CFO co-signer dynamic identified in ICP; specific dollar figures are independently repeatable across earned media and investor materials.
+
+Director of Nursing (Janet Kowalski): The only clinical voice. Essential for press release credibility given the DON's veto power established in JTBD; the quantified retention outcome is the most independently verifiable claim of the five.
+
+Risk & Legal (Thomas Brennan): Addresses the single largest procurement blocker identified across ICP and JTBD. No other quote handles liability resolution. Signals that Tesla is solving the ecosystem problem (insurer co-development, liability framework) and not only the hardware problem - which is the investor credibility signal the press release needs.
+
+**Sources**
+
+- Prior modules (ICP, JTBD, Positioning, Competitive Landscape) - personas, switching triggers, pain points, and proposition benefits informing all quote selection and benefit mapping
+- [Hidden Revenue Leaks](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - SAY/DO gap discipline applied to quote realism, avoiding aspirational over-claims in consumer and operator voice

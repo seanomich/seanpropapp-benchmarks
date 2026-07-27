@@ -1,0 +1,28 @@
+**Selected personas for JTBD deep dive** (B2B rules: 2+ Buying Office, 2+ User, 1 flex; prioritizing budget pools and pain intensity)
+
+1. **General Counsel / Head of Legal** (Buying Office) - owns the negotiation-tooling budget line and the most acute risk pain; the buyer DocuSign must win to move up the value chain.
+2. **Head of Legal Operations** (Buying Office) - selects tooling, drives consolidation, and is the warmest entry given the existing IAM relationship (DocuSign Fit 4).
+3. **In-house Counsel / Contract Manager** (User) - daily redliner; adoption or quiet veto happens here, and the functional job is most intense.
+4. **Integration Engineer / Agentic Tool Builder** (User) - rising 12-month relevance; determines whether DocuSign becomes the system agents call or the one they route around.
+5. **Procurement / Sourcing Director** (Buying Office, flex) - largest adjacent budget pool ($500M) and a deal-velocity pain, though Icertis/Ariba incumbency makes it the hardest to convert.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| General Counsel | When contract volume outpaces my flat headcount, I want consistent clause positions and risk visibility, so I can protect the company without becoming the deal bottleneck | Eliminate fear of a missed liability clause surfacing post-signature; be seen as a strategic enabler, not the "department of no" | Tribal knowledge, clause playbooks in Word, senior-counsel spot checks | A risk/compliance incident exposing a clause blind spot, or a new-GC mandate to modernize tooling |
+| Head of Legal Operations | When my stack is fragmented across point tools, I want to consolidate negotiation onto one platform with reporting, so I can prove ROI and cut vendor spend | Anxiety over a failed rollout under their name; be perceived as the ops leader who tamed chaos | Manual reporting, stitched integrations, separate CLM + signature + review tools | IAM/CLM renewal window or budget-consolidation mandate from CFO |
+| In-house Counsel / Contract Manager | When I redline counterparty paper, I want clause comparison and AI-suggested positions, so I can finish reviews faster without missing deviations | Relief from repetitive drudgery and version chaos; be trusted as fast and accurate, not slow | Word track-changes, email threads, manual clause-library lookup | AI suggestion quality reaching trust threshold; peer adoption inside the team |
+| Integration Engineer / Agentic Builder | When I automate redline triage, I want a clean negotiation/clause API, so I can build agents that propose counter-positions and write back to CLM/CRM | Avoid being blamed for brittle hacks; be seen as the team that shipped real automation | Scraping, screen automation, RPA, or richer-API rivals (Ironclad, Harvey) | A documented, agent-ready API with the agreement corpus as grounding data |
+| Procurement / Sourcing Director | When I negotiate supplier terms at scale, I want playbook enforcement and faster legal review, so I can close sourcing cycles and capture savings | Frustration at legal bottlenecks slowing savings targets; be seen as the buyer who moves fast | Icertis/SAP Ariba CLM, email back-and-forth with legal | Quantified cycle-time/savings proof that beats entrenched Ariba/Icertis workflows |
+
+**Agentic/Integration Note:** The Integration Engineer's job collapses without a first-class, documented negotiation API exposing clause data, positions, and write-back to CLM/CRM. If the Workspace is UI-only, agent builders route around it to Ironclad or Harvey, and DocuSign's agreement corpus, its single most defensible asset, is reduced to a passive data lake rather than the grounding layer agents call. The strategic prize is becoming the system of record agents query; the failure mode is silent disintermediation within 12-24 months.
+
+**Critical Assessment**
+
+The functional JTBD the Workspace targets (faster, more consistent redlining) is real but is largely a feature-parity job that Ironclad AI Assist and Spellbook already serve; DocuSign would be solving the right problem late, not first. The deeper unmet job sits with the GC: not "redline faster" but "give me defensible, board-credible assurance that our clause positions are consistent and our risk exposure is visible," a trust-and-judgment job a signature-brand vendor is least credible to claim and the one persona interviews should pressure-test before any build. There is a genuine mismatch risk: the easiest buyer (Legal Ops, already on IAM) wants consolidation and ROI, while the highest-value buyer (GC) buys on trusted legal judgment DocuSign has not earned, so the initiative may win low-ACV consolidation deals while missing the budget pool that justifies the investment. The most durable, least-contested job in this set is the Agentic Builder's API need, where DocuSign's corpus is a true differentiator, suggesting the sharpest strategic wedge may be platform/API positioning ("the grounded system of record for contract AI") rather than another redlining UI fighting incumbents head-on. Recommendation: validate the GC trust gap and the agentic-API thesis before committing to a UI-first negotiation product.
+
+**Sources**
+- Jobs To Be Done (Christensen): https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - JTBD structure and switching-trigger framing
+- [DocuSign FY2025 10-K](https://investor.docusign.com) - IAM buyer base, corpus as grounding asset
+- When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - API/agentic disintermediation and moat framing

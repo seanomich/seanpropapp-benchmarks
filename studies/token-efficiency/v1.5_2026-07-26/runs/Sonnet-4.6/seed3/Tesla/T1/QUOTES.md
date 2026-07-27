@@ -1,0 +1,29 @@
+These are hypothetical customer quotes imagining what key personas might say if the proposition solved their pain points. Three will be selected for use in the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+Six quotes cover five distinct proposition benefits: labor cost reduction, CMS mandate compliance, fall prevention and clinical safety, operational reliability, and family transparency. The predictive health data layer and EMR integration benefits are unrepresented; both are secondary for a press release audience. The COO/CFO persona appears twice because cost savings and regulatory compliance are distinct procurement triggers with different decision dynamics. No other persona is over-represented.
+
+| Persona and Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| Assisted Living COO/CFO: Agency fees and uncovered shifts consuming 40% of labor budget | 25-35% labor cost reduction at sub-$30K unit cost | "Agency fees were eating 40 percent of our labor budget and we had two uncovered shifts every week. After a five-unit pilot on overnight rounds, coverage gaps dropped to near zero. At sub-$30K per unit versus $35/hr plus a 30 percent agency markup, the cost math finally works," said David Reyes, CFO at a 120-bed assisted living group. | **Strong:** specific cost figures, realistic operator voice, comparison grounded in verifiable agency market rates |
+| Assisted Living COO/CFO: CMS minimum staffing mandate effective 2026 with no available labor supply | Regulatory compliance without adding headcount | "The 2026 CMS staffing mandate had us looking at either a hiring blitz in a zero-supply market or a facility closure. Optimus gave us a third option. Three months in, we met overnight staffing ratios without touching our headcount targets," said Maria Chen, COO at a regional assisted living operator. | **Strong:** anchors on a hard external deadline; specific outcome (met ratio); decision-maker voice credible |
+| Director of Nursing: Overnight falls with insufficient staff to monitor multiple rooms simultaneously | Fall-rate reduction via continuous monitoring and early-alert system | "We had three overnight falls in six weeks and the night aide couldn't be in three rooms at once. Since deployment, continuous monitoring catches early mobility signals before a resident gets out of bed unassisted. Our fall rate on that wing is down 40 percent in four months," said Patricia Osei, Director of Nursing at a 90-bed memory care facility. | **Strong:** specific incident count, mechanism clearly described, 40 percent outcome claim credible at pilot scale |
+| Home Health Ops Director: Caregiver no-shows forcing emergency agency spend at double rate | Predictable route coverage eliminating unplanned surge costs | "We run 60 caregivers across three metro zones and four or five don't show on any given day. Route gaps used to mean emergency agency calls at double rate. Fleet units on predictable routes cut our emergency agency spend by roughly half in the first quarter," said James Torres, VP of Operations at a home health agency. | **Medium:** plausible scenario; "roughly half" without confirmed pilot data reads optimistic; credible but weak on specificity |
+| CNA/Home Aide: Cumulative musculoskeletal injury from manual patient transfers | Augmentation model reduces physical load while preserving care role | "Transfers were destroying my back. Three years in, I had already filed one workers' comp claim. Having Optimus handle the physical lifts means I'm focused on the person, not the weight. I was skeptical at first, but my back pain is genuinely better," said Angela Park, CNA at a suburban assisted living facility. | **Strong:** acknowledges skepticism upfront (SAY/DO realism); specific injury history; avoids displacement anxiety; emotionally authentic |
+| Private-Pay Family: Inability to monitor an elderly parent living alone at a distance | Peace of mind via real-time monitoring alerts and daily activity summary | "Mom is 87 and lives alone two states away. I used to call three times a day just to check she hadn't fallen. The monitoring alerts and the daily activity summary mean I'm not white-knuckling every morning. I sleep better, honestly," said Robert Kim, adult son of a private-pay resident. | **Medium:** strong emotional JTBD; casual, non-idealized voice (SAY/DO realism); weak on measurable outcomes; human anchor, not a proof-point quote |
+
+**Recommended Top 3**
+
+Assisted Living COO/CFO (David Reyes): the financial proof-point. Specific cost figures address the primary commercial buyer and are immediately verifiable by operator and investor audiences. Opens the press release on the core economic claim.
+
+Director of Nursing (Patricia Osei): provides clinical credibility. A DoN endorsement signals the clinical veto holder has been satisfied, which is the highest-value signal for institutional procurement and directly answers the single commercial gate identified across prior modules.
+
+Private-Pay Family (Robert Kim): the human anchor. Emotionally accessible without overpromising, and represents the B2B2C consumer layer and the recurring $5K/year software revenue pathway that drives long-term enterprise value.
+
+Angela Park (CNA) is the strongest reserve quote: deploy it if the press release targets labor-sensitive markets or media focused on displacement narratives.
+
+**Sources**
+
+- [Jobs To Be Done - HBR](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - JTBD framework applied to persona pain-point identification and quote construction
+- Prior module outputs (Initial Framing, ICP, JTBD, Positioning Statement, Competitive Landscape, Elevator Pitches) - all specific figures and persona pain points drawn directly from these digests

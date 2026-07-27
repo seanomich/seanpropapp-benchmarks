@@ -1,0 +1,34 @@
+**Selected Personas**
+
+Five personas selected from the ICP, prioritized by budget proximity and pain intensity:
+
+1. Group CFO / COO (Buying Office) - Controls CapEx approval and the labor cost budget; single gating point for any fleet deployment decision.
+2. Director of Nursing / VP Care Operations (Buying Office) - Clinical veto authority; a safety objection from this persona kills any deal regardless of CFO approval.
+3. Resident Experience / Activities Director (User) - Natural pilot entry per ICP; lowest liability exposure; generates the reference evidence needed for broader rollout.
+4. Home Care Agency Network COO (User) - Adjacent channel with materially different unit economics; tests whether the thesis extends beyond controlled facility settings.
+5. Robotics Integration Engineer (Agentic/Integration) - Enterprise deployment requires EHR and scheduling integration; this persona determines whether fleet management is operationally feasible at scale.
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| Group CFO / COO | When I face CNA vacancy rates above 20%, I want a deployable cost alternative, so I can hit EBITDA targets without unsustainable agency staffing spend | Anxiety: committing est $500K+ CapEx on unproven technology. Wants to be seen as an innovative PE operator, not a reckless experimenter | Agency staffing at 1.3-1.8x standard wage rates; hiring bonuses; tolerated understaffing that degrades care ratings | Published ROI data from a comparable reference operator; RaaS (Robotics-as-a-Service) per-unit cost below fully loaded agency cost per shift |
+| Director of Nursing / VP Care Operations | When I plan staffing for a 90-bed facility with 6 open CNA shifts, I want task offload for non-clinical ADL (Activities of Daily Living) support, so I can allocate licensed staff to higher-acuity residents | Anxiety: clinical incident caused by robot error and personal liability exposure. Does not want to be the leader who introduced the technology that harmed a resident | Float staff, part-time CNAs, volunteer programs; task consolidation that quietly degrades care quality | Third-party clinical safety validation; evidence that robot presence reduces staff turnover rather than triggering union or workforce resistance |
+| Resident Experience / Activities Director | When I plan weekly engagement programming with limited staff, I want reliable companionship and activity support, so I can improve family satisfaction scores and reduce resident isolation | Anxiety: family complaints about dignity or dehumanization. Wants to be seen as enhancing resident life, not substituting human warmth with a machine | One-on-one staff time rationed across 30+ residents; family visits; group activities with low personalization | Family satisfaction data from a comparable pilot facility; resident opt-in framework rather than a facility-wide mandate |
+| Home Care Agency Network COO | When I cannot fill client visits due to CNA shortage, I want a deployable supplement for lower-complexity clients, so I can retain clients I currently cannot serve without adding headcount | Anxiety: client attrition and regulatory scrutiny of non-credentialed care delivery. Wants to be seen as expanding access, not cutting corners on vulnerable people | Waiting lists; referring clients to competitors; unsustainable visit density to prevent attrition | Documented home environment performance data (variable layouts, pets, stairs, narrow corridors); a clear liability framework covering robot-only visit periods |
+| Robotics Integration Engineer | When I deploy a fleet of 20+ units across 3 facilities, I want reliable API access to care scheduling and EHR systems, so I can automate task assignment and compliance reporting without manual workarounds | Frustration: integration failures that create manual overhead and undermine the cost case. Wants to be seen as delivering reliable infrastructure, not a fragile pilot | Custom point-to-point integrations; manual data entry between systems; shadow spreadsheets as backup | Native PointClickCare or MatrixCare connectors; documented API with SLA (Service Level Agreement) guarantees; sandbox environment for pre-deployment testing |
+
+**Agentic/Integration Note**
+
+No commercial Optimus API exists as of mid-2026. Enterprise deployment at 20+ units across multiple facilities requires scheduling, incident reporting, and compliance data flows into existing EHR platforms (PointClickCare, MatrixCare). Without programmatic integration, facility staff absorb manual overhead that directly erodes the labor cost savings thesis - the core justification for CFO approval. API surface development should be scoped into any pilot agreement to generate integration evidence for the commercial roadmap.
+
+**Critical Assessment**
+
+The JTBD analysis surfaces a structural sequencing problem: the initiative's lowest-friction pilot entry point (companionship and activities programming) generates evidence that does not unlock the budget the business ultimately needs. The Activities Director persona can run a successful pilot, but their budget is discretionary and does not sit on the labor cost line; a strong pilot result here does not rationally compel the CFO to approve a fleet deployment. The Director of Nursing persona presents a different problem: their primary job is to avoid failure, not to achieve cost savings, which means their switching trigger is clinical safety proof, and that evidence track is slower and more demanding than the cost-reduction evidence track the CFO requires. These are two separate evidentiary burdens that a single pilot is unlikely to satisfy simultaneously. The initiative is directionally addressing the right pain points, but unless the pilot design is explicitly structured to generate both safety evidence (for the DON) and cost evidence (for the CFO) in the same deployment, Tesla risks accumulating companionship reference cases that convert into zero enterprise contracts.
+
+**Sources**
+
+- [Jobs To Be Done (HBR, Christensen)](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - JTBD framework applied throughout
+- [PointClickCare](https://pointclickcare.com) - EHR integration context for Agentic/Integration persona
+- [MatrixCare](https://matrixcare.com) - senior living EHR platform, integration landscape
+- [Sean O'Neill - Hidden Revenue Leaks](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - assumption-testing applied to switching trigger framing

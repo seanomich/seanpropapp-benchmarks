@@ -1,0 +1,29 @@
+**Persona Selection Rationale**
+
+Five personas selected from Module 2, applying B2B rules (minimum 2 Buying Office, minimum 2 User, remaining 1 from any category).
+
+1. VP Engineering / CTO, Enterprise (Buying Office) - controls the largest contract values and sets the mandate that determines whether Cursor enters enterprise accounts at all.
+2. Engineering Manager, Mid-Market (Buying Office) - the approval choke-point between individual adoption and multi-seat procurement; most likely to kill a deal the engineering team already wants.
+3. Senior Software Engineer, Enterprise (User) - primary daily user and internal champion; quality of their experience determines whether the PLG-to-enterprise ladder functions.
+4. Individual / Prosumer Developer (User) - the beachhead persona and the volume driver behind reported ARR momentum.
+5. Technical Founder, SMB (Buying Office and primary User) - highest-intensity pain, fastest conversion cycle, and a signal cohort for product-market fit.
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD | Emotional / Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| VP Engineering / CTO, Enterprise | When I face a headcount freeze, I want to increase engineering throughput without adding staff, so I can hit roadmap commitments and protect team credibility | Fear of missing delivery targets visibly; wants to be seen as a modern, AI-forward technology leader rather than a skeptic | GitHub Copilot pilot plus contractors; anecdotal velocity claims presented to the board | A competing team ships materially faster post-AI rollout; internal pilot produces measurable throughput data with board-ready reporting |
+| Engineering Manager, Mid-Market | When I need to justify AI tooling spend to finance, I want usage analytics and velocity data, so I can prove ROI and retain the tooling budget | Anxiety about being seen as wasting budget on hype; wants to be perceived as data-driven, not a tool collector | Manually tracking PR merge rates and sprint completion; anecdotal Copilot summaries | A dashboard showing per-seat utilization and PR velocity that can be presented to a CFO without qualification |
+| Senior Software Engineer, Enterprise | When I tackle a complex multi-file refactor, I want an AI with full codebase context, so I can make changes confidently without losing the thread across files | Frustration with context-switching as a cognitive tax on flow state; wants to be the engineer who ships clean, fast work | GitHub Copilot in VS Code plus manual copy-paste into ChatGPT or Claude for complex reasoning | Peer recommendation combined with a 30-day trial showing measurable time savings on a real task from their own codebase |
+| Individual / Prosumer Developer | When I'm under deadline on a side project, I want to generate and iterate on code faster than manual writing, so I can ship without burning nights and weekends | Imposter syndrome about speed relative to better-tooled peers; wants to feel like a 10x developer without the senior title | ChatGPT or Claude web app plus VS Code Copilot free tier; context limits require constant manual re-pasting | A free trial that demonstrably ships a real feature faster; price ceiling is hard at approximately $20/month |
+| Technical Founder, SMB | When my small team needs to outship a better-funded competitor, I want every developer multiplied in output, so I can reach product-market fit before runway runs out | Existential anxiety about runway and competitive speed; wants to be perceived as lean, high-output, and capital-efficient | Mix of Copilot, ChatGPT, and contract overflow developers; onboarding time for any new tool is a hard constraint | A trusted founder peer or YC cohort member recommends it; ROI visible within the first week without a procurement cycle |
+
+**Critical Assessment**
+
+The JTBD analysis surfaces a structural tension that investors should pressure-test directly. Cursor's product delivery is strongest against the Senior Software Engineer's job (deep codebase context, multi-file editing, reduced friction in the coding flow state). That job is real, intense, and credibly served by the current product. The problem is that enterprise procurement is not decided by the person whose job is best served. It is decided by the VP Engineering and Engineering Manager, whose primary jobs are aggregate ROI visibility, compliance evidence, and vendor risk management - none of which are obviously met by Cursor's current publicly confirmed feature set. The Engineering Manager's switching trigger (a CFO-ready ROI dashboard) and the VP Engineering's switching trigger (board-ready throughput reporting) represent a product gap, not a messaging gap. If Cursor cannot close this gap, PLG-to-enterprise conversion stalls at the procurement stage regardless of how enthusiastically the engineering team advocates internally. This is the classic consumerization-of-IT failure mode: strong hedonic value for end users, insufficient utilitarian proof for economic buyers. The $9.9B valuation implies the enterprise motion works at scale; the JTBD evidence suggests it remains unvalidated.
+
+**Sources**
+
+- [Clayton Christensen - Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - JTBD framework applied throughout
+- [Hidden Revenue Leaks - Sean O'Neill](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - assumption validation and the gap between stated pain and procurement behavior
+- [Hidden Cost of Unusable B2B Software - Sean O'Neill](https://www.linkedin.com/pulse/hidden-cost-unusable-b2b-software-sean-o-neill-mpiue/) - UX and adoption friction in B2B contexts; consumerization-of-IT dynamic

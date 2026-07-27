@@ -1,0 +1,29 @@
+These are hypothetical customer quotes imagining what key personas might say if the Optimus proposition fully solved their pain points. Three of these quotes will be used in the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+The six quotes cover four core benefit categories: agency cost elimination and EBITDA impact, predictable RaaS (Robotics-as-a-Service) cost structure, operational shift reliability, and clinical credibility via a converted skeptic. Underrepresented: cross-site task standardization and software-upgradeable capability, both flagged as competitive differentiators in the Competitive Landscape module. Facility Executive Director and Director of Nursing each appear twice, covering distinct pain points; no persona is crowded out.
+
+**Customer Quote Table**
+
+| Persona and Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| PE Portfolio Ops Lead - Agency labor with no cost ceiling; EBITDA improvement required pre-exit | RaaS eliminates agency premium; 280bp EBITDA improvement in pilot | "Agency labor was absorbing 18% of portfolio revenue with no ceiling in sight. After the Optimus pilot, EBITDA margin improved 280 basis points in six months across three facilities. For a portfolio approaching exit, that is a valuation event," said Marcus Henley, Portfolio Operations Director at a mid-market PE firm. | Strong - specific financial metrics, exit value framing, mirrors PE Ops Lead switching trigger from JTBD module |
+| Chain COO/VP Ops - CNA (Certified Nursing Assistant) turnover above 70%; agency at 2-3x base cost | Agency dependency eliminated; 50% agency spend reduction in 90-day pilot | "Agency premiums exceeded base nursing payroll at two facilities. Turnover above 70%. First 90 days with Optimus on morning rounds, agency spend dropped by half. I stopped dreading the Sunday night call about Monday coverage," said Linda Carver, VP of Operations at a regional assisted living chain. | Strong - statistics match JTBD data, cost claim is specific, Sunday night detail is emotionally authentic |
+| CFO/Finance Director - Agency spend variance 30% month to month; unpredictable care labor OpEx | Fixed monthly RaaS cost per site; off balance sheet; eliminates agency volatility | "Agency spend fluctuated 30% month to month; budgeting was guesswork. RaaS gives me a fixed cost per site with no balance sheet exposure. My board stopped asking why care labor was our most volatile line item," said David Park, CFO at a Sun Belt assisted living operator. | Strong - mirrors CFO switching trigger from JTBD; balance sheet language is authentic CFO voice |
+| Facility Executive Director - Two hours daily managing shift gaps; no-shows requiring hands-on coverage | Consistent overnight task coverage; scheduling overhead eliminated | "Two hours every morning calling CNAs to cover shifts. Some days I did tasks myself. First month with Optimus on overnight rounds, I planned my day before noon for the first time in three years," said Renee Thornton, Executive Director at a 120-bed memory care community. | Strong - visceral daily operational reality, specific time claim, ED voice is authentic |
+| Facility Executive Director - Staff resistance and change management burden anticipated | Under-8-hour training protocol; staff self-converted to advocates within six weeks | "My first concern was staff revolt. Six weeks in, my lead CNA was defending Optimus to new hires, saying it handles the parts of the job that wore her out. That I did not expect," said Renee Thornton, Executive Director at a 120-bed memory care community. | Medium - addresses real adoption risk; six-week staff conversion is optimistic given change management burden flagged in JTBD |
+| Director of Nursing - Expected clinical adverse events; robotic care credibility unproven | Zero falls during pilot mobility rounds; resident wellbeing improved anecdotally | "I was the loudest voice against this pilot. I expected a safety incident within weeks. Twelve weeks in: zero falls during Optimus mobility rounds. Two CNAs told me residents slept better. I am not ready to say I was wrong. But I was surprised," said Patricia Osei, Director of Nursing at a Southeast assisted living community. | Medium - converted skeptic is the strongest available credibility signal; falls short of peer-reviewed evidence threshold required by DON switching trigger in JTBD |
+
+**Recommended Top 3**
+
+Chain COO/VP Ops (Linda Carver): Most relatable operator pain, with specific cost data that anchors the financial proposition for any evaluating buyer.
+
+CFO/Finance Director (David Park): Resolves the single largest contract-closing obstacle identified in the JTBD module. Balance sheet and volatility framing speaks to financial buyers and investor readers simultaneously.
+
+Director of Nursing (Patricia Osei): The converted skeptic is the highest-credibility clinical safety signal available. The JTBD module identified safety proof as the primary unmet job across all five personas. A former opponent who came away surprised outperforms any advocate quote.
+
+**Sources**
+
+Prior module outputs informed all persona selection, switching triggers, and benchmark figures: JTBD module (pain-to-outcome hierarchy, switching triggers per persona), ICP module (persona fit scores, budget authority mapping), Competitive Landscape module (agency labor cost benchmarks at 2-3x base, 60%+ CNA turnover data).
+- Jobs To Be Done framework: [https://hbr.org/2016/09/know-your-customers-jobs-to-be-done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - pain-to-outcome framing structure applied to quote design

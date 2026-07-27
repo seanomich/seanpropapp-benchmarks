@@ -1,0 +1,28 @@
+**Persona selection (top 5 for JTBD deep dive)**
+
+- **CPTO / VP Product Operations (Buying Office):** the consolidated buyer the entire deal thesis rests on; closest to the merged budget pool.
+- **VP / Director of Product (Buying Office / User):** Pendo's proven, largest budget holder and the safest revenue base.
+- **VP Engineering / Platform (Buying Office):** LaunchDarkly's core buyer; the persona Pendo must retain or the developer revenue erodes.
+- **Growth / Experimentation Lead (User):** sits exactly on the flags-plus-analytics overlap, the intended differentiation wedge.
+- **Developer / Integration Engineer (User, Agentic):** owns the API/SDK surface that is LaunchDarkly's most durable asset and the agentic-pipeline entry point.
+
+This satisfies the B2B rule (three Buying Office, two User personas) and prioritizes the deepest budget pools and the highest-intensity pain (release safety, fragmented data).
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| CPTO / VP Product Ops | When I review tool sprawl across PM and eng, I want one platform spanning build-release-measure, so I can prove product ROI and cut vendor count. | Anxiety: being blamed for redundant spend. Wants to be seen as the leader who unified product and engineering, not just a consolidator. | Manual quarterly tool audits, BI dashboards stitching Pendo, LaunchDarkly and Jira data by hand. | A CFO consolidation mandate plus dual-renewal timing landing in the same quarter. |
+| VP / Director of Product | When I ship a feature, I want to see adoption tied to its rollout state, so I can decide what to scale or kill. | Fear of shipping blind and being wrong in the QBR. Wants to be the data-driven PM leader peers cite. | Pendo analytics read separately from engineering's flag dashboards; gut-feel reconciliation. | Native flag-to-adoption linkage that removes a manual data-stitching step they already resent. |
+| VP Engineering / Platform | When I roll out risky changes, I want progressive delivery with instant kill switches, so I can shrink incident blast radius. | Dread of the 2am rollback and the postmortem. Wants engineering to trust the toolchain, not a PM-owned vendor. | LaunchDarkly standalone, plus PagerDuty and runbooks; deliberately kept separate from PM tools. | Proof the acquirer will not degrade LaunchDarkly's reliability or developer trust; otherwise a churn trigger, not a switch. |
+| Growth / Experimentation Lead | When I run an A/B test, I want flags and behavioral analytics in one trustworthy pipeline, so I can ship statistically sound wins. | Anxiety over shipping a false-positive result. Wants credibility as the team whose experiments hold up. | Manually joining Split or LaunchDarkly flags with Amplitude or Pendo events in spreadsheets or warehouse SQL. | A unified experimentation layer cheaper and more trustworthy than rebuilding on Statsig. |
+| Developer / Integration Engineer (Agentic) | When I wire flags into CI/CD and agent pipelines, I want stable APIs and SDKs with governance, so I can gate features safely at speed. | Frustration with brittle integrations. Wants to be seen as enabling velocity without becoming the outage cause. | LaunchDarkly API/SDKs scripted into pipelines; custom glue code and Terraform for governance. | Deprecated endpoints or weakened SDK support post-acquisition would trigger exit, not adoption. |
+
+**Agentic/Integration Note:** LaunchDarkly's value to the Developer persona is almost entirely programmatic: REST APIs, server- and client-side SDKs, and Terraform providers embedded directly in CI/CD and increasingly in AI coding-agent pipelines. If a combined platform cannot be driven headlessly, or if Pendo's PM-centric, UI-first culture starves the API roadmap, the most defensible asset in the deal degrades. Agents need flags-as-guardrails callable without a human in the loop; any friction here pushes builders toward Unleash, GrowthBook, or hyperscaler-native config.
+
+**Critical Assessment:** The deal is broadly aimed at a real, intense job (the CPTO's desire to unify a fragmented build-release-measure loop), but the evidence that this buyer exists at scale is attitudinal, not behavioral: consolidation is what executives say they want in interviews, while observed purchasing keeps PM and engineering budgets structurally separate. The two personas with the deepest, most validated pain (VP Engineering's rollback dread and the Developer's integration fragility) are served by LaunchDarkly standalone and would experience the acquisition as a retention risk, not a new job solved, so the deal's primary danger is value destruction in the acquired base rather than failed cross-sell. The genuinely additive job, the Growth Lead's unified flags-plus-analytics pipeline, is precisely the contested layer Statsig (now inside OpenAI) is commoditizing, so the differentiation wedge is the thinnest and most defensible part is the least defensible. Honest read: the initiative addresses a plausible secondary concern (tool consolidation) while the primary jobs for the highest-intensity personas remain owned by the standalone product, meaning the thesis must be validated on real co-purchase and overlap data before price, not after.
+
+Sources
+- Jobs To Be Done (Christensen): https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - JTBD situation/motivation/outcome framing across PM and engineering personas
+- [LaunchDarkly](https://launchdarkly.com) - API/SDK surface and progressive-delivery jobs for engineering and developer personas
+- [Statsig](https://www.statsig.com) - competitive pressure on the experimentation overlap layer

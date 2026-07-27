@@ -1,0 +1,33 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether labor-short senior-living and home-care operators will trust, deploy, and pay for a humanoid care-augmentation fleet at a price and payback that sustain the business, and whether Tesla can certify safe semi-autonomous operation around frail residents. This matters because every revenue figure in the thesis rests on attitudinal claims (operator trust, staff acceptance, family/regulator tolerance) that carry a severe SAY/DO gap and no reimbursement backstop. We sequence Early Adopter validation first (weeks 1-4) in Japan/Korea private-pay operators facing wing closures, the only segment with budgeted, revealed pain and the lowest cultural resistance, to generate signed-pilot evidence; then Core TAM validation (weeks 3-8) across US and broader senior-living operators to confirm the larger business case before capital is committed.
+
+**Evidence note:** nearly all demand signal to date is attitudinal (demos, stated interest). The plan deliberately weights toward behavioral proof: signed pilot LOIs, paid deposits, and structured-facility trial deployments over survey willingness-to-pay. Apply a 30-50% discount to any stated WTP figure.
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Operators will trust and pay for an autonomous humanoid around frail residents at night, device est $25K + $2-5K/yr **[Desirability + Viability]** — Early Adopter + Core TAM | Entire thesis collapses; no budgeted buyer exists; reverts to years-out household play | 15-20 depth interviews with JP/KR then US senior-living Ops Directors/owners; concept test with safety-audit mock; secure paid pilot LOIs (behavioral, not survey) | 5+ signed paid pilot LOIs at target price within 8 weeks; >40% cite night-shift gap as budgeted line. Wk 1-8 |
+| Tesla can certify safe semi-autonomous operation in semi-structured facilities and credibly hold liability **[Feasibility + Viability]** — both tracks | Coverage model fails; operators will not accept; payback math voids | Interview operator risk/compliance officers + LTC insurers (Japan LTCI, German Pflege) on certifiability; review one facility's actual night-shift safety audit criteria | 2+ insurers/risk officers confirm a viable coverage pathway; audit checklist mapped to gaps. Wk 2-6 |
+| Frontline care staff and unions accept augmentation, not replacement **[Desirability]** — Early Adopter first | Internal sabotage; adoption blocked regardless of buyer intent; "warehousing elderly" backlash | Onsite interviews with night-shift staff + union reps at 3-4 candidate facilities; observe shift workflow (NIHITO walk-the-floor) | Staff in 3+ sites describe Optimus as taking injury/turnover tasks they dislike; no union veto signaled. Wk 1-4 |
+| Fleet payback under 18-24 months holds at real deployed price and uptime **[Viability]** — Core TAM | Unit economics fail; B2B2C agency and operator buying case evaporates | Build bottoms-up model with 3-5 agency owners/operators using their actual agency-spend and turnover data; competitor-customer interviews (operators who bought non-humanoid aids) | Modeled payback <24 mo using customer-supplied cost data in 3+ accounts. Wk 3-7 |
+| EHR/nurse-call/scheduling SDK can integrate in weeks, not a bespoke services project **[Feasibility]** — Core TAM | Margin destroyed; fleet scale stalls; each deploy becomes custom integration | Interview operator fleet/integration engineers + EHR vendors; technical concept test of integration spec against 2 real nurse-call/EHR stacks | 2+ engineers confirm integration feasible in <4 weeks against documented API; no blocking dependency. Wk 4-8 |
+
+**Sequencing rationale.** Track 1 (Early Adopter, JP/KR private-pay operators in wing-closure crisis) runs weeks 1-4 because pain intensity is highest, cultural acceptance strongest, and switching costs lowest. A small set of signed pilots there de-risks and supplies proof for Track 2 (Core TAM, broader senior-living and US fleets) in weeks 3-8, which confirms the budget pool that justifies the PE thesis.
+
+**Interview script for assumption #1** (operators will trust and pay for a humanoid around frail residents). Target: senior-living Ops Director or owner with capex authority. Keep open-ended; probe revealed behavior, not opinion.
+
+1. Walk me through your last severe night-shift staffing gap. What did it actually cost you in beds, agency spend, or admissions you turned away?
+2. When that happens, what do you do today, and what have you already tried or bought to fix it? (probe DIY, agency, other tech)
+3. If a certified robot could cover overnight monitoring, lifting, and transfers, what would have to be true before you would put it on a wing with frail residents at night?
+4. Who in your organization, your families, and your regulators would have to sign off, and which of them would say no first?
+5. Walk me through how you would expect to be protected if something went wrong overnight. Who do you expect to hold that liability?
+6. If this passed your own night-shift safety audit, what would you pay per unit and per year, and how would you justify that internally? (then: would you commit a paid pilot deposit in the next quarter?)
+7. What would make you walk away entirely, no matter the price?
+
+Listen for budgeted line items and a willingness to commit money or an audit slot. Treat verbal enthusiasm without a deposit or LOI as unvalidated.
+
+**Sources**
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com — risk classification framework for each assumption
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done — interview design anchored on revealed pain
+- Hidden Revenue Leaks (Sean O'Neill): https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ — testing assumptions before committing capital
+- Leaders must Walk the Value Chain (Sean O'Neill): https://www.linkedin.com/pulse/leaders-must-walk-value-chain-sean-o-neill/ — onsite NIHITO observation of night-shift workflow

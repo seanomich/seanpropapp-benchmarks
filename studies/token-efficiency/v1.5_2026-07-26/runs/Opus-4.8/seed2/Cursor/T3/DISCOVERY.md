@@ -1,0 +1,32 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether Cursor's proven bottoms-up developer love converts into a durable, expanding enterprise budget line, rather than spend routing straight to model owners (Anthropic, OpenAI) as authoring commoditizes. This matters because the est $29B valuation rests on enterprise NRR and supplier-proof switching costs, not on adoption that is already proven. The two-track approach runs Early Adopter validation first (weeks 1-4) with high-pain, innovation-friendly scale-ups already expensing Cursor, to generate velocity case studies and de-risk the pitch; then Core TAM validation (weeks 3-8) with mid-market/enterprise buying offices to confirm governance willingness-to-pay and the larger business case.
+
+**Top 5 riskiest assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Enterprises will pay a premium for a governed workflow layer ABOVE a commoditizing model, vs routing spend to model-owner CLIs. **[Desirability + Viability]** — Core TAM | Thesis collapses; Cursor becomes thin model reseller; ARPU and margin compress; valuation unsupportable. | Interview 15-20 VP Eng/CTO buyers at target mid-market/enterprise orgs; 5-8 who chose Copilot or Claude Code over Cursor (competitor-customer interviews). Concept-test pricing for workflow+governance separate from compute. | 60%+ confirm a standalone budget line for workflow/governance at per-seat premium over raw model access; ≥3 quantify it. Weeks 3-8. |
+| Security/Procurement will approve org-wide rollout; governance depth (SSO, SCIM, residency, zero-retention, DPA) is sufficient. **[Feasibility + Viability]** — Core TAM | Veto blocks every large conversion; enterprise leg of SOM never materializes; ACV capped at team scale. | Interview 10-12 CISOs/procurement leads at ICP orgs; walk through actual security questionnaire; review against current Cursor capability. Pull lost-deal reasons from sales. | ≥70% say current/roadmap controls would pass review; identify the 2-3 hard blockers. Weeks 3-7. |
+| Pilot velocity gains (+double-digit PRs/engineer) hold across varied real codebases, not just greenfield. **[Desirability + Feasibility]** — both | Headline metric is non-reproducible; pilots fail; positioning's core proof point evaporates. | Instrumented 30-day pilots in 4-6 orgs spanning legacy/monolith and modern stacks; measure PRs merged + cycle time vs prior baseline. Behavioral, not stated. | ≥4 of 6 pilots show statistically meaningful velocity delta on legacy AND modern code. Weeks 1-6. |
+| Composer (owned model) reaches near-frontier quality and protects gross margin under inference cost. **[Feasibility + Viability]** — Core TAM | Margin stays hostage to suppliers; "owned-model economics" differentiation is hollow; defensibility weakens. | Blind A/B completion-quality tests with 20-30 heavy daily users (Composer vs frontier models); analyze internal inference cost-per-active-user and gross-margin telemetry. | Composer rated within acceptable quality band by ≥60% of testers AND demonstrable margin uplift on routed traffic. Weeks 2-6. |
+| Self-serve individual users (who personally expense) convert into team/org-paid seats. **[Desirability]** — Early Adopter | Bottoms-up love never monetizes at org scale; land-and-expand engine stalls; LTV overstated. | Cohort analysis of existing self-serve→team conversion funnels (behavioral); interview 12-15 champions who triggered or failed to trigger team purchase. | Identify conversion rate and the 2-3 triggers; ≥1 in 5 active personal users sits in an org that later bought seats. Weeks 1-4. |
+
+**Evidence-type flags.** Assumptions 1 and 5 carry attitudinal risk: stated "we would pay" and "I would champion" overstate reality. Discount stated willingness-to-pay by 30-50% and weight behavioral signal (cohort conversion data, instrumented pilots, lost-deal records) over interview claims. Assumptions 3, 4, and 5's cohort work are behavioral and therefore higher-confidence. Validate governance expectations locally per regulatory regime (EU residency/GDPR vs US) rather than extrapolating across geographies.
+
+**Interview script for Assumption #1 (most devastating if wrong)**
+Target: VP Eng/CTO and platform leads at ICP orgs, including some who chose a model-owner CLI over Cursor.
+1. Walk me through how your team adopted AI coding tools over the last 18 months. Who pushed for what, and who paid?
+2. When you think about the money you spend on AI for engineering, what exactly are you paying for - the model, the tool around it, or something else? How do you mentally split that?
+3. If the underlying models became cheap and roughly interchangeable next year, what would you stop paying for, and what would you still happily pay for? Why?
+4. Tell me about a time a developer wanted a tool but you routed the budget elsewhere. What drove that decision?
+5. What would have to be true for you to fund a separate, org-wide line item for an AI coding workflow and governance layer, on top of model/compute costs?
+6. Where does Claude Code, Codex, or a terminal-first agent setup fit for you versus an IDE like Cursor? When would you pick which?
+7. If that workflow layer disappeared tomorrow, what breaks, and what would you reach for instead?
+Probe throughout for revealed behavior (what they actually bought and renewed), not stated intent. Ask for numbers; close every "we would" with "have you?"
+
+Sources:
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - risk-type classification mapping for each assumption
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - interview-script design grounded in switching triggers
+- [Hidden Revenue Leaks](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - testing assumptions and behavioral-over-attitudinal evidence discipline
+- [Build vs Buy](https://www.linkedin.com/pulse/build-vs-buy-make-beer-taste-better-sean-o-neill/) - framing competitor-customer interviews on workflow-layer vs model-owner spend

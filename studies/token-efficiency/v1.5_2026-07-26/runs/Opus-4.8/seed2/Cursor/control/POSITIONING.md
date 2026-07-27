@@ -1,0 +1,22 @@
+**RECOMMENDED POSITIONING**
+"Cursor is the AI-native engineering environment that turns natural-language intent into shipped, governed software for fast-moving engineering teams from solo developers to mid-market orgs. Unlike GitHub Copilot (an assistant bolted onto an editor) and raw model tools like Claude Code or Codex (powerful but ungoverned), Cursor owns the full workflow: codebase-aware multi-file editing, agent runtime, and enterprise governance, increasingly powered by its own Composer model."
+
+**POSITIONING IF WE WERE 10x BOLDER**
+"Cursor is the system of record for how software gets built, the governed control plane where every human and AI agent in an engineering org plans, writes, reviews, and ships code. Unlike Microsoft and the model providers who sell you a faster way to type, Cursor owns the operating layer of engineering itself: the auditable record of who (or what) changed what, why, and whether it was allowed."
+
+**Critique of each.** The Recommended version is strong because it is defensible against the report's three threats: it reframes Cursor above the commoditizing "code generation" layer onto workflow plus governance plus data, exactly the layer that survives cheap code. Risk: "full workflow" is aspirational; the programmatic agent surface and enterprise governance are still immature (per JTBD and Competitive modules). The assumption that must hold: Cursor closes the buyer-governance and agent-runtime gaps before Copilot's distribution or supplier direct-entry intercept the seat. The 10x Bolder version is strong because "system of record" is a durable, multiple-expanding category that no rival currently claims, and it converts agent proliferation from a threat into demand for Cursor's control plane. Risk: it overreaches present capability and invites a credibility gap with technical buyers who know Cursor is still editor-anchored. Assumption that must hold: agents become numerous and autonomous enough that organizations need a governance layer of record, and Cursor is trusted to be it before incumbents define that category.
+
+**10x Alternative Positioning**
+"Cursor is the only place your AI agents are allowed to touch production code. Every other tool lets agents write code; Cursor is the governed runtime that decides which agents may act, on which repos, under which policies, with a complete audit trail your CISO can sign off on. We are not a faster editor. We are the accountability layer for autonomous engineering."
+
+This is riskier because it stakes everything on the agent-governance thesis and partially abandons the prosumer editor heritage that drives today's revenue. It may be more effective because it is uncomfortably specific: it gives the CTO and Security/Procurement Lead (the renewal-controlling buying office, per ICP) a sharp reason to standardize on Cursor that a raw model API and a bundled assistant cannot answer. It targets the underserved beachhead the Competitive module named: a governable, auditable agent runtime no one yet owns. The tangible, measurable client outcome: provable cycle-time and PR-throughput gains with zero unauthorized agent actions and a clean audit, the exact evidence the VP Engineering and CISO need to expand spend.
+
+**What are we NOT?**
+We are NOT a general-purpose chat assistant or a free autocomplete plugin competing on raw model access; that layer is commoditizing and we will not win a price war there. We are NOT an on-prem, air-gapped tool for defense or heavily regulated banking in the near term (per SAM exclusions). We are NOT a no-code platform for non-engineers; "vibe-coding" creators are a funnel, not the strategic ICP. A prospect expecting the cheapest tokens, a fully autonomous "fire-and-forget" engineer, or an offline appliance will be disappointed, and pursuing them would blur the governance-and-workflow wedge that justifies the valuation.
+
+(Category Design item omitted: SETUP classified this as Established-sector competition.)
+
+**Sources**
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - buyer-vs-champion job split informing the governance positioning
+- [When Code Gets Cheap, What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - value-stack framing for positioning above the commoditizing code-generation layer
+- Prior modules (Competitive Landscape, ICP, JTBD) - underserved agent-runtime beachhead, renewal-controlling buying office, supplier-disintermediation threat

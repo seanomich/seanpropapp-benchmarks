@@ -1,0 +1,28 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive Summary:** We are validating whether DocuSign can extend beyond signature into AI-assisted negotiation, and specifically whether the cross-sell attach hypothesis underlying the $60-100M SOM is real. This matters because the entire near-term investment thesis rests on unvalidated SAY-heavy evidence (GC interest, willingness-to-pay) with almost no DO-based (usage) signal. The plan sequences Early Adopter validation (Commercial Contract Managers, weeks 1-4) to generate fast behavioral evidence and case studies, then Core TAM validation (Enterprise Legal Ops/GC, weeks 3-8) to test whether the larger, harder-won budget pool is reachable once early signal exists.
+
+**Two-track structure:** Early Adopter = Commercial Contract Manager (highest JTBD fit, existing cross-sell relationship, lowest switching cost). Core TAM = GC/VP Legal Ops (largest budget pool per Market Sizing, weakest fit, entrenched Icertis/SAP incumbency). These are largely distinct segments, not overlapping, which is itself the central risk carried forward from the ICP and JTBD modules.
+
+| Assumption to Test | Risk if Wrong | Validation Approach | Success Criteria & Timeline |
+|---|---|---|---|
+| Cross-sell attach rate beats typical single-digit CLM attach on e-sig bases [Track: Both] [Viability] | Entire $60-100M SOM and NRR growth-lever narrative collapses; PE exit story loses its second growth lever. | 20+ interviews with Contract Managers in existing DocuSign base; analyze historical Navigator/Maestro attach data as behavioral proxy (DO, not SAY). | 15%+ of interviewed accounts express concrete pilot intent with budget owner named. 6 weeks. |
+| GCs will tolerate AI-in-loop risk flagging, not just AI-in-charge fear ["AI-approved bad clause"] [Track: Core TAM] [Desirability] | Enterprise Legal Ops track (largest budget, per Market Sizing) is dead on arrival; DocuSign stuck serving only the smaller cross-sell segment. | Direct GC interviews (existing + prospective, incl. Ironclad/Icertis customers) plus concept test showing benchmark-grounded AI flag vs. generic LLM output. | 50%+ of GCs say they would let AI flag (not approve) clauses in a bounded pilot, with behavioral follow-through (signed pilot agreement). 8 weeks. |
+| Negotiation-specific API can ship within 12-18 months for Salesforce/SAP/Workday integration [Track: Both] [Feasibility] | Legal Ops/Integration Engineer persona is fully blocked; UI-only product fails evaluation gate regardless of demand elsewhere. | Internal engineering feasibility review + interviews with 5-8 Legal Ops/Systems Integration Engineers at target accounts on minimum viable API scope. | Documented technical spec with committed engineering timeline; 3+ engineers confirm scope is sufficient to pass procurement evaluation. 6 weeks. |
+| Contract Managers will pay a subscription uplift rather than keep using free ChatGPT/Copilot workarounds [Track: Early Adopter] [Desirability + Viability] | Beachhead segment has no monetizable pain; cross-sell motion has nothing to sell against. | Prototype/concept test with priced mockup shown to 15-20 Contract Managers; track stated price vs. actual budget approval behavior, not just stated interest. | 30%+ convert stated interest into an internal budget conversation with their own finance/procurement. Apply 30-50% skepticism discount to stated WTP. 4 weeks. |
+| Own-signed-contract benchmark data creates defensible differentiation vs. Ironclad/Luminance/Robin AI, not just feature parity [Track: Both] [Desirability] | No moat; DocuSign competes on features against 2-3yr AI-native head start and loses on trust/speed. | Competitor customer interviews (5+ who chose Ironclad/Luminance/Robin AI over DocuSign); side-by-side concept test of benchmark-grounded vs. generic AI suggestion. | 40%+ of competitor customers rate benchmark-grounded output as meaningfully more trustworthy in blind comparison. 8 weeks. |
+
+**Interview Script - Assumption #1 (Cross-sell attach rate):**
+
+1. Walk me through the last contract negotiation you personally redlined. Where did the bottleneck actually happen?
+2. What tools do you use today for redlining and clause review, and how did you end up choosing them?
+3. If DocuSign added AI-assisted risk flagging and benchmarking to the tool you already use for signing, what would need to be true for you to actually turn it on?
+4. Who would need to approve adding this to your budget, and what's the last software purchase that person approved for your team?
+5. Tell me about a time a contract term slipped through that shouldn't have. What did that cost you, in time or money?
+6. If this feature cost an incremental $X/month on top of your current DocuSign plan, is that a conversation you could have internally, or does it require a new procurement cycle?
+7. What would make you switch away from this after trying it for a month?
+
+**Sources**
+- Prior modules (Market Sizing, ICP, JTBD, Competitive Landscape, Positioning, Customer Quotes, Future Press Release) - basis for budget-fit mismatch, SAY/DO gap flags, and SOM figures cited above.
+- IDEO Desirability/Feasibility/Viability framework: https://designthinking.ideo.com
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done

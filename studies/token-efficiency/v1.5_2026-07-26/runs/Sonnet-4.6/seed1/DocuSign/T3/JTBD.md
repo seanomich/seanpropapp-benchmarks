@@ -1,0 +1,33 @@
+**Selected Personas**
+
+Five personas drawn from the ICP module, applying B2B rules (minimum 2 Buying Office, minimum 2 User):
+
+1. **General Counsel / CLO** (Buying Office) - Controls legal budget and carries board-level exposure from undocumented negotiation deviations; highest-stakes buyer in the initiative's target market.
+2. **VP / Chief Procurement Officer** (Buying Office) - Second-largest budget pool; owns supplier term standardization across high-volume negotiations where playbook drift creates measurable liability.
+3. **Commercial Counsel / Senior Associate GC** (User) - Daily redlining workflow is the exact job the Workspace targets; highest DocuSign fit score (5/5) in the ICP module.
+4. **Legal Operations Manager** (User) - Deployment gatekeeper whose adoption success or failure determines whether the investment registers as ROI or shelfware.
+5. **RevOps / Sales Operations Lead** (Any) - Quarter-end deal urgency creates acute willingness to pay; already inside DocuSign's eSign workflow, making this the natural upsell path.
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| General Counsel / CLO | When I face a post-signature contract dispute, I want a complete audit trail of every markup and approval decision, so I can defend the company's position without reconstructing fragmented email chains. | Anxiety: losing control as headcount scales and rogue redlines multiply undetected. Social: be perceived as a disciplined risk manager, not a reactive firefighter. | Post-hoc review of email threads and Word revision history; manual deviation log maintained by a paralegal in a shared spreadsheet. | Material dispute exposing the audit gap; new GC hire with prior CLM experience; regulatory audit surfacing undocumented deviations. |
+| VP / Chief Procurement Officer | When I source a new supplier category, I want standard playbook terms applied consistently across all negotiations, so I can reduce outside counsel spend and compress procurement cycle time. | Anxiety: non-standard liability caps or payment terms buried in high-volume agreements creating unquantified exposure. Social: demonstrate procurement discipline and cost leadership to the CFO. | Ad-hoc email negotiation with no counterparty portal; legal reviews individual markups; outside counsel engaged for non-standard situations at significant per-hour cost. | Procurement audit revealing term inconsistency; CFO mandate to reduce legal spend; expiry of a legacy procurement tool contract. |
+| Commercial Counsel / Senior Associate GC | When I receive a counterparty redline on a standard NDA or MSA, I want AI-ranked clause alternatives with risk scores, so I can respond same-day without escalating every markup to senior counsel. | Anxiety: missing a high-risk clause in a high-volume queue. Social: be seen as commercially fast and precise, not the bottleneck that slows deal cycles. | Word Track Changes exchanged via email; personal clause library on a shared drive; informal Slack escalations to senior counsel for edge cases. | Senior counsel mandate to standardize playbooks; personal near-miss on a buried clause; RevOps pressure to compress contract cycle time. |
+| Legal Operations Manager | When I deploy a new contract tool, I want 90-day adoption without intensive retraining, so I can demonstrate ROI to the GC before budget scrutiny arrives and avoid a repeat shelfware outcome. | Anxiety: being blamed for a repeat failed CLM rollout. Social: be known as the operator who finally made contract workflow stick across legal, sales, and procurement. | Manual onboarding via training sessions; Word template imports; spreadsheet tracking of adoption metrics for monthly GC reporting. | Prior CLM tool failing renewal review; GC directive to consolidate tools; DocuSign eSign familiarity making Workspace expansion the lowest-friction path. |
+| RevOps / Sales Ops Lead | When managing quarter-end pipeline, I want legal redlines completed within 48 hours on standard SaaS agreements, so deals close before quarter-end without VP escalation. | Anxiety: losing a committed deal to legal turnaround time and being blamed for a miss that was not a sales execution failure. Social: be known as the cross-functional operator who removes friction between legal and revenue. | Manually triaging the legal queue by deal size; escalating priority access directly to GC; using pre-approved short-form agreements below a threshold ACV. | A quarter where legal cycle time caused a measurable deal slip; sales leadership mandate to reduce contract cycle time; RevOps shown the IAM upsell roadmap by their DocuSign account team. |
+
+**Critical Assessment**
+
+The JTBD analysis exposes a tension that DocuSign must resolve before this initiative achieves its SOM targets: the budget holders (GC, CPO) are buying control, audit trail, and risk reduction, while the daily users (Commercial Counsel, RevOps) are buying speed and reduced cognitive load. These jobs are compatible but require different product investments, and the current IAM pitch centered on AI redlining disproportionately addresses the speed job. The control and audit job demands playbook enforcement, deviation tracking, and board-ready reporting, features the ICP module placed 12-18 months from maturity post-GA. The most consequential gap for investor diligence: Legal Operations Managers are the deployment gatekeepers, and they will evaluate the Workspace directly against a prior failed CLM implementation. DocuSign's differentiation here is brand familiarity and eSign workflow continuity, not feature superiority. If the product ships with friction-heavy onboarding or incomplete integrations, it will reproduce the exact failure mode Legal Ops has already survived. The central investor question (can DocuSign become more central to contract decision-making, not just contract execution?) depends less on AI capability and more on whether all five personas experience a complete, coherent job served in a single workspace rather than a partial solution that still routes critical decisions back to email and Word.
+
+**Sources**
+
+JTBD framework:
+- [Jobs To Be Done - HBR](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - Christensen framework applied to persona selection and table structure
+
+Adoption risk framing:
+- [Hidden Cost of Unusable B2B Software - Sean O'Neill](https://www.linkedin.com/pulse/hidden-cost-unusable-b2b-software-sean-o-neill-mpiue/) - Legal Operations shelfware failure mode and adoption gatekeeper dynamic
+
+Prior module outputs (ICP, Market Sizing, Initial Framing) as provided in this session.

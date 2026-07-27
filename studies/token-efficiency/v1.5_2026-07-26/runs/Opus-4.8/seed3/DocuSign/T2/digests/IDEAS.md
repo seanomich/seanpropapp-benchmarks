@@ -1,0 +1,15 @@
+# DIGEST: Five Additional Ideas
+
+**Frame:** 5 initiatives extending Agreement Intelligence thesis beyond Negotiation Workspace. Ranked by risk-adjusted impact = directness of monetizing DocuSign's two uncopyable assets (1.6M-customer Navigator outcome corpus; existing IAM billing relationship) vs. execution + data-rights risk.
+
+**1. Agreement Benchmark Data Service ("Bloomberg Terminal for Contract Terms")** — De-identified Navigator clause outcomes (indemnity caps, payment terms, SLAs) as standalone subscription feed. Buyers: GCs, CPOs, deal desks; law firms/consultancies as channel. Model: tiered subscription + usage-metered queries + premium API. Moat: proprietary cross-customer outcome data; binding constraint is legal cross-client data-rights clearance (**flagged existential**), not buildability. Complexity: **M**. PE Impact: **Highest** — reframes "e-sign in decline" → "proprietary data utility"; cleanest path to multiple expansion at exit.
+
+**2. Counterparty Network / Two-Sided Agreement Exchange** — Shared benchmark/standardized-clause layer when both parties touch DocuSign; neutral market infrastructure. Buyers: procurement-heavy enterprises + vendors, starting in IAM install base. Model: transaction/activity fee + platform tier. Moat: genuine network effects + trust (SOC, data-residency); diversifies toward transaction fees (recommended agentic-disruption hedge). Complexity: **XL**. PE Impact: **High but back-loaded**; liquidity risk outside hold period.
+
+**3. Agent-Ready Agreement API ("Agreement Intelligence as Infrastructure")** — Expose clause data, fallback positions, outcome benchmarks via metered API; become data spine for negotiation agents. Buyers: platform/legal-tech teams, ISVs, Integration Engineer persona (ICP/JTBD). Model: consumption-based, insulated from per-seat erosion. Moat: proprietary data + distribution. Complexity: **M**. PE Impact: **High** — answers agentic-disruption concern within 1–3yr window.
+
+**4. Embedded Negotiation Intelligence for CRM/ERP (Co-Sell)** — Embed clause benchmarks + cycle-time intel in Salesforce/Microsoft/ERP via App Center. Buyers: VP Sales Ops, RevOps; partner co-sell. Model: add-on usage tier on IAM; partner-sourced ARR. Moat: distribution + system-of-record (less defensible). Complexity: **M**. PE Impact: **Medium-high** — lifts slipping net retention (**est 100%**) via low-CAC cross-sell; most credible near-term ARR lever.
+
+**5. Obligation & Renewal Intelligence (Post-Signature Recapture)** — Navigator surfaces auto-renewals, expiring terms, missed obligations, price-escalation clauses. Buyers: procurement, finance ops, GCs. Model: per-repository tier on IAM, value-priced vs. recovered savings. Moat: customer's own corpus + DocuSign system of record (partially replicable). Complexity: **S-M**. PE Impact: **Medium** — fast-to-ship, demonstrable ROI, deepens stickiness.
+
+**Ranking decisions:** 1, 2, 3 highest (monetize uncopyable assets + exit narrative); 4, 5 lower-risk/faster-cash but lean on distribution. ≥2 initiatives (1, 2; reinforced by 3, 5) rest on proprietary data + existing relationships as moat.

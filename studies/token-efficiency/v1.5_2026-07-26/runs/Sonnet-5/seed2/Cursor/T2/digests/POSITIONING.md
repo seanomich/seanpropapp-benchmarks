@@ -1,0 +1,12 @@
+**DIGEST — Positioning Statement Module**
+
+**RECOMMENDED POSITIONING:** Cursor = "governed AI-native coding environment" enabling auditable agentic execution. Target: VP Engineering/Platform Engineering leaders, enterprises >50 engineers. Differentiation: vs GitHub Copilot (autocomplete+chat bolted on legacy assistant) and vs Claude Code/Codex CLI (engineers self-script guardrails). Cursor = trusted UX + compliance certification + API surface = governed system of record, not shadow IT.
+Must hold true: enterprises pay premium for governed editor-plus-agent vs. assembling compliance around cheap CLI agents. Risk: 12-24mo build window before Copilot Enterprise/model labs close gap.
+
+**10x BOLDER:** Cursor = "execution layer for how software gets built" — not editor but governed substrate for human+AI agent collaboration, targeting solo builders through Fortune 500. Positions Cursor's agent orchestration/compliance layer as infrastructure other tools (incl. Copilot, Anthropic's/OpenAI's own CLI agents) plug into. Risk: antagonizes model suppliers (Anthropic, OpenAI); unsupported assumption. Must hold true: durable orchestration/governance IP model labs can't replicate.
+
+**10x ALTERNATIVE:** "Where engineering orgs stop shipping code and start supervising it." Reframes velocity metric (not dev-hours/LOC) toward AI agents as accountable contributors with audit trails. Targets VP Eng/CTO on governance/ROI terms, not feature-parity vs Copilot. Risk: alienates buyers not ready.
+
+**NOT:** No-code/app-builder (Replit Agent territory); fully autonomous "AI engineer" replacing headcount (Devin's unproven claim); headless API/CLI-first automation platform (unmet gap per JTBD); not air-gapped/regulated-certified; not lowest-cost.
+
+**CATEGORY DESIGN:** New category = "Governed Agentic Development Platform" (vs. buyer defaults: Copilot="AI coding assistant," CLI tools=raw agents). Blue Ocean axes — Eliminate: false choice of full autonomy (Devin) vs full manual guardrail-scripting (CLI). Reduce: compliance burden pushing regulated buyers to Copilot Enterprise. Raise: auditability/multi-file agent trust above IDE-embedded assistants. Create: new budget line "governed AI execution," distinct from IDE spend and model API spend. Requires educating VP Eng/Security that agentic coding is a governance problem needing dedicated platform.

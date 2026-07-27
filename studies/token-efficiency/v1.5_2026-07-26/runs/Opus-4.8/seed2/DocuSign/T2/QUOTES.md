@@ -1,0 +1,30 @@
+These are hypothetical customer quotes imagining what each key persona might say if the AI Contract Negotiation Workspace solved the pain points surfaced in our ICP and JTBD analysis. They are illustrative, not validated testimonials. Three of these quotes will be carried into the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+Collectively these quotes cover the four proposition benefits that anchor the positioning: redline-to-signature cycle-time reduction (RevOps, Contract Manager), clause-governance and risk control plus outside-counsel spend (GC), agent-callable API defensibility (Integration Engineer), and cross-customer clause benchmarking (GC, CPO). The strongest coverage sits where DocuSign's right-to-win is real (velocity and governance on the owned signature rail); the weakest-supported persona is the CPO, included only to stress-test the procurement-adjacency thesis where Icertis/Ariba incumbency makes the claim least credible. RevOps and GC are intentionally over-represented because they hold budget and primary economic pain; the Contract Manager appears as a daily-use champion but holds no budget. The SMB founder is deliberately excluded (low willingness-to-pay, high Copilot-substitution risk). Net: benefit coverage is balanced; persona weighting correctly favors budget holders.
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| VP Revenue Operations - deals stall in legal at quarter-end | Redline-to-signature cycle-time reduction | "Every quarter we lost deals sitting in legal limbo, sometimes three weeks per contract. Now pre-approved terms negotiate themselves inside the same flow we sign in. Standard deals close same-week instead of same-month, and my forecast finally holds," said Dana Whitfield, VP Revenue Operations at a B2B software company. | Strong - leads with quantified quarter-end pain, ties to the economic buyer's number |
+| General Counsel / Legal Ops - off-market terms found post-signature | Clause governance and risk control | "We used to discover non-standard liability clauses after signature, when it was too late. Now anything off-playbook is flagged and routed before it reaches signing. Deviations reaching execution dropped sharply, and I stopped being the department of no," said Marcus Bauer, General Counsel at a mid-market manufacturer. | Strong - pain is specific and risk-framed, outcome is measurable and emotionally resonant |
+| General Counsel / Legal Ops - high outside-counsel spend on standard terms | Cross-customer clause benchmarking | "We paid outside counsel to tell us whether our terms were market. Now I see how our clauses compare against millions of signed agreements in real time. We cut routine counsel spend materially and negotiate from evidence, not instinct," said Marcus Bauer, General Counsel at a mid-market manufacturer. | Medium - benchmarking moat is asserted not proven, so claim is aspirational |
+| Contract Manager / Paralegal - copy-paste across Word, email, signature | Single governed workspace, less rework | "I lived in Word track-changes, email threads and signature tools, terrified of sending the wrong version. Now drafting, redlining, approvals and signature are one workspace. My rework dropped and I stopped being the version-control bottleneck," said Priya Naidu, Senior Contract Manager at a healthcare services firm. | Strong - authentic daily-user voice, but speaker holds no budget |
+| Integration Engineer / Agentic Builder - negotiation logic not API-callable | Agent-callable negotiation API | "Negotiation logic was locked behind a UI, so we scripted LLMs over Word docs that no one trusted. Now clause libraries and approval thresholds are documented API calls. Our agents auto-draft and counter standard terms, and we stopped betting on a closed stack," said Tomas Eriksen, Staff Integration Engineer at a logistics technology company. | Medium - 12-month relevance high, but API maturity is unproven today |
+| Chief Procurement Officer - accepting off-market supplier terms | Benchmarking and standardized counter-positions | "We accepted supplier terms without knowing if they were market. Now I benchmark clauses and push standardized counter-positions at scale. We captured savings on renewals, though honestly we still run this alongside our existing CLM rather than replacing it," said Helena Vroom, CPO at a consumer goods company. | Weak - acknowledges incumbency reality (Icertis/Ariba), undercutting a clean win claim |
+
+**Recommended Top 3**
+
+1. **VP Revenue Operations (Dana Whitfield)** - leads with the most fundable job: deal velocity tied directly to the revenue number and forecast accuracy. This is DocuSign's closest-to-incumbency value and the clearest measurable outcome (same-week vs same-month close).
+
+2. **General Counsel (Marcus Bauer)** - covers the distinct risk-and-governance benefit (off-market terms blocked before signature), the second budget-holding persona, and reframes legal from blocker to enabler. Use the governance quote, not the benchmarking one, since governance is evidence-supported while benchmarking is still asserted.
+
+3. **Integration Engineer (Tomas Eriksen)** - addresses the agentic-defensibility theme our Competitive Landscape flagged as decisive, and signals to investors that DocuSign is building the agent-callable rail rather than the bypassed interface. Different persona, different concern (future-proofing), rounding out velocity, risk, and platform durability.
+
+These three span three personas and three non-overlapping concerns (velocity, risk governance, agent-readiness), avoiding the over-represented benchmarking claim and the weak CPO procurement angle.
+
+Sources
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - persona jobs-and-pains basis for quote pain points.
+- [Amazon Working Backwards](https://www.aboutamazon.com/news/workplace/working-backwards) - customer-quote-first press release convention informing quote construction.

@@ -1,0 +1,34 @@
+**Value Creation Analysis**
+The highest-value activity is compressing time-to-signed-agreement while reducing legal risk exposure, not the redlining task itself (JTBD module: redlining is commoditizing 3-6 months to parity per Moat Deep Dive). For Sales Ops, value = deal velocity: closing 2-4 weeks faster on stalled commercial paper without adding legal headcount, directly protecting quarterly revenue recognition. For Contract Manager, value = clearing a redline backlog (illustrative 50% cycle-time reduction, unvalidated per Future Press Release). For GC/CLO, the highest-value activity is defensible audit trail, not speed; this persona would pay for risk reduction (litigation/compliance exposure avoided), not throughput. These are three distinct value curves, and pricing tied only to speed under-monetizes the GC/CLO segment while overpricing Sales Ops for a benefit they don't prioritize.
+
+**Cost to Serve**
+Indicative based on public information, not DocuSign's actual cost disclosures (10-K does not break out CLM/IAM unit costs). Estimated cost elements: (1) LLM inference/foundation model API costs, scaling with contract volume and document length, the largest variable cost; (2) audit-trail/compliance infrastructure (SOC2, eIDAS-grade logging), largely fixed engineering investment, not per-customer variable; (3) onboarding/integration support, moderate for mid-market self-serve attach, higher for enterprise; (4) data storage/retrieval for Navigator-style search across contract repositories; (5) human-in-the-loop review tooling. Key assumption flags: inference cost assumed to fall meaningfully on the Code Cost Curve (redlining "good enough" cost roughly halving every 12 months per Value Stack), which would compress gross margin pressure over time; support cost assumed lower than typical CLM (60-90 day implementations per Competitive Landscape) because this rides existing eSign/CLM rails rather than a net-new system. What would change the estimate: actual token volume per contract, whether DocuSign self-hosts or licenses foundation models, and whether audit-trail engineering is amortized across the existing Navigator/Maestro build or treated as net-new spend.
+
+**Pricing Mechanic Design**
+Recommend a three-part mechanic: (1) a modest platform access fee bundled into existing IAM/eSign subscription (low friction, no new procurement cycle), (2) a per-contract-negotiated usage fee scaling with document complexity/value tier (aligns revenue with actual negotiation volume, not seat count), (3) an optional Compliance/Audit-Trail premium tier priced separately for GC/CLO buyers who value risk reduction over speed. This structure: is easy to predict (usage fee tied to a countable event, contracts processed); aligns revenue with value created (more contracts negotiated = more revenue, without penalizing legal team headcount); scales with success (a customer processing 10x more contracts pays 10x more, unlike flat per-seat SaaS); and defends against DIY replication because the audit-trail tier is the hardest component to replicate (18-30 month build per Gap Analysis), making it the durable revenue anchor even as raw redlining commoditizes.
+
+**Pricing Comparison**
+Against benchmarked competitors: Ironclad ($50K-150K ACV) and Icertis ($100K-300K+) sit at premium enterprise CLM pricing; LinkSquares/Agiloft/ContractPodAi ($20K-80K) occupy mid-market parity; Juro/Spotdraft ($10K-40K) and Robin AI (subscription+usage) sit at the accessible end; Spellbook prices per-seat, the model this design deliberately avoids. Recommend positioning at parity-to-value-based within the mid-market band ($10K-40K incremental ACV, consistent with Market Sizing and Gap Analysis), not premium, since DocuSign has no shipped product or pilot data to justify premium pricing yet (Moat Deep Dive: only Switching Costs scores above 2). Premium positioning becomes defensible only after the audit-trail tier ships and enterprise GC/CLO trust is demonstrated.
+
+**Scenario Analysis**
+All figures indicative; Year 1 reflects early attach/pilot volume, not full SOM realization.
+Conservative (price-sensitive, low adoption, ACV est $8K): 10 customers = est $80K ARR; 25 = est $200K; 50 = est $400K.
+Base case (competitive parity, ACV est $20K): 10 customers = est $200K ARR; 25 = est $500K; 50 = est $1.0M.
+Optimistic (premium positioning, strong adoption, ACV est $45K, approaching Ironclad's low end): 10 customers = est $450K ARR; 25 = est $1.1M; 50 = est $2.25M.
+Even the optimistic scenario at 50 customers is roughly 2-4% of the $50-90M SOM target, underscoring that Year 1 is a proof-point phase, not the revenue ramp; scaling to SOM depends on shipping the audit-trail tier and mid-market-to-enterprise trust transfer (Discovery Plan Assumption 1).
+
+**Migration Path**
+DocuSign's core eSign/CLM business remains seat- and envelope-based; this usage/tiered mechanic should launch as an add-on SKU layered onto existing contracts, not a replacement, avoiding a repricing event on the installed base. Existing customers should be offered a no-cost pilot allotment (e.g., first N contracts negotiated free) to generate the pilot data currently missing (Customer Quotes module: all quotes are hypothetical), then convert to usage pricing at renewal. This avoids a revenue cliff by keeping the core subscription untouched while testing willingness-to-pay incrementally, consistent with the Discovery Plan's WTP validation step (Assumption 4).
+
+**Questions to Improve This Analysis**
+1. What is actual per-contract inference cost (tokens/document), and does it vary materially by contract type (NDA vs. MSA)?
+2. Is DocuSign self-hosting or licensing foundation models, and how does that affect gross margin at scale?
+3. What percentage of audit-trail/compliance engineering cost is already amortized via Navigator/Maestro vs. net-new spend?
+4. What price point causes mid-market Sales Ops buyers to walk toward DIY (Word+Copilot) alternatives?
+5. Would GC/CLO buyers pay a separate premium for a certified audit-trail tier, or expect it bundled at no extra cost?
+6. What is the actual cost and timeline to reach SOC2/eIDAS certification for the audit-trail component?
+7. Does the 2025 Lexion acquisition include a negotiation-cost or pricing structure that should override these estimates?
+
+**Sources**
+- Competitive Landscape, Gap Analysis, Moat Deep Dive, Value Stack, Market Sizing, and Discovery & Validation Plan modules (prior thread context) - used for competitor ACV benchmarks, cost/timeline estimates, and pricing floor assumptions.
+- When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - Code Cost Curve framing applied to inference cost trajectory.

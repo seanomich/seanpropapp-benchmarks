@@ -1,0 +1,11 @@
+**FIVE ADDITIONAL IDEAS (ranked by risk-adjusted impact)**
+
+**1. Cross-Client Product Benchmark Intelligence** — Aggregates anon. usage/adoption/NPS across Pendo's ~3,000-account base into peer-benchmarking product. Target: VP Product/CPO (expansion) + new-logo wedge. Revenue: $10K-25K/yr add-on, or standalone report. Moat: cross-client data volume PostHog/Statsig lack. Complexity: M. Impact: high-margin, network-effect line; addresses Moat Deep Dive's "no evidenced network effects" gap.
+
+**2. NRR/Expansion Signal Engine** — Scores churn/expansion risk from engagement+NPS data for CS/RevOps. Target: VP Customer Success/RevOps (separate budget from CTO/CPO, sidestepping two-budget-holder risk). Revenue: $20K-40K/yr/mid-market account, priced vs. Gainsight/Totango. Moat: same cross-client dataset as #1. Complexity: M/L. Impact: improves NRR. References Sean O'Neill's "Hidden Revenue Leaks."
+
+**3. CTO Release-Risk Scorecard** — Packages LaunchDarkly-Pendo data join as standalone SKU for CTO/VP Engineering (currently no vendor serves this). Revenue: usage-based, tied to flags monitored. Moat: contingent on bi-directional data model being real; no PostHog/Statsig/Harness equivalent exists. Complexity: L (shares build with core integration). Impact: unlocks est $1.2B segment vs. est $300M cross-sell-only case.
+
+**4. Self-Serve Starter Tier** — Free/low-cost flagging+analytics tier vs. PostHog free tier/Statsig entry pricing. Target: SMB on Unleash/Flagsmith/PostHog. Revenue: freemium→existing MAU/contexts-tiered model. Moat: weakest of five; real value is converting to $40K+ enterprise contracts. Complexity: L (new PLG motion; both firms sales-led today).
+
+**5. Agent-Ready Release API** — API/SDK for AI coding agents to create/target/monitor flags with outcome feedback. Target: Platform Engineering Leads (emerging Agentic Tool Builder persona). Revenue: usage-based, incremental. Moat: weak near-term; durable edge = carries Pendo outcome data. Complexity: S/M. Impact: optionality vs. 24-36 month agentic-threat timeline (Value Stack module).

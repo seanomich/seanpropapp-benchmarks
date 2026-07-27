@@ -1,0 +1,5 @@
+This isn't analysis output — it's a permission request from whatever produced it ("Could you approve the WebSearch tool..."). There are no figures, entities, definitions, or decisions in it to digest.
+
+Two separate things going on:
+1. If you want me to grant WebSearch access for a research task, that's a tool the harness itself gates — I can use WebSearch directly when needed (no separate approval step required on my end); if a subagent is asking you for approval, that's a permission prompt you'd see from the harness when it tries to call the tool.
+2. There's nothing substantive here to compress. Please paste the actual "Initial Framing" module content (the DocuSign / AI Contract Negotiation Workspace analysis itself — figures, definitions, decisions), and I'll produce the ~220-word digest per your spec.

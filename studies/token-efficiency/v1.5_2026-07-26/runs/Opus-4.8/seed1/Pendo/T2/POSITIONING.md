@@ -1,0 +1,27 @@
+**RECOMMENDED POSITIONING**
+For product and platform-engineering teams shipping continuously, the combined Pendo + LaunchDarkly is the closed-loop product delivery platform that connects how features are released to how they are adopted, guided, and measured. Unlike Statsig and Amplitude (analytics-led, flags as a follower feature) or Harness and Split (release-led, no product analytics or in-app guidance), it governs the entire ship-measure-guide-experiment loop on one programmable, audit-ready surface.
+
+**POSITIONING IF WE WERE 10x BOLDER**
+Pendo is the governed system of record for how software changes reach users - and how AI agents ship them safely. Every feature flip, every adoption signal, every experiment, every audit trail lives on one policy-controlled API. Unlike point tools that automate a slice of the lifecycle, Pendo is the control plane for autonomous and human-driven release, so enterprises can let agents ship features without losing governance, measurement, or trust.
+
+**Critique of each**
+*Recommended:* Strong because it claims the one space no rival spans (the full loop) and leans on Pendo's defensible guidance + 9,000-logo base. Risk: the loop is a synergy story buyers must believe before integration is proven; experimentation overlap reads as redundancy, not unification. Assumption that must hold: cross-sell does not stall at the org chart - product and engineering budgets must converge, or a CTO must own both.
+
+*10x bolder:* Strong because it reframes the deal as infrastructure for agent-driven development, a 2-3 year tailwind no competitor is positioned for, and converts the commoditizing flag layer into a governance moat. Risk: it bets the franchise on agentic release governance that today is demos, not deployed at enterprise scale (medium confidence). Assumption that must hold: enterprises adopt machine-driven releases fast enough that governed automation becomes a budget line within the investment horizon.
+
+**10x Alternative Positioning**
+"Pendo is the only platform where engineering can let an AI agent ship a feature at 2am and the CPO still wakes up to proof it worked." We are not a feature-flag tool and not an analytics dashboard; we are the single accountable record of every change between commit and customer outcome - human or machine. This is more effective than the broad framing because it is uncomfortably specific: it names one buyer fear (ungoverned automation), one measurable promise (closed-loop proof), and one moment of truth. It forces the prospect to either agree the problem is real or disqualify themselves, which sharpens sales far faster than a lifecycle-platform claim everyone nods at and no one acts on. The risk is it over-indexes on agentic adoption that may lag in conservative verticals.
+
+**What are we NOT?**
+We are not a standalone feature-management tool competing on flag price against Statsig or open-source Unleash - we will lose that race and should not enter it. We are not a CI/CD or deployment-pipeline platform (that is Harness/GitLab territory; the DevOps buyer is not ours to win head-on). We are not a marketing experimentation or DXP suite (Optimizely's drift). We are not an SMB self-serve analytics product. A prospect should not expect us to be the cheapest flag vendor or a pure infrastructure play; expecting that is a mismatch that wastes both sides' time.
+
+**Category Design**
+Category to own: **Governed Product Delivery** - the policy-controlled system of record spanning release to measured outcome. Today buyers have no name for this; their frame of reference is "feature flags plus a separate analytics tool plus a DAP," stitched manually. Value-innovation axes (Blue Ocean): *eliminate* the manual reconciliation of flag exposure to adoption data and the two-tool audit gap; *reduce* dependence on engineering tickets for product iteration and the proliferation of overlapping experimentation tools; *raise* release governance, audit/compliance posture, and programmatic (agent-drivable) control; *create* a single API where flag state, event data, and audit are one addressable, policy-bound surface. Education burden: buyers must come to believe that release control and outcome measurement belong in one governed system, not two cost centers - and that this matters most precisely when AI agents, not humans, are driving the releases.
+
+**The red-flag test (does this help clients grow faster?)**
+Tangible outcome a client can point to: time-from-release-to-validated-outcome compressed (no quarterly post-hoc reconciliation), fewer ungated-release incidents, and one auditable record replacing three tools. The crisp answer: it lets teams ship more often with less risk and prove which features drove retention - faster feature ROI on fewer tools. That is articulable, which clears the bar for the press release.
+
+Sources:
+- [Blue Ocean Strategy (Kim & Mauborgne)](https://www.blueoceanstrategy.com) - eliminate-reduce-raise-create grid for Category Design.
+- [When Code Gets Cheap, What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - governed system-of-record moat framing for the 10x and agentic positioning.
+- Positioning template and prior module outputs (Competitive Landscape, ICP, JTBD) for differentiation, buyer, and NOT-statements.

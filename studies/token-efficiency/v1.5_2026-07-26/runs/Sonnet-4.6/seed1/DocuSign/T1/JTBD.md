@@ -1,0 +1,33 @@
+**Selected Personas**
+
+Five personas drawn from the ICP module, applying the B2B rule (minimum 2 Buying Office, minimum 2 User):
+
+1. **Legal Ops Manager** (User) - Highest ICP fit score; daily platform user most likely to drive adoption, expand seat count, and surface proof points for enterprise upsell
+2. **CLO / GC** (Buying Office) - Ultimate budget authority; without executive sponsorship, Legal Ops cannot close a six-figure contract
+3. **Contract Counsel / Sr. Attorney** (User) - Daily redline reviewer whose trust in AI quality determines whether the product is used or abandoned after pilot
+4. **CFO / VP Finance** (Buying Office) - Financial obligation visibility is the cross-functional lever that elevates the deal from legal tool to enterprise platform investment
+5. **IT / Legal Tech Engineer** (Any) - Enables agentic and API-connected workflows; inclusion surfaces the integration requirements flagged as a 12-month strategic decision in the ICP module
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| Legal Ops Manager | When I manage 500+ contracts a year, I want automatic playbook enforcement, so I can cut outside counsel spend without hiring more attorneys. | Eliminate fear of a rogue clause slipping through; be seen as the person who modernized legal ops, not just administered it. | Excel trackers, manual redline review, Slack escalations to attorneys. | One compliance audit failure traced to an inconsistent clause they approved. |
+| CLO / GC | When I report legal risk to the board, I want a defensible audit trail showing all contracts reviewed against standards, so I can demonstrate control without scaling headcount. | Fear of personal liability from a missed clause; want to be recognized as a tech-forward legal leader by peers and board. | Relies on Legal Ops and outside counsel for high-stakes reviews; DocuSign e-sig and spreadsheets for the rest. | Board mandate to cut outside counsel spend 20%+, or a peer CLO publishing verified CLM ROI results. |
+| Contract Counsel / Sr. Attorney | When I review a counterparty's redline under time pressure, I want instant clause-deviation flags with context, so I can resolve low-risk items without escalating every point. | Anxiety of missing a material risk clause; want to be seen as thorough and fast, not the bottleneck slowing commercial deals. | Manually compares redlines against saved Word templates or prior negotiated agreements; searches email threads for precedent. | A tool surfacing clause-level risk in under 30 seconds with a confidence score they trust; or visible peer adoption at comparable firms. |
+| CFO / VP Finance | When I forecast revenue and pricing, I want visibility into financial obligations buried in executed contracts, so I can close the gap between what contracts say and what finance models assume. | Anxiety over revenue surprises from auto-renewals or penalty clauses; want to be seen as operationally disciplined by the board. | Relies on legal team summaries and manual contract review during audit cycles; Navigator partially addresses this today. | One material revenue variance traced to an untracked contract term; or a CFO peer citing contract data visibility as a board priority. |
+| IT / Legal Tech Engineer | When I integrate DocuSign into Salesforce and ServiceNow, I want reliable APIs exposing clause scores and risk flags, so I can build automated routing without maintaining a separate system. | Frustration when vendor APIs are undocumented or unstable; want to be the person who built the integration that works at scale. | Custom middleware or Zapier/Make automations connecting separate CLM and DocuSign; some teams use Ironclad's API as the integration layer. | A published, stable API with sandbox access and clear rate limits; or a broken integration at renewal that forces platform re-evaluation. |
+
+**Agentic/Integration Note**
+
+The Negotiation Workspace must expose clause risk scores, playbook deviation flags, and counterparty benchmarks via documented APIs from launch, not as a post-GA roadmap item. If it ships UI-only, IT/Legal Tech Engineers will route integrations around it, defaulting to Harvey or Ironclad where API access already exists. A UI-only launch closes the door on agentic legal workflows (automated triage, AI-to-AI handoffs) that will define enterprise legal ops tooling within 24 months and represent a platform moat that cannot be recovered once competitors establish API-first precedent.
+
+**Critical Assessment**
+
+The JTBD analysis reveals that DocuSign's most credible near-term job is not "negotiate smarter" but "enforce standards without adding headcount" - a compliance and efficiency job, not a negotiation intelligence job. Legal Ops Managers and Contract Counsel want a reliable referee for their existing playbook; the daily habit they need solved is clause flagging and deviation tracking, not autonomous deal-making. The CLO and CFO jobs are real budget drivers but are unlocked only after user-level jobs are won convincingly with demonstrated AI quality - these personas sponsor tools their teams already trust, they do not lead with speculative AI investment. The product-market fit risk is that DocuSign positions this as an AI negotiation platform (forward-looking, agentic) while the market is currently paying for AI review and clause-flagging tools (backward-looking, risk-reduction); if the product launches negotiation intelligence before delivering reliable playbook enforcement, pilots will stall because the daily job that creates habitual use - the one that answers whether DocuSign can become genuinely central to contract decision-making rather than just a signature endpoint - will remain unmet.
+
+**Sources**
+
+- [Know Your Customers' Jobs to Be Done - Clayton Christensen, HBR](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - JTBD framework structure and persona analysis methodology
+- [Hidden Revenue Leaks - Sean O'Neill](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - assumption testing applied to switching trigger and workaround analysis
+- [Hidden Cost of Unusable B2B Software - Sean O'Neill](https://www.linkedin.com/pulse/hidden-cost-unusable-b2b-software-sean-o-neill-mpiue/) - adoption risk framing for Contract Counsel and Legal Ops personas

@@ -1,0 +1,32 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating one make-or-break bet: that grounded AI accuracy on a customer's own signed-agreement corpus provably beats generic Microsoft Copilot, and that a budget holder will pay a consumption add-on for it before Copilot's near-free in-Word redlining compresses willingness-to-pay. This matters because the entire $80-150M ARR thesis and the "signature vendor to agreement-intelligence platform" re-rating rest on it. We sequence Early Adopter validation first (weeks 1-4: mid-market RevOps/deal-desk already feeling contract latency as lost revenue) to generate fast paid-pilot signal and case studies, then Core TAM validation (weeks 3-8: enterprise Legal/GC, the highest-ACV, stickiest, hardest-to-win budget pool) to confirm the larger business case and the API moat.
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Grounded suggestions on customer's OWN paper measurably beat generic Copilot in accuracy/relevance. **[Desirability + Feasibility]** Both tracks | Differentiation collapses to packaging; whole thesis fails; Copilot wins on price | Blind A/B concept test: run real (anonymized) historical contracts through grounded engine vs Copilot; 8-10 existing CLM customers' contract teams score output. Behavioral, not stated | Grounded wins on >=70% of clauses, blind-rated, across >=5 customers. Weeks 1-6 |
+| Mid-market RevOps will pay a consumption add-on to compress redline cycle-time (not wait for bundled CLM/Copilot). **[Viability + Desirability]** Early Adopter | Attach rate fails; no standalone SAM; bundled into renewals at zero uplift | 12-15 paid pilot offers to existing RevOps buyers; measure signed LOIs/deposits, not survey intent. Interview 5 who chose Copilot/did nothing | >=4 paid pilots with real $ committed; cycle-time named as top-3 buying trigger. Weeks 1-4 |
+| GC/Legal will clear AI-generated positions for go-live given liability-grade audit trail. **[Feasibility + Viability]** Core TAM | Central go-live gate stays shut; enterprise expansion (highest ACV) blocked indefinitely | Interview 10-12 GCs/Legal Ops at existing enterprise accounts; show audit-trail prototype; ask what specific evidence unblocks sign-off | >=6 of 12 state clear, achievable go-live conditions; >=3 agree to scoped trial. Weeks 3-7 |
+| "Negotiation" is a standalone purchase, not a feature buyers expect bundled free into CLM/signature renewal. **[Viability]** Both tracks | Standalone SAM collapses; pricing power evaporates; ARR booked as discounted renewal | Pricing conjoint / Van Westendorp with 30-40 ICP buyers across both tracks; competitor-customer interviews (Ironclad, bundled-CLM) on what they pay separately | Clear standalone WTP band emerges; <30% expect it free in renewal. Weeks 3-8 |
+| Agent-builders will consume a grounded negotiation API (channel), rather than route around it via Word scraping. **[Desirability + Feasibility]** Core TAM (strategic) | Moat reduces to interface Microsoft owns; disintermediation, not distribution | Technical interviews with 6-8 AI/agentic builders in customer base + partners; spec review of API; measure intent-to-integrate and early sandbox usage | >=3 commit to integrate or build against sandbox API. Weeks 4-8 |
+
+**Evidence-type and SAY/DO note.** Assumptions 1 and 2 are deliberately designed for behavioral signal (blind scoring of real output; real dollars committed to pilots), because stated interest here is cheap and misleading. Assumptions 3, 4, 5 begin attitudinal (interviews, conjoint) and are therefore flagged higher-risk: discount any stated WTP from the conjoint by 30-50% and treat it as a ceiling, not a forecast. Convert each to behavioral confirmation (signed go-live conditions, paid trials, sandbox API usage) before releasing the next capital tranche. Validate in NA, UK, and Western Europe separately on data-residency and Legal-trust norms rather than extrapolating from a single geography.
+
+**Interview script (Assumption #1: grounded accuracy beats Copilot - most devastating if wrong).** For VP RevOps / Contract Manager / GC at existing accounts.
+
+1. Walk me through the last contract negotiation that went badly or slower than you wanted. What actually happened, step by step?
+2. When your team reviews an incoming contract today, how do they decide whether a clause is acceptable? Where does that judgment come from?
+3. You have started using (or are evaluating) AI tools like Copilot in Word. Show me where it helps and where it falls short or you stopped trusting it.
+4. If an AI suggestion were grounded in your own previously signed agreements rather than generic best-practice, what would change about whether you would rely on it? What would it have to get right?
+5. What would you personally need to see to trust an AI position enough to send it to a counterparty without a lawyer re-checking it?
+6. Who in your organization would have to approve buying this, and what would make them say no?
+7. If this existed and worked as described, what would you stop paying for or stop doing?
+
+Listen for revealed behavior and specifics, not enthusiasm. A vivid story of a real failed contract is worth more than ten "yes, we would love that" answers.
+
+Sources:
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - DFV risk classification for each assumption.
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - interview design around real switching moments.
+- Amazon Working Backwards: https://www.aboutamazon.com/news/workplace/working-backwards - press-release-as-hypothesis framing.
+- Sean O'Neill, Hidden Revenue Leaks: https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ - assumption-testing discipline.
+- Sean O'Neill, When Code Gets Cheap: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - data-and-API moat vs interface, informing assumptions 1 and 5.

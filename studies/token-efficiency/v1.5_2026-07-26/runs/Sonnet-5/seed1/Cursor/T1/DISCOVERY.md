@@ -1,0 +1,29 @@
+**NIHITO - Nothing Important Happens In The Office.** Every claim in the press release exercise (multiples of velocity, enterprise WTP, moat durability) is an internal hypothesis, not a validated fact. This plan exists to force contact with real prospects, clients, and switchers before capital is committed to the enterprise build-out.
+
+**Executive summary:** This plan validates whether Cursor's enterprise growth thesis (VP Eng/CTO and Head of DevEx budget pools, est $4-7B SAM) is real, and whether the underlying moat (UX and trust layer, not model access) survives contact with buyers who can walk to free Copilot or direct API calls. The Early Adopter track (weeks 1-4) targets Agentic Workflow Engineers already DIY-ing with Claude Code/Codex CLI, since they carry the highest pain and fastest signal. The Core TAM track (weeks 3-8) targets VP Eng/CTO and Head of DevEx at 200-2,000-developer orgs to confirm the larger enterprise business case actually clears procurement, not just individual-tier enthusiasm.
+
+| Assumption to Test | Risk if Wrong | Validation Approach | Success Criteria & Timeline |
+|---|---|---|---|
+| **[Both tracks]** Enterprise/Business-tier WTP holds at scale, not just individual Pro **[Desirability + Viability]** | SAM/SOM figures and PE thesis rest almost entirely on unvalidated individual-tier evidence; enterprise revenue case collapses | Interview 15-20 VP Eng/CTO at current Business accounts and Copilot Enterprise prospects; ask directly about renewal/expansion intent at current pricing (attitudinal); cross-check against actual expansion-tier usage data where available (behavioral) | 60%+ of interviewees confirm expansion intent at current price; behavioral data corroborates stated intent; weeks 1-8 |
+| **[Core TAM]** Velocity gains hold at org-wide scale, not just pilot conditions **[Desirability + Viability]** | Headline "multiples of velocity" claim fails under real rollout conditions, undermining the ROI pitch to VP Eng/CTO and the board narrative | Analyze pre/post usage telemetry from 5-10 existing Business-tier accounts; supplement with structured Eng Manager interviews on measured PR cycle-time | Statistically significant cycle-time reduction (target 20%+) sustained 60+ days; weeks 3-8 |
+| **[Core TAM]** Head of DevEx will approve at current SSO/audit parity **[Feasibility]** | Enterprise motion stalls on governance, not product quality; Microsoft wins the account on trust alone regardless of Cursor's UX edge | Interview 10+ Head of DevEx/Platform Eng at pipeline accounts and Copilot Enterprise users; benchmark current SOC2/SSO/audit spec against their stated must-haves | Concrete parity checklist produced; 50%+ confirm current/roadmapped controls clear approval; weeks 1-6 |
+| **[Early Adopter]** Agentic Workflow Engineers value an IDE surface at all, versus pure CLI/API **[Desirability]** | Fastest-growing segment routes entirely to Claude Code/Codex CLI; Cursor cedes the segment and the editor becomes legacy-shaped | Interview 10-15 engineers already using Claude Code/Codex CLI/OpenHands day-to-day; concept-test a priced Cursor API/CLI against their actual workflow | Clear signal on whether IDE adds value beyond raw API access; weeks 1-4 |
+| **[Both tracks]** Moat is durable UX/trust, not underlying model access **[Feasibility + Viability]** | Anthropic/OpenAI ship competitive agentic interfaces; editor layer is disintermediated; core moat claim from the Positioning module fails | Interview switchers who moved between Cursor and Claude Code/Codex CLI in either direction; analyze competitor reviews (G2, Reddit, HN) for stated switching reasons | Identify at least one durable non-model retention driver, or confirm none exists; weeks 4-8 |
+
+Evidence status note: rows 1 and 2 currently rest on vendor-reported, attitudinal claims only (no independent transaction or telemetry data has been supplied this session). Treat any stated willingness-to-pay from these interviews as directional and apply a 30-50% downward discount versus behavioral confirmation (actual renewal/expansion signed) before using it in the investment model. Prioritize telemetry and usage-based evidence over what buyers say in the room.
+
+**Interview script, assumption #1 (Business/Enterprise WTP holds at scale)** - most devastating if wrong, since it underwrites the SAM/SOM figures the entire enterprise thesis depends on:
+
+1. Walk me through your last renewal or budget conversation for developer tooling. What made or broke that decision?
+2. What would need to be true for you to move from scattered individual Cursor licenses to a company-wide Business or Enterprise agreement?
+3. If GitHub Copilot is already included in your Microsoft agreement at no incremental cost, what would justify paying extra per seat for Cursor?
+4. How do you currently measure engineering velocity or output, and what evidence would convince your CFO or board that a tool moved the needle?
+5. Describe the last time you tried to expand a developer tool from a handful of licenses to org-wide. What stalled it?
+6. If Cursor's price doubled at your next renewal, what would you actually do?
+7. Who else has to sign off before you can commit this budget, and what do they need to see before they'll approve it?
+
+**Sources**
+
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - framing for interview design and success-criteria structure
+- [You Don't Need More Engineers, S. O'Neill](https://www.linkedin.com/pulse/you-dont-need-more-engineers-better-strategic-bets-sean-o-neill-s0vze/) - underlies the velocity/headcount assumption being tested in row 2
+- [When Code Gets Cheap, What Comes After SaaS?, S. O'Neill](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - underlies the moat assumption being tested in row 5

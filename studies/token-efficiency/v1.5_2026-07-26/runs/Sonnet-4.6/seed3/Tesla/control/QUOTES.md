@@ -1,0 +1,30 @@
+These are hypothetical quotes imagining what key personas might say if the Optimus elder care proposition resolved their primary pain points; they are not validated testimonials, and three will be selected for the Future Press Release.
+
+**Quote Coverage Assessment**
+
+Six quotes across five personas. Benefits represented: agency cost elimination, shift gap coverage, CMS audit documentation, staffing mandate penalty risk, clinical safety validation, and EHR auto-documentation. Underrepresented: physical task differentiation ("hands, not tablets or wheels") is implicit throughout but never a headline claim in any quote - a gap worth addressing if a seventh quote is added. No persona exceeds two rows; the ALF COO appears twice, reflecting its beachhead priority in prior modules.
+
+**Customer Quote Table**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| **ALF COO** - Agency staffing at 1.5-2x base rate eroding private-pay margin | RaaS monthly cost designed to undercut agency staffing breakeven | "We were paying $800 over rate every agency call. With Optimus on a monthly contract, that line stopped moving when the labor market tightened. Agency hours down 40% in the first quarter." said Marcus Henley, COO at a 12-facility senior living group. | **Strong** - Specific cost pain ($800), measurable outcome (40%), operational voice. 40% figure is illustrative; flag accordingly. |
+| **ALF COO** - Recurring Sunday night shift gaps triggering family complaints and resident transfer threats | Consistent physical care coverage seven nights per week | "Three Sunday nights in a row last spring, I had no floor coverage. A family threatened to move their mother. Now I have units on that floor every night. The coverage anxiety is gone." said Marcus Henley, COO at a 12-facility senior living group. | **Strong** - Emotionally specific, honest outcome framing ("anxiety is gone" rather than "problem solved"), avoids marketing polish. Most humanly relatable quote in the set. |
+| **SNF Administrator/CEO** - Four-hour manual reconciliation before every CMS audit creating compliance exposure | AI-generated care event log satisfying audit documentation requirements automatically | "Four hours reconciling spreadsheets every audit morning. Optimus writes the care log automatically. Last survey, the auditor got a machine-generated report at 8am and had no documentation questions." said Deborah Nwosu, CEO at a 22-bed skilled nursing facility. | **Strong** - Specific time cost (4 hours), specific outcome (zero surveyor questions), institutional voice throughout. |
+| **SNF Administrator/CEO** - CMS 3.48 hrs/resident/day mandate breach creating civil monetary penalty and license risk | Physical care capacity preventing staffing threshold violations before breach | "Last year I was $40,000 in civil penalties away from a license review because we couldn't fill nights. The robots don't call in sick. We haven't breached 3.48 hours since deployment." said Deborah Nwosu, CEO at a 22-bed skilled nursing facility. | **Strong** - Stakes visceral ($40K, license review), specific regulatory metric (3.48), clean pain-to-outcome arc. "Don't call in sick" edges toward marketing tone but is rescued by surrounding specifics. |
+| **Director of Nursing/Clinical Lead** - Unvalidated hardware raising fall risk and personal liability exposure | Supervised pilot generating independent clinical safety evidence before scale deployment | "I said no when they first proposed it. It took a 90-day pilot with zero adverse events before I changed my mind. I'm not an early adopter. I'm a late one who got convinced by evidence." said Claire Ostrowski, Director of Nursing at a regional CCRC. | **Strong** - Authentic clinical skeptic voice, specific threshold (90 days, zero adverse events), zero marketing gloss. Most credible framing in the set because it starts with refusal. |
+| **Healthcare IT/Integration Engineer** - Manual care event entry creating EHR documentation gaps within days of deployment | FHIR-compliant API writing robot telemetry directly to PointClickCare or Epic | "Every care event had to be entered manually by the night nurse. We had record gaps within two weeks. Once the API went live, the audit log wrote itself. No documentation questions from CMS." said Alex Tran, Systems Architect at a multi-site care operator. | **Strong** - Specific failure mode (gaps within two weeks), clean pivot to automated outcome, CMS validation anchors the compliance ROI case for the CFO audience. |
+
+**Recommended Top 3**
+
+**ALF COO (Marcus Henley) - shift gap quote** ("Three Sunday nights in a row..."): Leads with a human-stakes scenario a press reader can picture without industry knowledge. Closes with emotional relief rather than a feature claim. Represents the beachhead buyer in the most accessible voice.
+
+**SNF Administrator/CEO (Deborah Nwosu) - CMS penalty quote** ("Last year I was $40,000 in civil penalties away..."): The $40K penalty and license review context communicate urgency without requiring readers to parse CMS staffing rules. Strongest signal of must-solve market need. Addresses a different concern from the COO quote.
+
+**Director of Nursing (Claire Ostrowski) - safety skeptic quote** ("I said no when they first proposed it..."): Addresses the hardest objection from the most credible blocking voice. A quote that opens with refusal is more persuasive than any quote that opens with enthusiasm. Covers clinical safety, the dimension the other two do not touch.
+
+**Sources**
+
+- Personas, JTBD, and positioning outputs from prior modules above
+- [CMS Minimum Staffing Standards Final Rule (2024)](https://www.cms.gov/newsroom/fact-sheets/cms-issues-final-rule-minimum-staffing-standards-long-term-care-facilities) - 3.48 hrs/resident/day mandate cited in SNF Administrator quotes
+- [HL7 FHIR R4 Standard](https://hl7.org/fhir/) - EHR API standard cited in Healthcare IT/Integration Engineer quote

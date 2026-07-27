@@ -1,0 +1,13 @@
+The AI Contract Negotiation Workspace meets your legal and procurement teams where they already work: inside the platform you use to sign. It flags risky clauses and benchmarks proposed terms against your own signed-contract history, in the same negotiate-to-sign-to-store workflow, so you're not reconciling a separate audit trail across tools. For Commercial Contract Managers, that means faster redline cycles without adding headcount or a fourth vendor to manage. Waiting has a cost: the next renewal cycle, procurement RFP, or missed-term leakage event exposes the bottleneck, and your team defaults to whatever AI-native tool is already open on their screen. Extend the platform you trust for execution; don't bolt on a point solution.
+
+**#1 Likely Objection:** "We already use Ironclad, Luminance, or Robin AI for AI-assisted redlining, why add DocuSign here too."
+**Rebuttal:** Those tools stop at the draft; DocuSign is the only option that carries negotiation guidance into a single, auditable negotiate-sign-store record without a handoff between systems. That reduces reconciliation risk for compliance and cuts the tool-switching cost your legal ops team already complains about.
+
+This is a cross-sell expansion play into DocuSign's est 1.6M-customer installed base, not a new-market bet. It layers incremental subscription revenue on relationships with high signature-stage trust, funded at pilot scale (est $60-100M SOM within 24 months) ahead of a longer-horizon enterprise Legal Ops push. The near-term, evidence-backed case is net revenue retention lift via cross-sell attach and contract cycle-time reduction, a second growth lever beyond commoditizing e-signature pricing, supporting a stronger multiple at exit. New-logo growth is a longer-term aspiration, not yet the thesis: it depends on shipping a credible negotiation product and displacing Icertis/SAP-entrenched enterprise Legal Ops budgets, which is unproven today.
+
+**#1 Likely Objection:** "There's no shipped product and no customer data, this is unfunded speculation."
+**Rebuttal:** The ask is pilot-scale investment against an existing, high-trust distribution channel, not a blind new-category bet; the risk is bounded to a $60-100M near-term SOM with a clear cross-sell attach metric to validate before any larger commitment. If the pilot doesn't clear that bar, the capital exposure is small relative to the NRR and exit-multiple upside if it does.
+
+Sources
+- [DocuSign 10-K/investor disclosures] - installed base size, subscription/ARR structure, professional-services margin context
+- Prior modules (Market Sizing & TAM, ICP, JTBD, Competitive Landscape, Positioning Statement) - SOM estimate, budget-fit risk, cross-sell vs. new-logo distinction

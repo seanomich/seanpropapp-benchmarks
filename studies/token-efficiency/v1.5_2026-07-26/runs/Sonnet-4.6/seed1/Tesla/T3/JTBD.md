@@ -1,0 +1,28 @@
+**Selected Personas**
+
+1. SNF/ALF Chain COO - primary capex authority; faces the hardest compliance deadline with the least hiring flexibility; closest to the largest budget pool
+2. Home Care Agency CEO - highest per-deal value ($200K-$500K); rural coverage gap is acute and structural; strongest economic switching motivation
+3. Director of Nursing / Clinical Lead - must champion or veto floor adoption; emotional stakes are highest; no deployment survives her resistance
+4. Facility Administrator / Owner-Operator - experiences daily labor pain most directly; operates the physical environment where Optimus must perform
+5. Risk and Legal Officer - current hard procurement blocker; no chain-level deal closes without liability resolution regardless of technical or clinical readiness
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD | Emotional / Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| SNF/ALF Chain COO | When I face CMS staffing mandates I cannot meet through hiring, I want a compliant non-human labor supplement, so I can avoid citations without payroll unsustainability | Anxiety: losing facility certification. Social: be seen as the operator who solved the labor crisis others couldn't | Agency staff at 40-60% rate premium; cross-state recruiting; mandatory overtime | Published FDA clearance + one peer-chain pilot with documented CMS compliance outcome + named insurer coverage |
+| Home Care Agency CEO | When I cannot match caregiver supply to rural client demand, I want a deployable labor alternative, so I can grow revenue without proportional headcount | Anxiety: revenue walking out as clients are turned away. Social: known as the agency that solved rural coverage | Geographic service area caps; waitlists; subcontracting; limiting intake to low-acuity clients only | Reliable unstructured-environment navigation at 90%+ task completion; per-hour cost below current CNA wage floor; defined incident liability framework |
+| Director of Nursing / Clinical Lead | When staff is chronically short and lift-injury risk is high, I want an assistive tool protecting residents and staff, so I can maintain care standards without compromise | Anxiety: a preventable injury event on her watch. Social: respected as a clinical modernizer, not a reckless experimenter | Two-person lift protocols; mechanical Hoyer lifts; accepting elevated fall risk as operationally normal | Peer-reviewed SNF safety data (not factory data); zero documented incidents in a comparable care setting; CMS or state nursing board guidance explicitly permitting assisted transfers |
+| Facility Administrator / Owner-Operator | When agency costs spike before a CMS survey, I want to reduce temp staff dependency, so I can pass the audit and restore operating margin | Anxiety: a deficiency citation appearing on Medicare's Care Compare tool and destroying census. Social: a well-run facility, not a problem operator | Premium agency staff at short notice; census reduction to match available headcount; informal ratio management during survey windows | Sub-$30K unit price or per-use service contract; comparable in-state facility using Optimus without incident; insurer willing to cover the premises |
+| Risk and Legal Officer | When asked to approve novel robotic deployment in a regulated care setting, I want defined liability terms and insurer acceptance, so I can protect the chain from litigation and sanction | Anxiety: being the person who approved the deployment that triggered a $10M+ resident harm lawsuit. Social: rigorous gatekeeper, not an innovation blocker | Blanket procurement deferral; demanding vendor umbrella coverage that no insurer currently offers | Named US insurer publishing humanoid robot liability terms; FDA de novo clearance for the SNF use case; Tesla indemnification shifting primary liability to the manufacturer |
+
+**Critical Assessment**
+
+The JTBD analysis reveals a structural mismatch that should concern any investor. Every switching trigger in the table is gated on FDA clearance, insurer acceptance, or peer clinical evidence - none of which exist and none of which Tesla engineering can resolve unilaterally. The market's primary job-to-be-done is not "find a robot that can do the physical task." It is "give me something I can deploy without losing my license or facing catastrophic litigation." Optimus is solving the wrong problem first. The Director of Nursing's emotional job is real and high-intensity, but factory safety data does not transfer to an SNF clinical context without peer-reviewed evidence that will take years to accumulate under the best conditions. The Home Care Agency CEO has the most genuine switching motivation, but their trigger (reliable unstructured-environment navigation) is the hardest unsolved problem in humanoid robotics. Tesla is building capability for a market that structurally cannot absorb it yet, while the market's primary job - regulatory clearance, liability resolution, clinical validation - requires ecosystem development that is largely outside Tesla's control.
+
+**Sources**
+
+- [Clayton Christensen's Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - JTBD framework applied throughout
+- [CMS Minimum Staffing Standards Final Rule 2024](https://www.cms.gov/newsroom/press-releases/biden-harris-administration-finalizes-first-ever-minimum-staffing-standards-nursing-homes) - COO and Administrator switching triggers
+- [Medicare Care Compare](https://www.medicare.gov/care-compare/) - Administrator emotional JTBD (deficiency citation public visibility)
+- Prior module outputs (ICP personas, TAM unit economics, deal size ranges)

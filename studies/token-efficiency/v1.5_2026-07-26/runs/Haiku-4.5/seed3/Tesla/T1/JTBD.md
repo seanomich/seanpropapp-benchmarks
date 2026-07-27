@@ -1,0 +1,25 @@
+**Persona Selection**
+
+1. **SNF COO/Director of Operations** - Controls $30M+ budget; labor-cost ROI drives economic case.
+2. **Director of Nursing** - Fit 5; ADL/mobility alignment; strongest adoption driver.
+3. **Care Aide** - Highest pain intensity; represents both JTBD strength and adoption risk.
+4. **Compliance & Risk Officer** - Regulatory gatekeeper; can block until FDA pathway exists.
+5. **Workflow Integration Engineer** - EHR integration critical to real ROI; hidden cost driver.
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| **SNF COO** | When facing 40%+ aide turnover, want to reduce labor-dependent ADL/mobility workflows, so we can maintain census without hiring more staff | Innovation leader, not job-cutter. Anxiety: budget overrun or regulatory delay ties capital with no return. | Wage wars, overtime, lower-credentialed staff, accept higher adverse events. | ROI proof: 10+ peer units reduce labor $500K–$1M/yr, 18-mo payback, zero regulatory/liability issues in first 6 mo. |
+| **Director of Nursing** | When mobility/ADL tasks injure staff, want tech that safely assists without replacing care judgment, so RN time shifts to clinical assessment. | Quality enhancer, not care-degrader. Anxiety: robot failure causes resident injury and facility liability. | Intensive staffing model, PT, environmental modifications, accept high staff injury rates. | 4-wk pilot with 5–10 residents shows zero safety incidents, EHR integration proven, wearable data confirms aide strain reduction. |
+| **Care Aide** | When performing 8+ hours daily of physically demanding ADL tasks, want to reduce strain/injury, so I can sustain career without chronic pain. | Skilled professional, not replaceable by automation. Anxiety: robot eliminates my job; will wage gains freeze? | Rotate tasks, PT, request shift changes, leave profession entirely. | 2+ weeks assisting 2–3 residents daily shows genuine strain relief, zero intrusive moments during intimate care, mgmt commits efficiency gains fund raises, not headcount cuts. |
+| **Compliance & Risk Officer** | When new care tech has undefined regulatory status, want clear FDA/state certification and liability indemnification, so facility avoids regulatory citation and lawsuits. | Responsible early adopter, not reckless guinea pig testing unproven tech. Anxiety: facility becomes failed-robot test case, state surveyors cite deficiency, litigation damages reputation. | Avoid new technology entirely; wait for peer deployment consensus; use only legacy vendors with established regulatory track records. | 10+ peer SNFs deployed 12+ mo with published safety audits; FDA/CMS framework clarifies humanoid-robot mobility-assist classification; insurance policy covers robot-related incidents with defined exclusions. |
+| **Workflow Integration Engineer** | When EHR/alerts/scheduling are siloed from robotics, want real-time APIs for care orders and outcome logging, so 30–50% labor savings are achievable without manual handoff overhead. | Technical innovator solving integration challenges, not blamed for deployment delays or system failures. Anxiety: integration takes 6+ mo, costs $200K+, swallows entire capex savings. | Manual workflows, verbal direction, no audit trail for robot actions, duplicate data entry, asynchronous task handoff. | APIs fully documented; major EHR vendors (Allscripts, Athenahealth, Medidata) live 2–3 mo post-deployment; Tesla integration support <$50K total. |
+
+**Critical Assessment**
+
+The JTBD analysis reveals a critical tension: the COO's job (labor-cost displacement) and the Care Aide's job (strain reduction and employment security) are not naturally aligned. The initiative solves the facility's labor-shortage problem, but only if Care Aides experience genuine strain relief and genuine job security—not job elimination. This is not a technical problem but a change-management and trust problem.
+
+The Compliance Officer represents the highest blocking risk. Until FDA or CMS issues a regulatory framework clarifying the status of humanoid robots in mobility assist, this initiative cannot clear the approval gate regardless of operational ROI. This constraint alone likely extends the innovation timeline to 36+ months. The Workflow Integration Engineer's switching trigger exposes a second hidden cost: integration overhead can double the 3-year total cost of ownership, eroding labor-cost ROI until payback extends beyond the facility's capital planning horizon. The initiative solves the right macro problem, but switching triggers require 12–24 months of peer-deployment proof and regulatory clarity that do not yet exist. Commercial viability is 36+ months, not 12–18.
+
+**Sources**
+- Clayton Christensen Jobs To Be Done framework: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done
+- Prior modules: ICP Definition, Initial Framing, Market Sizing & TAM (from this analysis)

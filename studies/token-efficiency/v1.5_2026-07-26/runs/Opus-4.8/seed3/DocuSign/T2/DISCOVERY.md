@@ -1,0 +1,32 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether DocuSign's proprietary signed-agreement data can be turned into a negotiation-intelligence layer that real buyers will fund, adopt, and not route around back into Word. This matters because the entire PE re-rating thesis (e-sign endpoint to agreement-intelligence platform) rests on the est $75–150M cross-sell SOM being real, and that number collapses if procurement will not own the budget or if lawyers refuse to leave Word. We sequence two tracks: an Early Adopter track (weeks 1-4) with high-pain upper-mid-market procurement and sales-ops teams on IAM/Navigator already redlining in email, to generate fast signal and case studies, then a Core TAM track (weeks 3-8) testing the larger enterprise legal/GC budget pool the business case depends on.
+
+**Top 5 riskiest assumptions to validate**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Buyers will adopt a negotiation surface that travels INTO Word and via API rather than demanding a native Word redlining tool. Early Adopter + Core TAM. **[Desirability]** | Contract Managers silently kill adoption regardless of executive funding; AI redlining seat segment unobtainable; product becomes a procurement-only silo. | Concept test + clickable prototype with 12-15 Contract Managers/Legal Ops daily-Word users, including 4-5 current Spellbook/Robin AI users (competitor-customer interviews). Behavioral, not stated. | 6+ of 12 complete a redline task in the prototype without reverting to Word and say they would use it weekly. Weeks 1-4. |
+| Procurement and sales-ops (not just legal) will fund and own a negotiation-intelligence budget line. Early Adopter. **[Desirability + Viability]** | Beachhead has no budget owner; deal stalls waiting for GC, who is incumbent-held; SOM cross-sell motion fails. | Interviews with 15 VP Procurement/Sales Ops on IAM; ask to walk through last 12 months of actual purchases (revealed budget authority), not hypothetical willingness. | 8+ confirm discretionary budget and name a recent comparable tool they funded without legal sign-off. Weeks 1-4. |
+| Aggregate cross-customer clause benchmarks are legally usable and perceived as credible/differentiated vs a generic LLM. Core TAM. **[Feasibility + Viability]** | The one uncopyable asset is unusable or unconvincing; positioning collapses to a commodity copilot under near-term pricing pressure. | Legal/privacy counsel review of data rights across jurisdictions; blind A/B test showing GCs benchmark output vs generic LLM output, unlabeled. | Counsel confirms a defensible de-identified basis in 2+ jurisdictions; GCs rate benchmark output materially more trustworthy in blind test. Weeks 3-7. |
+| Cross-sell attaches to the IAM base at usage-based pricing that sustains the business. Core TAM. **[Viability]** | SOM is fiction; payback and LTV unproven; PE thesis loses its only growth lever as net retention sits at est 100%. | Paid pilot/LOI test with 6-8 existing IAM accounts; van Westendorp pricing plus actual signed pilot commitments (behavioral WTP, not survey). | 4+ accounts sign a paid pilot at target usage tier; observed WTP within 20% of model. Weeks 4-8. |
+| DocuSign can ship a credible workspace in 12-18 months via Lexion/Navigator extension. Both. **[Feasibility]** | Window closes; Word-native copilots accumulate data and trust first; build-vs-buy decision was wrong. | Internal technical spike plus 3-4 design-partner integration tests against real Navigator data and the App Center API. | Working benchmark engine on live data and one end-to-end Word round-trip demoed to design partners. Weeks 3-8. |
+
+Note on evidence type: assumptions 1, 2, and 4 are currently supported only by internal assumption (no external evidence). All three are designed here for behavioral validation (prototype task completion, revealed purchase history, signed paid pilots) precisely because stated B2B intent overstates action. Treat any verbal "yes, we'd buy" as unvalidated until a pilot LOI or budget commitment exists.
+
+**Interview script for the #1 assumption (Word acceptance / evidence-based negotiation surface).** Target: Contract Managers and Legal Ops who redline daily, including current Word-copilot users. Open-ended, non-leading:
+
+1. Walk me through the last contract you redlined yesterday or this week. Where did you do the work, what tools were open, and where did the friction actually slow you down?
+2. When you disagree with a counterparty's clause, how do you decide what fallback position to push for today? What would you trust as evidence that a term will actually get signed?
+3. Tell me about a time you sent the wrong version or lost a redline. What happened, and what did you change afterward?
+4. If a tool could tell you "this indemnity cap has been signed in 70% of comparable deals," would that change what you do next, and why or why not? Have you ever wanted that and not had it?
+5. What would have to be true for you to do your redlining somewhere other than Microsoft Word? What would make you refuse?
+6. You currently use [Spellbook/Robin AI/Word track-changes]. What does it do well, and what makes you route around it or copy work back into Word?
+7. If your VP told you next quarter to switch to a new negotiation tool, what is the first concern that comes to mind?
+
+Listen for revealed behavior and unprompted pain, not agreement. A polite "that sounds useful" is not validation; "I would have used that on Tuesday" is.
+
+Sources:
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - risk-type classification of each assumption.
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - interview structure grounded in actual past behavior.
+- Hidden Revenue Leaks (S. O'Neill): https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ - testing assumptions before scaling the business case.

@@ -1,0 +1,29 @@
+These are hypothetical customer quotes imagining what each key persona might say if the combined Pendo + LaunchDarkly proposition fully solved the pain points surfaced in our ICP and JTBD analysis. They are illustrative, not validated; three of them will be carried into the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+The seven drafted quotes cover the proposition's core benefits well: flag-to-metric attribution (PM and Growth), safe progressive delivery (CTO), the programmatic/agentic control plane (Developer), unified experimentation (Growth), and consolidation ROI (CFO). The two highest-authority budget holders (VP Product, CTO) and the connective experimentation job each have voice, which matches where the thesis must win. Gaps to flag: no quote represents Procurement/IT vendor management (a real influencer on the consolidation story, omitted because it does not use the product), and no quote voices the contested-parity risk versus Statsig/Amplitude, by design, since quotes express resolved pain, not competitive caveats. Slight over-representation: the VP Product persona carries two rows because it owns two distinct pains (attribution and adoption). No single benefit is unrepresented. The set leans toward rational ROI language, appropriate for a B2B investor-facing artifact.
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| VP Product - ships features blind to outcomes | Flag-to-metric attribution in one loop | "We shipped features and argued about whether they worked for a quarter. Now the moment we flip a flag, I see the activation and retention lift attributed to that release. My roadmap reviews went from opinion to evidence," said Lena Marsh, VP Product at a B2B fintech platform. | Strong - opens on pain, specific before/after, core differentiated benefit |
+| VP Product - low feature adoption after launch | In-app guidance tied to release | "Half of what we built never got adopted, and we found out months late. Pairing in-app guidance with the rollout itself lifted feature adoption from roughly 20% to over 50% in two release cycles," said Lena Marsh, VP Product at a B2B fintech platform. | Strong - quantified, names the one capability rivals lack |
+| CTO / VP Engineering - rollback fear, incident risk | Enterprise progressive delivery | "Every big release used to mean a tense night waiting for the incident page. With progressive rollout and instant rollback, we cut rollback-related incidents sharply and ship faster, not slower. Safety stopped being the tax on velocity," said Dmitri Vance, VP Engineering at a logistics software company. | Strong - emotional pain, credible eng outcome, distinct persona |
+| Developer (Agentic) - brittle manual flag wiring | Programmatic control plane for CI/CD and agents | "Wiring flags by hand and babysitting targeting was constant toil. Now our pipelines and coding agents create, target, and retire flags through the API, no UI clicks. Release automation that used to break weekly just runs," said Priya Anand, Staff Engineer at a developer-tools company. | Strong - validates agentic thesis, specific, authentic dev voice |
+| Head of Growth / Experimentation - two tools disagree | Unified flags, assignment, revenue readout | "Our flags lived in one tool and our analytics in another, and they never agreed, so we second-guessed every experiment. One trusted loop means we ship winners faster and stopped re-running tests to settle disputes," said Marco Ferreira, Head of Growth at a SaaS marketplace. | Medium - real pain, but parity-contested by Statsig/Amplitude |
+| CFO / Finance Sponsor - redundant overlapping line items | Platform consolidation and ROI | "I was signing two overlapping renewals and could not explain the redundancy. Consolidating onto one platform cut our tooling spend meaningfully and gave me a single ROI line I can defend to the board," said Sandra Koh, CFO at an enterprise software firm. | Medium - credible but generic; consolidation savings unverified |
+| Developer (Agentic) - integrations breaking releases | Reliable SDKs and Terraform provider | "A flaky SDK once held up a release for a full day. The maturity and uptime of the SDK layer is the reason I stopped worrying; our release plumbing finally just works," said Priya Anand, Staff Engineer at a developer-tools company. | Weak - reliability is table stakes, less differentiating |
+
+**Recommended Top 3**
+
+1. **VP Product (Lena Marsh)** - the flag-to-metric attribution quote. It expresses the deal's single most differentiated benefit, the closed measure-learn loop, in the highest-authority buyer's voice. Lead with this.
+2. **CTO / VP Engineering (Dmitri Vance)** - the progressive-delivery quote. It voices the second budget office, proves the safe-and-fast outcome, and demonstrates the cross-persona reach the thesis depends on.
+3. **Developer Agentic (Priya Anand)** - the programmatic control-plane quote. It substantiates the forward-looking agentic defensibility argument that underpins the bolder positioning, from the daily-active user whose retention matters most.
+
+These three span three distinct personas and three non-overlapping concerns (outcome attribution, release safety, agentic automation), giving the press release breadth across the buying group rather than repeating one benefit.
+
+Sources
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - persona pains and emotional/social jobs informing each quote.
+- Persona selection, benefit mapping, and parity caveats carried forward from the prior ICP, JTBD, Competitive Landscape, and Positioning modules; all financial and adoption figures remain illustrative estimates, not validated customer data.

@@ -19,18 +19,17 @@ and 0.50 point margins), and how every published number was produced. `stats_out
 is the full result set, not a summary, so any figure quoted in the study can be found in
 it.
 
-**You cannot** re-run it end to end from this repo alone. The raw inputs it reads (per
-module judge verdicts, `measurements.jsonl`, drift audits, across four models x four
-companies x three seeds x four arms) are not published in this slice. Point
-`TOKENEFF_RUNS` at a copy of those run directories to execute it:
+**You can also re-run it end to end.** The raw inputs are published alongside, in
+[`../v1.5_2026-07-26/runs/`](../v1.5_2026-07-26/runs/): every module output, every judge
+verdict, `measurements.jsonl`, and the drift audits, for four models x four companies x
+three seeds x four arms.
 
 ```sh
-TOKENEFF_RUNS=/path/to/runs python3 stats.py
+TOKENEFF_RUNS=../v1.5_2026-07-26/runs python3 stats.py
 ```
 
-Stating that plainly rather than implying full reproducibility: the script is the method
-record and `stats_output.txt` is the verifiable artifact. Publishing the complete raw
-corpus is a separate step.
+That should reproduce `stats_output.txt`. If a figure disagrees, the pooling unit is the
+first thing to check (below).
 
 ## The unit of analysis, since it is the easiest thing to get wrong
 

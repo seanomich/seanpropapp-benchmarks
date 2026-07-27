@@ -1,0 +1,34 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses must be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive Summary**
+
+This plan validates five load-bearing assumptions underpinning the Pendo-LaunchDarkly acquisition thesis before capital is committed. The most dangerous assumption - that product and engineering buyers at the same account share budget authority and can jointly approve a unified contract - determines whether the deal is a platform premium or an expensive roll-up. Two tracks run in parallel: Early Adopter (mid-market B2B SaaS, 50-500 employees, existing Pendo-LaunchDarkly overlap accounts) generates faster signal and pilot evidence in weeks 1-4; Core TAM (enterprise SaaS 500+ employees, $75-200K ACV) validates the larger revenue thesis in weeks 3-8. If the Early Adopter track reveals the joint-buying assumption is false, the Core TAM investment thesis must be repriced before close.
+
+**Validation Table**
+
+| Assumption to Test | Risk if Wrong | Validation Approach | Success Criteria and Timeline |
+|--------------------|--------------|---------------------|------------------------------|
+| Product and engineering buyers at the same account share budget or co-approve unified contracts. **[Desirability + Viability]** Both tracks. | Platform pitch collapses into two parallel single-product motions. CAC doubles. Cross-sell ARR ($25-50M Year 2) never materializes. Payback extends past 5 years. | 15-20 discovery calls at accounts using both Pendo and LaunchDarkly today. Interview VP Product and VP Eng separately at each account. Ask about prior joint purchases, not hypotheticals. | 60%+ of accounts confirm a prior or active joint budget conversation. At least 3 named accounts willing to discuss unified contract in pilot. Weeks 1-4 (Early Adopter). |
+| LaunchDarkly NRR is at or above 110% and the customer base is not in silent churn. **[Viability]** Core TAM track. | LTV math breaks. Deal at 6-8x ARR is overpriced at any price above est $600M. Exit multiple compresses to 5-7x (roll-up) rather than 8-12x (platform). | Data room review of trailing 12-month cohort NRR. Interview 10-15 LaunchDarkly customers on renewal intent and Statsig competitive pressure. Win-loss data from LaunchDarkly sales team. | Data room confirms trailing 12-month NRR 110%+. Fewer than 20% of interviewed customers cite Statsig as an active alternative in current evaluation. Weeks 1-3 (pre-LOI diligence). |
+| Real-time flag-state behavioral cohorts are achievable in 4-6 months post-close without lossy transformation. **[Feasibility]** Both tracks. | Core differentiator does not exist at launch. Pitch is two products with shared login. Statsig wins mid-market on native architecture during the 12-18 month build window. | Technical diligence with Pendo and LaunchDarkly engineering leads. Two-to-four week prototype spike on shared identity layer and unified event schema. Third-party architecture review. | Engineering consensus that MVP shared identity layer is achievable in 4-6 months. Prototype demonstrates flag-to-cohort latency under 30 seconds in a controlled environment. Weeks 2-5. |
+| Existing cross-sell accounts will expand to the second product at bundle pricing (15-20% below separate renewals). **[Desirability + Viability]** Early Adopter track. | Cross-sell ARR lift of 10-15% ($25-50M Year 2) does not materialize. Acquisition payback extends to 5+ years. Bundle pricing signal becomes a negotiating anchor without evidence of demand. | Structured interviews with 10 Pendo customers who also run LaunchDarkly. Test genuine consolidation interest (not stated intent) by offering a real pilot at bundle pricing - behavioral test, not attitudinal survey. | 4 of 10 prospects advance to a pilot conversation (behavioral signal). At least 1 signed pilot agreement before deal close. Apply a 30-50% skepticism discount to stated willingness-to-pay. Weeks 2-6. |
+| Pendo can build or acquire an engineering-buyer sales motion within 12 months of close. **[Feasibility + Viability]** Core TAM track. | Engineering persona (CTO, DevOps, Release Engineer) is unreachable via current PM-oriented GTM. Harness and Statsig retain this buyer. LaunchDarkly cross-sell cannot be converted without dedicated engineering sales capacity. | Audit Pendo win-loss data for engineering-led deals in the last 12 months. Interview 5 Pendo account executives on engineering buyer dynamics. Benchmark Statsig GTM hiring patterns via LinkedIn. | At least 2 engineering-led wins in Pendo trailing 12-month data; or a concrete hire-and-partner plan with named candidates and target timeline presented by management. Weeks 3-6. |
+
+**Interview Script - Assumption 1 (Joint Buying Authority)**
+
+This is the most devastating assumption if wrong. Use these questions with VP Product and VP Engineering separately at the same account.
+
+1. Walk me through how your team decided to adopt [Pendo / LaunchDarkly]. Who was in the room when the budget decision was made?
+2. When you think about the tools your product team uses versus your engineering team - are those budgets managed together or separately?
+3. Have you ever purchased a platform that was championed by both product and engineering at the same time? What made that possible?
+4. If a vendor offered a combined product analytics and feature flagging platform at a 15-20% discount to your current separate contracts, who would need to sign off on that purchase?
+5. What would have to be true for your VP of Product and CTO to jointly champion a new platform decision?
+6. What most often gets in the way of product and engineering teams buying tools together at your company?
+7. What would you need to see in the first 90 days of using a combined platform to feel confident the consolidation was worth the risk?
+
+**Sources**
+
+- [IDEO Desirability/Feasibility/Viability Framework](https://designthinking.ideo.com) - risk classification applied to each assumption
+- [Hidden Revenue Leaks: Test Your Assumptions](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - behavioral vs. attitudinal validation design, skepticism discount on stated WTP
+- [Build vs. Buy](https://www.linkedin.com/pulse/build-vs-buy-make-beer-taste-better-sean-o-neill/) - framing for technical feasibility validation on shared identity layer
+- [Leaders Must Walk the Value Chain](https://www.linkedin.com/pulse/leaders-must-walk-value-chain-sean-o-neill/) - direct observation principle behind in-person interview prioritization over survey panels

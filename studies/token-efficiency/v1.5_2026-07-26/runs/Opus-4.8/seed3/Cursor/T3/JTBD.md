@@ -1,0 +1,30 @@
+**Selected personas for JTBD deep dive** (B2B selection: 2 Buying Office, 2 User, 1 rising Agentic)
+
+- **VP Engineering / CTO** (Buying Office) - economic buyer controlling the line item and the largest accessible mid-market budget; owns the velocity mandate.
+- **Security / IT / Procurement** (Buying Office) - holds veto power and the most intense, deal-blocking pain (IP/code-leaves-perimeter); gates enterprise SAM.
+- **Platform / DevEx Lead** (User + champion) - lives the agentic value daily and drives rollout; the highest-fit advocate.
+- **Senior / Staff Engineer** (User) - core daily usage and bottom-up land/advocacy engine.
+- **Agentic Tool Builder / Platform Engineer** (Agentic/Integration) - rising 12-month persona where switching costs deepen and vertically integrated rivals compete hardest.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| VP Eng / CTO | When I face a board mandate to raise output without headcount, I want defensible AI-velocity gains, so I can show measurable ROI and ship faster than rivals. | Eliminate fear of falling behind on AI; be seen as the modern leader who bet correctly, not the one who paid for shelfware. | Copilot bundled with existing GitHub/M365; ad hoc ChatGPT use; tracking DORA/velocity metrics manually. | Hard proof of velocity delta vs free/bundled Copilot, plus a champion-led pilot showing retention and seat pull. |
+| Security / IT / Procurement | When engineers push to adopt a non-Microsoft editor, I want to verify code never leaks and the vendor passes review, so I can approve without owning the breach risk. | Remove anxiety of being blamed for an IP incident; be seen as the enabler who said yes safely, not the blocker. | Block or quarantine the tool; restrict to non-sensitive repos; lean on Microsoft's trusted-vendor halo by defaulting to Copilot. | SOC 2 / data-residency / zero-retention guarantees, SSO/SCIM, admin controls, and ideally on-prem or sovereign deployment. |
+| Platform / DevEx Lead | When I roll out tooling across teams, I want agentic, codebase-aware workflows that integrate with CI/CD and I can measure, so I can prove adoption and control sprawl. | Avoid championing a tool that flops; be recognized as the person who modernized the dev platform. | Stitching Copilot plus scripts, internal wrappers, and disconnected AI tools; manual adoption dashboards. | Native admin analytics, policy controls, and agent/CLI surfaces that let them standardize rather than police shadow usage. |
+| Senior / Staff Engineer | When I navigate a large unfamiliar codebase under deadline, I want the editor to reason across the repo and execute multi-file changes, so I can ship features without losing flow. | Relieve frustration of boilerplate and context-switching; be seen as a high-leverage builder, not slowed by tooling. | Copilot autocomplete plus ChatGPT copy-paste, grep, and manual cross-referencing across files. | A demonstrably better agentic experience than Copilot in their own repo; peer advocacy; friction in current autocomplete-only flow. |
+| Agentic Tool Builder / Platform Engineer | When I automate code review, migrations, and standards enforcement, I want a stable programmable agent/CLI surface, so I can embed AI into pipelines as durable infrastructure. | Eliminate fear of building on a shifting API; be seen as the architect who made AI operational, not experimental. | Custom scripts on raw model APIs (Anthropic/OpenAI), homegrown CI agents, or first-party tools like Claude Code/Codex. | A documented, versioned, reliable CLI/agent API with clear SLAs; lock-in grows once pipelines depend on it. |
+
+**Agentic/Integration Note**
+
+The Agentic Tool Builder needs a stable, versioned, well-documented CLI and headless agent API with auth, rate limits, and predictable behavior under automation. If Cursor cannot be driven programmatically, this persona routes around the GUI entirely and builds directly on Anthropic/OpenAI APIs or first-party agents (Claude Code, Codex, Amazon Q), where the model owner controls the surface. That bypass is the single most dangerous churn vector because it removes the one switching cost (embedded pipeline dependency) that survives a better editor appearing.
+
+**Critical Assessment**
+
+The functional job most personas hire Cursor for - ship faster across large codebases with agentic, repo-aware AI - is real and the product genuinely delivers it, which explains the bottom-up traction. But there is a structural mismatch: the strongest pull (Senior Engineer flow, DevEx velocity) sits with non-budget-controlling users, while the personas holding budget and veto (VP Eng economic case, Security/IT risk) are solving jobs Cursor only partially addresses. The VP's job is defensible ROI versus a free bundled alternative, and the Security job is provable IP containment; neither is fully met as long as Cursor rides frontier models it does not own and ships cloud-only without sovereign deployment. So Cursor is solving the right job for adoption but a secondary job for monetization and defensibility. The most valuable, durable job (Agentic Tool Builder embedding Cursor as pipeline infrastructure) is precisely where the model-owning rivals attack hardest and where Cursor is least differentiated today. Closing the enterprise ROI proof, the security/deployment gap, and the programmable-surface lock-in is the difference between a beloved editor and a defensible platform.
+
+Sources
+- Jobs To Be Done (Christensen): https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - JTBD situational framing and emotional/social job dimensions.
+- When Code Gets Cheap, What Comes After SaaS? (Sean O'Neill): https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - programmable-surface lock-in and switching-cost logic for the Agentic persona.
+- Hidden Cost of Unusable B2B Software (Sean O'Neill): https://www.linkedin.com/pulse/hidden-cost-unusable-b2b-software-sean-o-neill-mpiue/ - DevEx flow and usability-as-adoption-driver for User personas.

@@ -1,0 +1,36 @@
+The Value Stack maps where value is created and captured across the technology layers serving Pendo's enterprise product-and-engineering buyer, from the tools themselves down to the infrastructure and AI models beneath them.
+
+**Current value chain (pre-acquisition, as it exists today)**
+
+The enterprise buying office (VP Eng/CTO, VP Product/CPO) pays est $50,000-150,000/year combined across separate flagging and analytics contracts and receives faster, safer releases plus adoption visibility, real value, not zero-sum extraction. Internal engineering teams still DIY basic flag toggles (a Redis key or config file) rather than buy, capturing that layer for free but forgoing governance and audit trails. Systems integrators (Slalom, Cognizant) capture modest implementation fees (est $10,000-40,000 per rollout) wiring these tools into CI/CD. Vertical SaaS with real moats is thin here since neither Pendo nor LaunchDarkly has a hard-to-replicate data or regulatory moat yet, this is the deal's central bet. Focused/AI-native point tools (Statsig pre-acquisition, Eppo, PostHog) undercut on price and ship fast with small teams. Commodity application SaaS (basic NPS widgets, on/off flags) is already compressing toward free or bundled. Horizontal DevOps platforms (GitHub, GitLab, Datadog) capture large budgets (est $2-4B collectively from this ICP) by owning the pipeline these tools plug into. Foundation models and cloud infrastructure (AWS, Azure, OpenAI/Anthropic APIs) sit underneath everyone, capturing growing spend as every layer above increasingly consumes their APIs to build and ship faster.
+
+Pendo aims to sit above the commodity layer by fusing flag execution with adoption outcomes into one governed record, displacing the "buy two tools, reconcile manually" pattern, and creating a new layer: cross-product release-to-outcome data.
+
+| Value Stack Layer | Pendo's Role | Current Value Capture | 24-Month Outlook |
+|---|---|---|---|
+| Buying Office (End Customer) | Payer/beneficiary | est $50-150K/yr per account | Holds (consolidation favors them on price) |
+| In-house Flag/Analytics DIY Build | Displaces at low end | Free but rising eng cost | Loser (AI coding tools make DIY cheaper still) |
+| Systems Integrators | Minor implementation partner | est $10-40K per deal | Holds |
+| Release Governance System of Record (target state) | Aspirational position | Not yet captured | Winner if unified model ships |
+| AI-Native Focused Tools (Eppo, PostHog, Statsig-style) | Direct competitor | est $50-150M combined | Winner short-term, exposed long-term |
+| Commodity Flag/NPS Tools | Being commoditized away from | Compressing to near-zero | Loser |
+| CI/CD & DevOps Platforms (GitHub, GitLab, Datadog) | Adjacent, could absorb flagging | est $2-4B from this ICP | Winner |
+| Foundation Models / Cloud Infra | Underlying dependency | est $10B+ from this ICP category broadly | Winner (structural) |
+
+Today, Pendo (pre-integration) is best described as a **Focused Application** with aspirations toward **System of Record / System of Context**, not yet there. It owns in-product experience and adoption data well but lacks the release-execution layer LaunchDarkly brings. Post-acquisition, if (and only if) the flag-to-outcome dataset becomes genuinely unified per the Gap Analysis critical path, Pendo could credibly claim System of Record status. Until then, calling it that is aspirational, not descriptive.
+
+The Code Cost Curve is the observed trend of the cost to produce equivalent code output halving roughly every 12 months, driven by GenAI coding tools ([When Code Gets Cheap: What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/)).
+
+**What gets cheaper:** basic feature flags, on/off toggles, simple canary rollouts, and lightweight in-app tooltips or NPS surveys become trivial for any team to build with AI coding assistants, this is already happening per the Competitive Landscape digest. A mid-market engineering team can now generate a working flag SDK integration in days, not weeks.
+
+**What gets more valuable:** the cross-customer flag-to-adoption dataset (if it materializes), FedRAMP/regulatory certification (a 12-18+ month moat per the Gap Analysis), global edge infrastructure for flag evaluation at scale, and the 100+ pre-built integrations. These require capital, time, and trust that AI coding tools cannot compress away.
+
+**Timeline pressure:** within 12 months, commodity flagging and basic analytics face real DIY and low-cost-competitor pressure. By 24 months, if the unified data model has not shipped (the Gap Analysis's own 12-18 month target), Pendo's differentiated claim collapses into "two point tools with a shared login," vulnerable to Optimizely, PostHog, or a GitHub-native feature. By 36 months, without the proprietary dataset or regulated-vertical lock-in, the combined entity risks being undercut on price by AI-native entrants building comparable tooling for a fraction of the cost.
+
+Winners over the next 1-3 years: FedRAMP-certified and compliance-heavy players (Dana Whitfield's segment), CI/CD platforms absorbing flagging natively (GitHub, GitLab), and foundation model/cloud providers. Losers: commodity flag and analytics vendors with no data moat, and internal platform engineering headcount whose manual flag-hygiene and reconciliation work is precisely what AI coding tools and unified tooling automate away, a near-term (12-24 month) pressure on that labor pool even before any Jevons-driven demand expansion offsets it. Pendo sits in the middle today: real distribution and installed base, but the moat (unified dataset, FedRAMP) is unbuilt. It moves toward the winning side only by shipping the governed data model and proving DevOps retention, both flagged as unresolved in prior modules.
+
+The Jevons Paradox holds that as a resource becomes cheaper, total consumption rises rather than falls ([Jevons paradox](https://en.wikipedia.org/wiki/Jevons_paradox)). As coding gets cheaper, more teams will ship more features faster, expanding total demand for release governance and adoption measurement. Whether Pendo captures that surplus (foundry-like) or sees pricing collapse under commodity substitutes (interchangeable-product-like) depends entirely on whether the flag-to-outcome dataset and FedRAMP moat survive integration, exactly the load-bearing assumption flagged across the Positioning and Discovery modules. Today Pendo sits closer to the commodity-pressure end: differentiation is a claim, not yet proof. Shifting toward surplus capture requires the unified data model shipping on schedule, demonstrated cross-customer benchmarking value competitors cannot replicate, and DevOps retention holding through integration, the same three gates the Discovery & Validation Plan already identifies as critical.
+
+Sources:
+- [When Code Gets Cheap: What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - Code Cost Curve and Value Stack framework applied throughout Parts A and B
+- [Jevons paradox (Wikipedia)](https://en.wikipedia.org/wiki/Jevons_paradox) - definition applied in Part D

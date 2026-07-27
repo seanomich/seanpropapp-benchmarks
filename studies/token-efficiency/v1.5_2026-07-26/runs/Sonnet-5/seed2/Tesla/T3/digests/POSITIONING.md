@@ -1,0 +1,15 @@
+## DIGEST — Positioning Statement
+
+**Recommended Positioning:** Optimus = humanoid care-assistance robot; relieves nursing staff of most physically dangerous tasks (lifting, transfers, mobility support); cost per shift below agency labor; targets regional/independent senior living operators + home health agencies with chronic caregiver shortages. Differentiators: unlike ElliQ (Intuition Robotics, tabletop companionship) and Labrador Systems (narrow retrieval, no physical contact); unlike Honor/Papa (labor marketplaces, reallocate not expand labor). Leverages Tesla mfg-scale cost curve + fleet-learning data on ADL tasks causing most caregiver injuries/staffing gaps.
+
+**10x Bolder Positioning:** Optimus = physical labor infrastructure for aging in place; enables indefinite safe home-aging without human labor market dependence. Contrast: home-care agencies (labor-supply bound), Life Alert/Philips Lifeline (passive, post-crisis detection only). Cost falls as Tesla volume scales; goal: as standard as the car.
+
+**Critique:**
+- Recommended — strength: matches validated beachhead (regional operators, ICP); occupies uncontested lift/transfer white space. Risk: "cost below agency labor" unverified (no Optimus unit economics in 10-K). Load-bearing assumption: clinical-grade reliability on lifting/transfers (highest-liability task) + fast DoN/family trust.
+- Bolder — strength: defines category-scale outcome (~$600B adjacent budget, per Market Sizing). Risk: skips institutional trust-building; assumes consumer acceptance pre-FDA classification/reimbursement/clinical validation; contradicts historical institutional→consumer diffusion pattern (PERS, monitoring).
+
+**10x Alternative Positioning:** Optimus = "a moving lift" — not companion/monitor/caregiver. Eliminates single highest-cost, highest-injury task: manual bed-to-chair transfers. Competes against workers'-comp claims + mandatory overtime, not ElliQ/Life Alert. Falsifiable claim (checkable vs. injury-claims data) vs. vague labor-savings pitch — riskier, drops companionship narrative.
+
+**What We Are NOT:** Not companionship (ElliQ's job); not passive fall-alert/monitoring (PERS incumbents' job); not consumer/direct-to-household yet (no FDA classification/reimbursement/state licensing — per Market Sizing); not headcount-replacement framing (JTBD flags fastest path to CNA/union resistance); not marketed fully autonomous w/o human oversight this phase.
+
+**Category Design:** New category = "Physical Care Robotics" (regulated physical caregiving hardware, distinct from companionship/monitoring tech). Value innovation vs. old comparison set (hiring CNAs/monitoring gadgets): eliminates scarce-labor dependence for dangerous lifts; cuts agency overtime spend + lifting-injury liability; delivers 24/7 availability with no call-outs + fleet-level mobility data (no current vendor has). Creates new budget line (care-robotics capex/opex) + new insurance/liability category. Education burden: trust in general-purpose humanoid vs. purpose-built medical device; shift-cost math vs. agency labor net of insurance; future regulator/insurer coverage framework (none exists today).

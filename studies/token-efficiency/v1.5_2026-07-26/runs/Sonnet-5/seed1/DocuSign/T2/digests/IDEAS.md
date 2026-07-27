@@ -1,0 +1,13 @@
+**DIGEST — Five Additional Ideas (DocuSign)**
+
+Ranked by risk-adjusted impact; 2 of 5 rely on DocuSign's proprietary envelope/repository data or installed base as a moat.
+
+**1. Post-Signature Obligation & Compliance Intelligence** — Mine existing signed-agreement repository for obligation tracking, renewal alerts, clause-risk monitoring (termination windows, price escalators, regulatory triggers). Target: existing IAM/CLM customers, GC/Compliance/Risk. Revenue: per-contract-volume subscription add-on above base CLM, sold at renewal. Moat: historic signed-corpus + audit trail unreplicable by DIY/agentic tools. Complexity: M. Impact: high-margin recurring revenue, strengthens NRR.
+
+**2. Agreement Intelligence Benchmarks** — Package anonymized/aggregated clause & negotiation-outcome data as standalone insight product; lead-gen wedge for non-customers. Target: GC/Legal Ops, Procurement. Revenue: tiered subscription/report, freemium teaser to IAM funnel. Moat: cross-client envelope volume rivaling only Ironclad/Icertis. Complexity: M. Impact: low-CAC new-logo engine, fixes cross-functional/new-logo gap.
+
+**3. Vertical Contract Packages** — Pre-built clause libraries/fallback positions for procurement MSAs, healthcare BAAs, CRE leases. Target: mid-market legal teams lacking playbook capacity. Revenue: per-vertical module add-on. Moat: validated fallback positions calibrated on DocuSign's existing vertical base. Complexity: S-M. Impact: faster sales cycles, higher win rate vs. Ironclad/LinkSquares.
+
+**4. Embedded Agreement API (ISVs/Marketplaces)** — License negotiation/signature/repository as embedded infra (Stripe-for-contracts analogy). Target: ISVs, marketplaces, vertical SaaS. Revenue: usage-based API + rev share. Moat: trust/compliance certs; gated on shipping documented negotiation API (flagged missing in JTBD module). Complexity: L. Impact: new decoupled distribution channel, highest execution risk of data-driven options.
+
+**5. Counterparty Negotiation Network** — Most speculative; invite non-customer counterparties into shared workspace, two-sided viral loop. Target: DocuSign customers + their counterparties. Revenue: freemium counterparty seats → paid at usage threshold. Moat: bilateral send/receive relationship base unmatched by Robin AI/Ironclad; adoption unproven (echoes "10x Bolder" positioning-module risk). Complexity: XL. Impact: potential platform/network re-rating vs. SaaS multiple, or wasted GTM spend — highest-variance bet.

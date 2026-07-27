@@ -1,0 +1,33 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether engineer love converts into durable enterprise budget once governance, self-hosting, and a headless API ("Row B") gate the deal, and whether buyers pay a premium for that control plane rather than defaulting to model-provider CLIs or bundled Copilot. This matters because the est $9–10B valuation rests on enterprise NRR and post-inference margin, not on autocomplete delight. We sequence two tracks: an Early Adopter track (weeks 1–4) using security-blocked, AI-forward scale-ups already running shadow Cursor to generate fast PMF signal and case studies, then a Core TAM track (weeks 3–8) testing digital-native mid-market and enterprise budget pools that justify the thesis.
+
+**Two-track logic.** Early Adopter = digital-native scale-ups (20–500 engineers) with high pain (security blocking rollout) and existing DIY behavior (shadow tools). Core TAM = digital-native mid-market and enterprise (500–2,000 engineers), the budget pool that carries the SOM. Tracks overlap on the governance assumption but differ on willingness-to-pay scale and procurement complexity, so early adopters de-risk the Core TAM pitch.
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Daily-user enthusiasm converts to standardized enterprise budget at premium ARPU; governance is the unlock, not a nice-to-have **[Desirability + Viability]** — Core TAM | Thesis collapses: seats stay prosumer, NRR flat, valuation multiple compresses to feature-tool levels | Interview 15 VP Eng/Platform leads at orgs running shadow Cursor (Core TAM); 8 CISOs who blocked rollout. Behavioral, not attitudinal: ask for current shadow spend, prior blocked POCs, signed governance line-items | 60%+ confirm governance is gating budget; 5+ cite a specific blocked rollout; 3 willing to scope a paid POC. Weeks 3–8 |
+| CISOs will accept Cursor's self-host/audit controls as sufficient vs GitHub Enterprise parity **[Feasibility + Desirability]** — Core TAM | Enterprise NRR stalls; deals die in security review regardless of engineer demand | Concept/prototype test of admin console + no-training + VPC isolation with 8 CISOs in regulated-adjacent healthtech/fintech; compare to their GitHub Enterprise checklist | 5+ CISOs rate controls "would pass our review"; named gaps are buildable, not structural. Weeks 4–8 |
+| Buyers pay premium for model-agnostic control plane vs free Claude Code / Codex CLI doing the same job cheaper **[Viability]** — Both | Margin and pricing power erode; suppliers disintermediate at the wallet they already share | Competitor-customer interviews: 10 teams that adopted provider CLIs or Copilot instead of Cursor. Probe why, switching cost, what would reverse the choice | 50%+ name governance/orchestration gap as reason CLIs insufficient; clear premium tolerance over raw token cost. Weeks 1–6 |
+| Headless API/CLI is a real budgeted job, not a feature request; agentic builders will route through Cursor vs direct to providers **[Desirability + Feasibility]** — Early Adopter | Loses the 12-month orchestration battleground; value migrates to suppliers; control-plane thesis hollow | Interview 12 integration/platform engineers already wiring agents into CI; prototype test a headless invocation against a real pipeline task | 6+ confirm they would consolidate on Cursor's API if first-class; show existing DIY harness they would retire. Weeks 1–4 |
+| ARPU holds against inference-cost compression and free/bundled alternatives **[Viability]** — Both | TAM and SOM oversized; spend-per-dev (most sensitive variable) falls, shrinking the business case | Market-data analysis of seat vs usage pricing trends; 10 budget-holder interviews on renewal behavior and price sensitivity at 20%+ list increase | <30% indicate they would downgrade/churn at modest price rise; usage growth offsets per-token deflation. Weeks 3–8 |
+
+**Evidence-quality note.** All five assumptions today rest on attitudinal signal (internal belief, no validated buyer data). Treat stated willingness-to-pay with a 30–50% skepticism discount; convert the top two assumptions to behavioral proof via paid POCs and signed governance line-items before relying on them in diligence. Validate locally in NA and W. Europe separately rather than extrapolating.
+
+**Interview script — Assumption #1 (enthusiasm to premium enterprise budget; most devastating if wrong).** Target: VP Eng / Platform Lead at an org already running shadow Cursor.
+
+1. Walk me through how AI coding tools entered your org. Who started using what, and who pays for it today?
+2. You have engineers using Cursor without a contract. What has stopped you from standardizing and buying it centrally?
+3. Tell me about the last time a security or finance review touched an AI dev-tool decision. What happened?
+4. If you had to put a governance and admin layer (SSO, audit, per-team spend caps, no-training guarantee) in front of a budget owner, whose signature do you need and what would block it?
+5. What are you spending today across all AI coding tools, and where does that money actually sit?
+6. If Cursor disappeared tomorrow, what would you switch to, and what would you lose?
+7. What would have to be true for you to sign a six-figure annual contract this year?
+
+Listen for revealed behavior (prior blocked POCs, existing shadow spend, named signatories), not enthusiasm.
+
+**Sources**
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - framework for classifying each risk type.
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - switching-trigger interview design.
+- Build vs Buy, Sean O'Neill: https://www.linkedin.com/pulse/build-vs-buy-make-beer-taste-better-sean-o-neill/ - DIY/provider-CLI threat framing for the competitor-customer interviews.
+- Hidden Revenue Leaks, Sean O'Neill: https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ - assumption-testing and revealed-preference discipline.

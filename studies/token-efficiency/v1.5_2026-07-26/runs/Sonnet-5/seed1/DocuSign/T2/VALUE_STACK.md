@@ -1,0 +1,32 @@
+**The Value Stack** maps where value is created and captured across the technology layers serving enterprise legal, sales, and procurement teams who negotiate contracts, from foundation models up through the software the end customer actually pays for.
+
+Today, before an AI negotiation workspace is at scale, the market looks like this: the **End Customer** (General Counsel, Sales Ops, procurement teams at 1,000+ employee firms) pays est $40-80K/year for CLM/IAM tooling plus est $600/hr to outside counsel for complex redlines, and receives faster cycle time and reduced contract risk in return, real value captured on both sides of the transaction. **Outside counsel and law firms** capture a large share of routine review billings industry-wide and are the incumbent human negotiation layer this initiative aims to partially displace. **System of Record** players, DocuSign's own Navigator/CLM and Ironclad's workflow CLM, hold the durable contract data and repository relationship. **Focused Applications** (Robin AI, Spellbook, Luminance) capture smaller but fast-growing revenue (est low tens of millions ARR each, unverified) by attacking the redlining wedge specifically. **Foundation Models** (OpenAI, Anthropic, Google) sit underneath everyone, capturing API/inference fees regardless of which vendor wins the application layer.
+
+| Value Stack Layer | DocuSign's Role | Current Value Capture | 24-Month Outlook |
+|---|---|---|---|
+| End Customer (Legal/Sales/Procurement) | Payer and beneficiary | est $40-80K/yr per account plus outside-counsel spend | Holds, if cycle-time and risk gains are proven |
+| Internal IT / DIY Build | Competitive risk, not DocuSign | Near-zero today for full-stack replication | Partial winner for point-feature scraping only |
+| Focused Applications (Robin AI, Spellbook, Luminance) | Direct wedge competitor | est low tens of millions ARR each, unverified | Winner short-term on iteration speed, loser if incumbents absorb the feature |
+| System of Record (DocuSign Navigator/CLM, Ironclad) | DocuSign's core today | Majority of DocuSign's revenue base tied here | Winner, hardest layer to disintermediate |
+| Vertical SaaS with Real Moats (Icertis, DocuSign IAM aspiration) | Where DocuSign wants to be | High-hundred-million to billion-dollar enterprise contracts | Winner only if data/integration/trust moat is actually built |
+| Foundation Models (OpenAI, Anthropic, Google) | Embedded supplier, not owned | Captures inference fees from every vendor above | Structural winner regardless of application-layer outcome |
+| Cloud Infrastructure | Embedded supplier | Thin, stable hosting margin | Holds |
+
+DocuSign sits today as a **System of Record** play attempting to bolt on a **Focused Application** capability (active negotiation) to become a **Vertical SaaS with a Real Moat**. It is not yet a pure Focused App (too broad, too enterprise) nor a fully differentiated Vertical SaaS (negotiation quality unproven per the Competitive Landscape module).
+
+**The Code Cost Curve** describes the cost to produce equivalent code output halving roughly every 12 months as GenAI coding tools mature ([When Code Gets Cheap](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/)).
+
+What gets cheaper: the redlining UI, clause-suggestion engine, and first-pass drafting assistant, essentially a Word-plugin-style negotiation copilot. Spellbook already proves this is buildable cheaply today.
+
+What gets more valuable: DocuSign's proprietary clause and negotiation data compounding across its existing envelope volume, the unified signature-repository-negotiation-audit trail no point tool replicates, and enterprise trust/security certifications that a DIY build or startup must re-earn from scratch.
+
+Timeline pressure: pricing pressure on standalone redlining is already here (12 months, evidenced by Spellbook/Robin AI). A credible full-stack alternative (signature plus repository plus negotiation plus audit) is a 24-month threat if a well-funded competitor or internal build closes the gap. By month 24, DocuSign needs a GA negotiation product at quality parity, a documented negotiation API (flagged as missing in the JTBD module), and demonstrable clause-outcome data advantage, or the value proposition weakens materially against cheaper point tools.
+
+**Winners** over the next 1-3 years: DocuSign's System of Record position if actively defended, foundation model providers (structural toll-takers), and enterprise buyers (more choice, falling price for the feature layer). **Losers**: outside counsel and junior legal-review labor handling routine, high-volume contract review, this labor pool faces genuine near-term displacement pressure even before Jevons-style demand expansion could offset it; and standalone point tools that get feature-matched by incumbents once DocuSign ships natively. DocuSign sits closer to winner today on System of Record economics but is exposed on the Focused Application layer until negotiation ships at quality parity with an API.
+
+**The Jevons Paradox** holds that as a resource becomes cheaper, total consumption rises, though not every producer captures the resulting surplus ([Jevons paradox](https://en.wikipedia.org/wiki/Jevons_paradox)). As AI makes contract review cheaper, total contract volume negotiated likely rises, more deals get scrutinized that previously weren't. DocuSign sits closer to the surplus-capture end only if negotiation stays bundled with signature, repository, and audit trail, since that combination raises switching cost and isn't interchangeable. If DocuSign competes purely on redlining quality as a standalone feature, it slides toward commodity-pressure, since specialists can match one feature cheaply. Shifting further toward surplus capture requires shipping the negotiation API, proving a cross-client clause-benchmark data advantage, and deepening the trust/compliance layer that makes the full bundle, not just the feature, the thing customers can't easily substitute away from.
+
+Sources
+- [When Code Gets Cheap, What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - framed value stack layers and cost curve timeline
+- [Jevons paradox](https://en.wikipedia.org/wiki/Jevons_paradox) - framed surplus-capture vs. commodity-pressure spectrum
+- Prior session modules (Market Sizing, Competitive Landscape, JTBD) - revenue estimates, competitor positioning, API gap finding

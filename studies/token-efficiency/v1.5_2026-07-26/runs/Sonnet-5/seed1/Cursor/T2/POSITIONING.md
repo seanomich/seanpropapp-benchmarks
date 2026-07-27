@@ -1,0 +1,21 @@
+**RECOMMENDED POSITIONING**
+
+Cursor is the AI-native coding environment that lets engineering teams ship production-grade code at agent speed while giving CTOs and InfoSec the cost visibility and compliance evidence they need to approve it enterprise-wide. Unlike GitHub Copilot, which bundles baseline AI assistance into existing Microsoft agreements without matching Cursor's multi-file agent reliability, and Claude Code, which serves CLI-native individual workflows with no enterprise governance layer, Cursor pairs best-in-class agentic execution with admin-grade cost observability and audit-ready compliance, winning both the developer's daily workflow and the budget-holder's signature.
+
+**POSITIONING IF WE WERE 10x BOLDER**
+
+Cursor is the operating system for how software gets built: engineers describe outcomes, reliable background agents execute, test, and ship the code, and weeks of engineering work compress into days. Unlike Copilot, Claude Code, or Devin, each anchored to a single distribution channel or workflow slice, Cursor owns the full loop from stated intent to shipped, verified code, becoming the default substrate every developer, and every AI coding agent, runs inside, regardless of which underlying model does the work.
+
+**Critique**
+
+Recommended: strong because it directly targets the JTBD module's core finding (individual-engineer love is real, but CTO/InfoSec trust is the unresolved gate on Cursor's largest revenue pool) without overclaiming capability that has not been proven at scale. Risky because it commits Cursor to shipping enterprise governance features (cost attribution, compliance certifications) it has not yet fully delivered; if that gap persists, the positioning becomes aspirational marketing rather than fact. Must hold true: Cursor closes the trust gap faster than Copilot's bundled incumbency advantage erodes.
+
+10x Bolder: strong because it stakes a claim on a category, intent-to-shipped-code orchestration, larger than "better IDE," which is where durable multiples get built. Risky because Devin-class autonomous execution is unproven at enterprise scale per the competitive landscape module (most deployments remain supervised), so this positioning may outrun actual reliability, inviting credibility damage if agents fail publicly on production code. Must hold true: background and cloud agents reach supervised-to-autonomous reliability within roughly two years, ahead of OpenAI, Anthropic, or Microsoft closing the same gap natively.
+
+**10x Alternative Positioning**
+
+Cursor is the only coding environment enterprises can adopt without betting their intellectual property on a single AI lab's roadmap or pricing, because Cursor is model-agnostic by design: when OpenAI, Anthropic, or Google raises prices, changes terms, or degrades quality, Cursor customers switch models, not tools. Unlike Claude Code (Anthropic-only) or Copilot (Microsoft's model stack), Cursor is the neutral, durable layer between engineering teams and a frontier-AI market that will keep reshuffling. This is riskier than the 10x Bolder version because it is narrower and less inspiring on a pitch deck, but it directly converts the competitive landscape module's most-cited objection (that Cursor depends on suppliers who are also competitors) into the reason to buy, a sharper, more defensible enterprise sales argument than "we move fast."
+
+**What are we NOT**
+
+Cursor is not a fully autonomous engineering replacement, unlike Devin's positioning; it is not a model provider and does not compete to build frontier LLMs; it is not a low-code or no-code platform for non-engineers; it is not the cheapest option for cost-insensitive individual hobbyists, since Cline and Continue serve that segment for free; and it is not, today, a turnkey solution for air-gapped or highly regulated environments requiring on-prem deployment. Prospects expecting Cursor to eliminate engineering headcount, or to run fully disconnected from cloud model APIs, will be disappointed and should be redirected before the sales cycle advances.

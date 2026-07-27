@@ -1,0 +1,35 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether mid-market revenue and legal teams will buy DocuSign upstream of signature, and whether negotiation-to-signature continuity (not redline quality) is the job they will pay for. This matters because the entire PE re-rating thesis (signature tool to programmable system-of-record, est $80–180M incremental ARR) rests on base cross-sell conversion that has zero validated evidence behind it. We sequence two tracks: an Early Adopter track (weeks 1-4) targeting high-velocity RevOps teams already DIY-redlining in Word to get fast product-market-fit signal and a first case study, then a Core TAM track (weeks 3-8) testing General Counsel and enterprise legal budget pools that justify the long-term business case.
+
+**Top 5 riskiest assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Mid-market buyers attach negotiation to the existing DocuSign signature relationship rather than buying best-in-class CLM separately. **Core TAM + Early Adopter. [Desirability + Viability]** | The cross-sell SOM collapses; DocuSign must win contested new-logo CLM deals it is structurally weak at. This is the single load-bearing assumption of the investment thesis. | 25-30 interviews with existing-base RevOps + Legal Ops buyers; 8-10 interviews with prospects who chose Ironclad/Spellbook over a DocuSign-attached option (competitor-customer interviews). Behavioral, not attitudinal: review actual IAM/Lexion attach data and recent CLM RFP shortlists. | 40%+ of base buyers name DocuSign as a credible negotiation vendor unprompted; 3+ confirm budget adjacency. Weeks 1-6. |
+| Workflow continuity (redline to signature in one flow) is valued more than best-in-class drafting. **Early Adopter first. [Desirability]** | The proposition is mis-positioned; we compete on the commoditizing redline layer against Spellbook/Copilot and lose. | Concept test: two clickable prototypes (A = continuity-led, B = drafting-led) shown to 15-20 RevOps/Legal Ops users; forced trade-off ranking. Mine competitor app/G2 reviews for unprompted continuity-pain language. | Continuity variant preferred by 60%+ AND cited as primary reason to switch. Weeks 2-5. |
+| The sales-velocity job (RevOps) and risk-control job (Legal) can be served by one Workspace without one persona vetoing it. **Core TAM. [Desirability + Feasibility]** | Adoption stalls: Legal blocks AI redlines on liability grounds even where Sales demands speed. Deals die in the org, not the market. | Paired interviews within the same 10-12 accounts: RevOps and GC separately, then surface the tension directly. Test a playbook-guardrail prototype with both. | In 6+ accounts both personas accept a shared config; GC does not hard-veto AI-proposed redlines. Weeks 3-7. |
+| Buyers will see measurable cycle-time reduction (days-to-signature) within one quarter. **Both. [Feasibility + Viability]** | The core promise the PR stakes is unprovable; renewals and expansion narrative fail. | Instrumented pilot with 3-5 early-adopter accounts using current Lexion/Iris assets; measure baseline vs post days-to-signature and deals stuck in legal review. Behavioral evidence. | 2+ pilots show 30%+ cycle-time reduction inside 90 days. Weeks 4-8 (extends past window for full read). |
+| Buyers and their integration teams will pay for and build against negotiation APIs/MCP endpoints, not just signature APIs. **Core TAM (defensibility). [Feasibility + Viability]** | The agentic-moat thesis (the platform multiple) is speculative; DocuSign ships a better redline tool and loses the value curve. | Interview 8-10 RevOps/Integration Engineers on deal-desk automation roadmaps; technical concept test of MCP endpoint spec. Assess via current API consumption data which accounts already automate. | 4+ confirm intent to build against negotiation APIs within 12 months; 2 willing to co-develop. Weeks 5-8. |
+
+**Evidence-quality flags.** Assumptions 1, 2, and 5 currently rest on attitudinal signal only (what buyers say in interviews); each must be backstopped with behavioral data: attach-rate cohorts, RFP shortlist outcomes, and live API consumption. Assumptions 3 and 4 are designed as behavioral pilots from the outset. Note that this is a B2B-digital analysis, so SAY/DO and stated-WTP discounts apply to buyer enthusiasm: discount stated willingness-to-pay for the standalone negotiation add-on by 30-40%, because Copilot bundling at $30/seat resets the reference price within 12-24 months. Validate per geography (US base first; do not extrapolate UK/EMEA legal-process norms from US pilots).
+
+**Interview script for Assumption 1 (most devastating if wrong: will buyers accept DocuSign upstream of signature?)**
+
+Target: existing-base RevOps leader or General Counsel who currently redlines in Word and signs via DocuSign.
+
+1. Walk me through what happened to your last contract that took too long, from first redline to signature. Where exactly did it stall, and who was waiting on whom?
+2. When a deal stalls in legal review today, what does that cost you, in time, money, or a deal you lost? Can you give me a specific recent example?
+3. What tools touch that contract between the first draft and the signature? Why those, and what falls through the cracks between them?
+4. When you think about who solves "negotiate the contract faster," whose name comes to mind first, and where does DocuSign sit in that list, if at all?
+5. If your existing DocuSign relationship could carry a contract from redline through to signature in one flow, what would have to be true for you to trust it with negotiation, not just signing?
+6. Whose budget would that come out of, and who else in the building would need to say yes or could say no?
+7. Last time you evaluated a contract or CLM tool, what did you choose, and why did you rule out the alternatives?
+
+Listen for revealed behavior (what they bought, what stalled) over stated enthusiasm. Probe every "I would" into "when did you last actually."
+
+**Sources**
+- [IDEO Desirability/Feasibility/Viability](https://designthinking.ideo.com) - risk classification framework for the assumption table
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - interview script structure (situation, struggle, switching)
+- [Hidden Revenue Leaks: Test Your Assumptions](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - validating commercial assumptions before scaling
+- [Leaders must Walk the Value Chain](https://www.linkedin.com/pulse/leaders-must-walk-value-chain-sean-o-neill/) - NIHITO and direct customer observation

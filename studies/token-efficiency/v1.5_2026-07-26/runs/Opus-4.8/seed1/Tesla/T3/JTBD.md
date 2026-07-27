@@ -1,0 +1,27 @@
+**Selected personas for JTBD deep dive** (B2C / B2B2C operator-and-payer framing per upstream override; 2 Consumer, 2 Operator, 1 User):
+
+1. **Adult child funding parent's care** (Consumer decision-driver) — controls household budget, strongest near-term self-pay beachhead, most acute felt pain.
+2. **Aging parent / care recipient** (Consumer end-user) — ultimate user; acceptance or rejection determines retention and the emotional core of the job.
+3. **Facility COO / Ops Director** (Operator) — largest single budget pool ($400B) and most intense structural pain (chronic understaffing).
+4. **Home-care agency owner** (Operator) — $300B pool, fixed-reimbursement margin squeeze, scarce aides.
+5. **Frontline care aide** (User) — most intense daily physical pain; adoption-gating and displacement-anxious despite holding no budget.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| Adult child | When I fear my parent alone could fall or miss meds, I want reliable monitoring plus physical help, so I can keep them independent without quitting work or paying $80–120k/yr for live-in care. | Eliminate guilt and 3am dread; be seen as the child who "did everything," not the one who chose a home. US/UK weight independence and guilt; Japan weights filial duty and institutionalization shame. | PERS pendants, Ring cameras, part-time aides, sibling rota, ElliQ-class companion devices. | A fall or hospital scare; aide quits. SAY they would pay for safety; DO balk well below $20–30k. Flag: largely attitudinal. |
+| Aging parent | When my body fails but my mind is sharp, I want help lifting, fetching and reminding, so I can stay in my own home and not be a burden. | Preserve dignity and autonomy; avoid the humiliation of being handled or surveilled; still be seen as independent. | Family, human aides, grab bars, mobility aids, quietly "managing." | Loss of a spouse-carer; refusing intrusive human aides could make a non-judgmental machine acceptable. Flag: untested, attitudinal. |
+| Facility COO | When I cannot staff to required ratios amid chronic shortage, I want to cover routine physical tasks without agency labor, so I can protect occupancy, margin and CQC/state ratings. | Avoid being the operator named in a neglect incident; be seen as innovative, not reckless. | Premium agency staff, overtime, lift hoists, fall sensors, tolerated understaffing. | Insurer/liability sign-off plus safety certification plus proven pilot ROI. Absent these, stated interest does not convert. |
+| Home-care agency owner | When reimbursement is fixed and aides are scarce, I want more visit-hours per worker, so I can grow without proportional headcount. | Survive the margin squeeze; be seen as reliable by families and payers; fear a client-safety failure. | Overbooking aides, telehealth check-ins, declining clients, scheduling software. | Per-unit cost below loaded aide hourly rate plus dexterity proven in real homes. Today fails both tests. |
+| Frontline care aide | When I lift and fetch all shift, I want help with the physical load, so I can avoid back injury and finish without burnout. | Relief from chronic pain, but fear of replacement; want to be seen as a caregiver, not a machine-minder. | Hoists, team lifts, working through pain, leaving the profession. | Robot positioned as assist-not-replace with union comfort. Resistance likely if framed as headcount reduction. |
+
+**SAY/DO and price-elasticity note:** The two consumer JTBD rest almost entirely on attitudinal evidence. Willingness to self-fund a est $20–30k unit is stated, not revealed; observed behavior shows households defaulting to sub-$2,000 monitoring devices and rationing human aide hours. The aging parent's openness to a robot over a human aide has no behavioral data at all. Operator and agency JTBD are behaviorally grounded (agency-labor spend, injury claims, turnover are measured), but their switching is hard-gated on certification, liability and unit economics, so demand there is real but not yet purchasable.
+
+**Critical Assessment**
+
+There is a genuine mismatch. The most intense, near-term-addressable job in the beachhead is the adult child's peace of mind and the parent's dignity-preserving safety net, a job dominated by monitoring, prompting and light assistance that $200–2,000 incumbents (PERS, cameras, ElliQ) already serve adequately. Optimus's unique capability, bipedal physical dexterity and lifting, maps instead to the operator and aide jobs, which are precisely the segments blocked for years by safety certification, liability veto and six-figure unit economics. The risk is building an extraordinarily expensive physical-labor machine for a household beachhead whose dominant job is emotional reassurance, where the $20–30k price collapses against cheap, good-enough alternatives, while the buyers who truly need the physical capability cannot procure it yet. The honest investor read: the capability and the accessible demand are pointed at different jobs, and closing that gap is a multi-year certification-and-cost bet, not a repositioning exercise.
+
+Sources:
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - Christensen JTBD framing for situation/motivation/outcome and switching triggers.
+- [Genworth Cost of Care Survey](https://www.genworth.com/aging-and-you/finances/cost-of-care.html) - private-pay benchmarks anchoring the adult-child cost trigger.

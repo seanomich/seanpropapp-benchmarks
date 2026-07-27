@@ -1,0 +1,29 @@
+**Selected Personas for JTBD Deep Dive**
+
+Buying Office (2): VP Engineering/CTO controls the ultimate budget and the board-facing ROI narrative; Engineering Manager/Director is the internal champion whose velocity frustration drives adoption. User (2): Senior Software Engineer is the numerically dominant daily user and the primary PLG entry point; AI/Agentic Software Engineer is the fastest-growing, highest-pain cohort and a bellwether for enterprise expansion. Remaining (1): Staff/Principal Engineer, whose standards-setting role functions as a de facto veto on team-wide rollout and is the highest-stakes gatekeeper in the purchase cycle.
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| VP Engineering/CTO | When I face board pressure on headcount efficiency, I want AI-driven velocity metrics, so I can defend team size. | Fear of being the last CTO to "go AI"; wants to be seen as the leader who modernized engineering, not who missed the shift | GitHub Copilot pilot for optics; DORA metric dashboards to show productivity | Peer CTO reference case + security clearance that removes personal liability risk |
+| Engineering Manager/Director | When sprint velocity stalls and PR queues grow, I want a tool that cuts multi-file editing friction, so I can ship without hiring. | Anxiety about being blamed for slowdowns; wants recognition as a force multiplier, not someone who just asks for headcount | Copilot for autocomplete; manual pair programming to unblock junior devs | 3-5 engineers visibly cutting PR cycle time; internal social proof carries more weight than marketing |
+| Senior Software Engineer | When context-switching into unfamiliar code or writing boilerplate, I want AI with full project context, so I can stay in flow. | Frustrated by plausible-but-wrong suggestions; wants to be known for shipping fast without sacrificing craft | Copilot for line completion; ChatGPT for one-off generation; grep for codebase navigation | One clear win on a multi-file refactor that Copilot failed; peer recommendation is the dominant trigger |
+| AI/Agentic Software Engineer | When building LLM pipelines across large, rapidly evolving codebases, I want semantic search and multi-file agent editing, so I can iterate without losing context. | Fear of hallucinated logic reaching production pipelines; wants to be the engineer who ships reliable AI products fastest | Manual codebase navigation; context-stuffing prompts into raw LLM APIs; CLI-based search tooling | Agent mode reliably traversing 5+ interconnected files without introducing regressions; willingness to pay is already demonstrated |
+| Staff/Principal Engineer | When setting AI tooling standards for 20-100 engineers, I want evidence of correctness and auditability, so I can endorse adoption without exposing the team to risk. | Fear of being the person who approved a tool that shipped a subtle bug; professional identity tied to rigor, not hype adoption | Conservative Copilot use for low-risk autocomplete; strict linting and test coverage as the primary quality gate | Reproducible benchmark showing Cursor error rate below team baseline; must be able to say "I validated this" to peers |
+
+**Agentic/Integration Note**
+
+The AI/Agentic Software Engineer persona increasingly requires programmatic access to Cursor's codebase indexing and agent execution to embed AI-assisted editing into CI/CD pipelines and automated workflows. Without a documented API surface, this cohort builds workarounds using raw LLM (large language model) APIs, reducing switching costs and making retention fragile. Windsurf and open-source alternatives such as Continue.dev are beginning to fill this gap, representing a specific defection risk among Cursor's highest-value power users.
+
+**Critical Assessment**
+
+Cursor is solving a genuine, well-documented problem (multi-file context and agentic code editing) better than Copilot at today's capability threshold, so the product is not misaligned with user needs. The JTBD analysis surfaces a structural adoption bottleneck: the Staff/Principal Engineer, who functions as a de facto veto on team-wide rollout, has a switching trigger that requires reproducible correctness data Cursor has not yet publicly produced at enterprise scale. The VP and Manager-level jobs are also evidence-dependent: board-level ROI narratives and sprint velocity claims require documented case studies and benchmarks, and Cursor's evidence library is thin relative to what enterprise procurement cycles demand. The risk is not a product mismatch but a proof gap: the conversions that matter most for the $9B valuation thesis require verifiable data, not peer enthusiasm or individual testimonials. Closing this gap is a customer success and evidence marketing investment, not an R&D investment, and it deserves equal urgency alongside the product roadmap.
+
+**Sources**
+
+JTBD framework:
+- [Jobs To Be Done - Clayton Christensen, HBR](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - functional, emotional, and social job dimensions
+- [Stack Overflow Developer Survey 2024](https://survey.stackoverflow.co/2024/) - developer role distribution and tool adoption patterns
+
+Switching trigger and proof gap evidence:
+- [Hidden Revenue Leaks - Sean O'Neill](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - assumption testing applied to switching trigger evidence requirements
+- [Continue.dev](https://continue.dev) - open-source alternative with API surface; relevant to agentic persona defection risk

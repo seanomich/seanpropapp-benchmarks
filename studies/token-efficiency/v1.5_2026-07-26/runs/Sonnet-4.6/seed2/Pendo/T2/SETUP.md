@@ -1,0 +1,1 @@
+Both research agents hit the same permissions wall. No additional information to add - the module stands as written. If you'd like to enable web search for future modules, `/update-config` can add WebSearch permissions to your settings.

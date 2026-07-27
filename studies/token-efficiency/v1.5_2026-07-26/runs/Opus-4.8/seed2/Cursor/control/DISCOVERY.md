@@ -1,0 +1,33 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether enterprise engineering buyers will pay a premium for governed, auditable AI agent workflows over Microsoft's bundled Copilot default, the single assumption the entire investment thesis and multiple rest on. It matters because Cursor's prosumer revenue is proven but commoditizing, and only buyer-level governance willingness-to-pay justifies the est $20-30B valuation. The two-track approach runs Early Adopter validation first (weeks 1-4: high-pain platform/DevEx teams already wiring raw model APIs into CI/CD) to generate fast product-market-fit signal and case studies, then Core TAM validation (weeks 3-8: mid-market and enterprise VP Eng/CTO buying offices) to confirm the larger budget pool is real.
+
+**Top 5 riskiest assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Enterprises will pay a premium for agent governance over Copilot's bundled default. **Core TAM. [Desirability + Viability]** | Thesis collapses; Cursor derates to thin-wrapper SaaS as the CTO consolidates on Microsoft. | 20-25 interviews: CTOs/VP Eng at mid-market/enterprise targets, plus 8-10 Copilot-standardized buyers (why they chose the bundle). Concept test of governance/audit console with a written price. | 40%+ articulate governance as a budget line and accept a quantified premium over Copilot, unprompted. Weeks 3-8. |
+| A governable, auditable agent runtime is a job buyers will fund now, not expect free. **Both. [Desirability + Viability]** | Agent-runtime budget is illusory; the next budget pool migrates to model providers. | 12-15 interviews with Platform/DevEx and Integration Engineers currently stitching Claude Code/Codex into scripts. Clickable prototype of policy controls + audit log. | 50%+ describe an unmet, painful need and name a budget owner; 5+ commit to a paid pilot. Weeks 1-4. |
+| Developer love converts to org-wide contracts before procurement consolidates on incumbents. **Core TAM. [Viability]** | NRR stalls at prosumer; SOM expansion case fails. | Cohort analysis of existing accounts: seat-expansion velocity, free-to-Business conversion, time-to-procurement. Interview 10 accounts that stalled at team level. | Demonstrable expansion cohort with NRR above 115% and a repeatable land-to-enterprise path. Weeks 3-8. |
+| Composer reaches/holds quality parity, sustaining margin and the lock-in hedge. **Core TAM. [Feasibility + Viability]** | Margin stays hostage to supplier API cost; the structural hedge fails. | Internal benchmark of Composer vs frontier models on real codebase tasks; analyze inference-cost-per-request and Composer traffic share trend. | Composer handles 50%+ of inference at acceptable quality with improving unit cost. Weeks 1-6 (internal-led). |
+| The governed-workflow job, not raw code generation, is the durable job buyers anchor on. **Both. [Desirability]** | Cursor optimizes yesterday's job while budget migrates to commoditized generation. | Switching interviews with recently-churned and recently-won users; competitor-customer interviews (chose Claude Code/Codex direct). Forced trade-off exercise: generation speed vs governance. | Majority rank governed workflow over raw generation when forced to choose. Weeks 2-6. |
+
+**Evidence-type note.** This is a B2B/Digital analysis, so primary methods are buyer and competitor-customer interviews plus behavioral cohort data, not consumer panels. Critically, current demand evidence is largely behavioral for the prosumer job (real paid usage, expansion data: high confidence) but only attitudinal for the enterprise governance job (no buyer has yet paid a premium specifically for it: high risk). Treat any stated willingness-to-pay for governance as inflated and discount it 30-50%; confirm with signed paid pilots and actual price acceptance, not survey intent. Validate the supplier-disintermediation hedge with internal Composer telemetry, not opinion.
+
+**Interview script - Assumption #1 (premium for agent governance, the most devastating if wrong).** Target: CTO/VP Engineering at mid-market and enterprise prospects, including current Copilot buyers.
+
+1. Walk me through how AI coding tools are funded and decided in your org today: who holds the budget, who can veto, and what you currently pay for?
+2. When AI agents or assistants change code in your repositories, how do you know today which agent or person made which change, and whether it was authorized? Tell me about the last time that mattered.
+3. What happens in your org if unreviewed AI-written code reaches production? Has anything close to that already happened?
+4. You standardized on (Copilot / current tool): what drove that, and what would have to be true for you to add or switch to a different tool with its own invoice?
+5. If a tool gave you permissioned agents, full audit trails, and policy controls your CISO could sign off on, where would that rank against everything else competing for your engineering budget this year?
+6. Who else would need to be in the room for that decision, and what evidence would each of them demand before approving spend?
+7. If this existed and worked as described, what would you expect to pay per developer, and how would you justify that over the tool you already have?
+
+Probe for revealed behavior (past incidents, current spend, prior switching) over stated intent throughout; end question 7 without anchoring a number first.
+
+**Sources**
+- [IDEO Desirability/Feasibility/Viability](https://designthinking.ideo.com) - risk-type classification of each assumption
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - switching-interview and forced-trade-off design for assumptions 1 and 5
+- [Hidden Revenue Leaks: Test Your Assumptions](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - NIHITO assumption-testing discipline
+- Prior modules (Market Sizing, ICP, JTBD, Competitive Landscape, Future Press Release Internal FAQ) - two-track segment selection, persona targets, and the three unvalidated demand assumptions

@@ -1,0 +1,28 @@
+**Selected Personas**
+
+1. CTO / Head of Engineering, Startup/SMB (Buying Office) - controls both budget and daily usage; the segment where Cursor's productivity ROI is most immediately measurable and closest to the burn decision.
+2. VP / Director of Engineering, Mid-Market to Enterprise (Buying Office) - controls the $50K-200K deal sizes that represent Cursor's commercial revenue engine; subject to CFO-level ROI scrutiny.
+3. Senior Engineer / Tech Lead (User) - highest fit score in the ICP; team champion whose codebase-navigation pain is the single clearest product differentiator versus Copilot.
+4. Security / IT / Procurement Lead, Enterprise (Buying Office) - gatekeeper who unilaterally kills or approves enterprise deals; diagnosing this persona's job explains Cursor's enterprise conversion gap.
+5. Individual Pro Developer (User) - PLG (product-led growth) demand engine; behavioral evidence (paid conversion at $20/month without friction) is the strongest proof point in the ICP.
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| CTO / Head of Engineering, Startup/SMB | When I need to ship competitive product with a small team, I want AI to multiply engineer output, so I can compete without burning more runway | Anxiety about falling behind technically; wants to be seen as the CTO who built a modern, AI-enabled engineering culture | GitHub Copilot plus ChatGPT copy-paste; some teams still use no AI tooling | Peer CTO referral combined with measurable PR throughput data from a comparable team |
+| VP / Director of Engineering, Mid-Market | When I must justify a headcount freeze to my CFO, I want proof that AI tooling increases output, so I can hit delivery targets without adding headcount | Anxiety about missed delivery commitments; wants to be perceived as operationally disciplined, not just a tool buyer | Copilot already deployed; manual review processes; selective outsourcing | ROI case study from a comparable organization; enterprise governance features matching Copilot Enterprise |
+| Senior Engineer / Tech Lead | When I navigate a large unfamiliar codebase, I want AI that holds full project context, so I can make safe cross-file changes without hours of manual exploration | Frustration with tools that hallucinate and erode team trust; wants to be the engineer who sets the team's quality bar | Manual code search, limited-context Copilot, asking senior colleagues | One session where Cursor correctly resolves a cross-file refactor that Copilot got wrong |
+| Security / IT / Procurement Lead, Enterprise | When I evaluate a new developer tool, I want proof code never leaves our environment or trains external models, so I can approve deployment without IP or compliance liability | Fear of being the person who approved a tool that caused a data incident; wants to be seen as rigorous, not obstructive | Block unapproved AI tools; mandate Copilot Enterprise as the only sanctioned option | SOC 2 Type II report, documented data residency controls, and external legal review of data processing terms |
+| Individual Pro Developer | When I build a personal project or early-stage product, I want AI that removes boilerplate drudgery, so I can spend time on problems only I can solve | Wants to feel like a 10x engineer; professional identity tied to shipping fast and clean code | ChatGPT copy-paste, free Copilot tier, open-source tools such as Continue.dev | A single session completing a multi-file task expected to take an hour in minutes |
+
+**Critical Assessment**
+
+Cursor is solving the Senior Engineer's context-navigation job with genuine, measurable differentiation: codebase-indexed multi-file awareness outperforms Copilot's autocomplete-first architecture in the workflows where engineering productivity is most constrained. The investor problem is that this advantage is concentrated in the segment with the lowest contract value and the highest exposure to free-tier competition. The two budget-heavy personas - VP Engineering and the Security/IT gatekeeper - have jobs that Cursor has not yet adequately served. The VP needs CFO-grade ROI documentation; the gatekeeper needs compliance infrastructure that clears enterprise legal review. Both are currently served by Copilot Enterprise by default, not because it is better at the editor job but because it is better at the procurement job. This is the central defensibility risk: Cursor wins the functional job (write code faster) but loses the institutional job (get approved to use it at scale). Closing that gap through audit depth, data residency controls, and benchmarked ROI cases is the highest-leverage motion between $100M ARR and a durable enterprise revenue engine - and the clearest signal an investor should demand evidence of before committing to a growth thesis.
+
+**Sources**
+
+- [Jobs To Be Done - HBR](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - Christensen JTBD framework applied to persona-level analysis
+- [Cursor product and pricing](https://cursor.com) - feature scope informing workaround and switching trigger specifics
+- [GitHub Copilot Enterprise](https://github.com/features/copilot) - enterprise compliance and governance benchmarking for gatekeeper persona
+- [Hidden Revenue Leaks](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - assumption testing applied to switching trigger and conversion gap analysis

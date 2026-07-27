@@ -1,0 +1,25 @@
+**RECOMMENDED POSITIONING**
+
+AI Contract Negotiation Workspace is the contract intelligence layer embedded in DocuSign's signature workflow that surfaces real-time negotiation risk, term guidance, and precedent-powered recommendations at the moment deal-makers can act on them—for legal operations leaders and deal teams already managing contracts in DocuSign CLM. Unlike Ironclad (which requires separate platform adoption and legal-team-first workflows) and DIY alternatives (which lack historical precedent data and break apart under multi-stakeholder approvals), Workspace enables deal teams to negotiate smarter and close faster while legal maintains governance without friction, powered by DocuSign's proprietary data moat of billions of negotiated contracts.
+
+**Assessment:** Plays to DocuSign's genuine competitive advantages (workflow integration, data moat, installed base); speaks directly to both CLO concerns (governance, risk) and deal-team incentives (speed, edge). Risks: requires customers to perceive embedded intelligence as premium value (customer willingness-to-pay unvalidated); assumes DocuSign can credibly claim legal domain expertise despite signature heritage; concedes enterprise M&A initially to Ironclad. Critical assumption: customers choose integrated workflow plus precedent over best-of-breed platforms.
+
+**POSITIONING IF WE WERE 10x BOLDER**
+
+AI Contract Negotiation Workspace is the negotiation intelligence platform enterprise contracts are built on—where deal-makers discover market-validated terms, validate negotiation moves against historical precedent, and close faster, while compliance and legal enforce governance in real-time across procurement, M&A, and legal workflows. Built on network effects: the more organizations using Workspace, the richer the negotiation precedent database, the smarter recommendations become for all users, creating defensible moat that standalone vendors cannot replicate.
+
+**Assessment:** Positions DocuSign as category owner rather than platform vendor, opening substantially larger TAM; appeals to investor appetite for enduring moat. Risks: demands massive product and GTM investment to shift perception from "signature company" to "negotiation platform"; assumes enterprise market consolidates around single standard (reality is best-of-breed fragmentation); network effects claim is overstated (contract data is org-specific, sensitive). Critical assumption: negotiation becomes standalone category DocuSign dominates.
+
+**10x ALTERNATIVE POSITIONING**
+
+AI Contract Negotiation Workspace: the negotiation intelligence API for deal platforms and agentic workflows. Built for developers—machine-readable contract state, guardrail-as-code, and precedent-powered term recommendations that power autonomous agents, RPA bots, and embedded workflows. Ship negotiation intelligence in weeks, not months.
+
+**Why riskier but potentially more effective:** Completely abandons traditional CLM go-to-market and bets entirely on developer/agentic consumption of contract intelligence. No competitor (including Ironclad) has invested in developer-first positioning for negotiation. If agentic workflows become primary consumption model by 2027-2028, DocuSign is years ahead. If agents do not materialize, this is a costly product misfire. Positioning is specific and actionable (developers understand "API, structured data, guardrail-as-code"), targeting emerging personas including Integration Engineers and agentic tool builders.
+
+**WHAT WE ARE NOT**
+
+We are NOT a replacement for legal counsel (we flag risks and surface precedent; we do not provide legal advice). We are NOT a contract drafting or authoring tool (we assume contracts exist; we focus on negotiation of terms, not creation). We are NOT positioned for small businesses or low-volume contractors (defensibility requires data scale for 100+ contracts annually). We are NOT a standalone negotiation platform competing with Ironclad (deliberately designed as integrated layer in DocuSign workflow). We are NOT procurement software (no vendor intelligence, supply chain analytics, or spend benchmarking—only contract terms and guardrails).
+
+**CRITICAL RED FLAG**
+
+Value is crystal clear for Legal Operations (consolidation, efficiency per contract) and Procurement managers (cost savings, cycle time). Value for M&A/Corporate Development is weaker: the claim that "real-time term deviation alerts accelerate deal closure 5-10%" is plausible but unvalidated. If DocuSign's GTM targets deal teams, sales will face credibility friction—deal buyers struggle to justify budget priority against other deal acceleration initiatives. Risk: DocuSign positions AI as transformative for M&A when real defensible value is Legal Ops consolidation. This mismatch limits TAM to Legal Ops ($200-300M) rather than broader negotiation market ($900M+). Before finalizing positioning, validate M&A value prop with customers: does real-time term deviation visibility move deal closure velocity?

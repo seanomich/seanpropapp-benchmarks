@@ -1,0 +1,25 @@
+These are hypothetical customer quotes imagining what key personas from our ICP and JTBD analysis might say if Optimus solved their most critical pain points. Three of these quotes will appear in the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+The proposition addresses key benefits: aide labor cost reduction, aide retention and burnout relief, clinical outcomes validation, and human relationship preservation. Our personas include financial decision-makers (ED/CFO), operational leaders (Dir of Ops), payers (Medical Director), staff (Care Aide Supervisor), end-users (Resident/Family), and technical gatekeepers (IT Director). Coverage is balanced across financial outcomes (ED, Dir of Ops), clinical validation (Dir of Ops, Payer), labor dignity (Care Supervisor, Resident/Family), technical feasibility (IT), and adoption gates (Payer). No major benefits or personas are over-represented.
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| Executive Director/CFO — Labor cost crisis | Cost reduction per resident | "Our per-resident aide cost was stuck at $10.5k monthly. With Optimus handling physical repetition, we're at $6.8k. That $3.7k delta per resident per month funds better nursing and programming," said Michael Torres, CFO at Sunrise Assisted Living. | Strong — specific financials, quantified ROI |
+| Director of Operations — Aide turnover >40% | Aide retention & job preservation | "We hemorrhaged caregivers at 48% annually; physical tasks destroyed them. Optimus took lifting and night rounds off their plate. Turnover dropped to 31%, and our aides moved into higher-value assessments and family coordination," said Dr. Sarah Chen, Director of Nursing at Merrick County Memory Care. | Strong — concrete metric, reframes work positively |
+| Director of Operations — Quality/safety compliance | Documented care outcomes & regulatory compliance | "State surveyors flagged low night-shift staffing. Optimus covers those hours clinically. We maintained all CMS metrics for resident assistance and improved our Five-Star rating from 2 to 4 stars," said Robert Hutchins, Executive Director at Golden State SNF. | Strong — regulatory outcome, high stakes |
+| Payer Medical Director — Reimbursement uncertainty | Clinical validation & payer coverage pathway | "We couldn't approve payment without peer-reviewed data and liability precedent. Pilot outcomes from three major facilities showed no adverse events and better mobility scores. We now cover robotics-assisted care as permanent service," said James Rodriguez, Medical Director at Midwest Health Plans. | Strong — addresses reimbursement blocker, enables adoption |
+| Care Aide Supervisor — Job security & burnout | Physical workload reduction, role preservation | "Staff feared job cuts. Instead, Optimus eliminated overnight lifting and night rounds; aides moved into morning assessments and family support. Turnover fell, and aides said the job felt less physically destructive," said Carmen López, Care Supervisor at Pine Ridge Health. | Strong — directly addresses resistance, shows dignity preservation |
+| Resident/Family Member — Acceptance & dignity | Maintained human relationships + enhanced safety | "When the facility said they'd deploy robots, I worried it meant depersonalized care and my mom relegated to a corner. But Optimus handled the heavy lifting so nurses could spend more time with her, and she never felt like a task. It actually improved her safety and mood," said Lisa Martinez, adult child at a residential care facility. | Medium — validates family acceptance risk, assumes positive outcome (unvalidated scenario) |
+| Facility IT Director — Integration complexity | Plug-and-play APIs, quick deployment | "Integration was our concern—we run Epic and expected months of custom coding. Optimus shipped with pre-built connectors and our team went live in four weeks," said Priya Patel, IT Director at Grand Valley Assisted Living. | Medium — removes technical barrier, not primary adoption driver |
+
+**Recommended Top 3 for Press Release**
+
+1. **Director of Operations (Dr. Sarah Chen)** — Turnover metric (48%-31%) is concrete and emotionally resonant. Shows that Optimus enables human clinical work rather than replacing staff. Essential for blunting "robots displace workers" narrative.
+
+2. **Payer Medical Director (James Rodriguez)** — Unlocks reimbursement, the actual adoption gate. Signals major payer acceptance of clinical evidence, removing CFO financial uncertainty and enabling at-scale deployment.
+
+3. **Care Aide Supervisor (Carmen López)** — Reinforces staff dignity and job preservation. Directly counters labor objections. Combined with Chen's quote, creates powerful before/after on worker wellbeing and employment quality.

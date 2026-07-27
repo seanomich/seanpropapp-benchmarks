@@ -1,0 +1,20 @@
+**PITCH A - For Existing and Prospective Clients**
+
+Your team negotiates thousands of third-paper contracts a year on instinct, accepting off-market terms you cannot see and burning cycle time you cannot recover. The AI Contract Negotiation Workspace flags every clause that is off-market versus what comparable companies actually agreed to, and gives you the number to counter with, before you sign. It runs inside DocuSign, where your agreements already live, drawing on Navigator benchmarks no point tool can replicate. Building this internally means recreating a cross-customer dataset you will never have. Act now: your competitors are standardizing negotiation while you still litigate every redline by hand.
+
+**#1 objection:** "Your benchmarks are not deep enough to change my lawyer's position."
+**Rebuttal:** Fair challenge, and we will prove density per clause type and vertical before you commit, not after. Start on standard agreements where the data is thickest, and expand only where the benchmark earns your trust.
+
+**PITCH B - For the PE Board, Executives, and Shareholders**
+
+DocuSign captures value at signature, the moment the deal is already decided. This initiative moves us upstream into negotiation, the highest-value point in the agreement lifecycle, monetized as an AI usage-priced add-on into 1.6M existing customers and the IAM budget. The return profile is attach, not net-new logo cost: target $75–150M incremental ARR over 24 months, lifting net revenue retention against decelerating e-signature growth. Strategically it converts our two real moats, the Navigator cross-customer dataset and universal distribution, into a defensible negotiation-intelligence layer that point redliners and document-bound CLM suites cannot match. It also turns the agent threat into a channel: agents must query our data.
+
+**#1 objection:** "DocuSign's CLM cross-sell has historically been slow; why will this attach?"
+**Rebuttal:** Correct, and that is why we gate funding on proven attach-rate and benchmark-density evidence from an enterprise legal beachhead before scaling spend. This ships as a low-friction usage-priced add-on inside IAM, not a heavyweight CLM re-implementation, removing the deployment drag that stalled SpringCM.
+
+**What investors should watch.** Three unvalidated assumptions decide this outcome. First, that GC and CPO buyers value benchmarking leverage over keystroke-speed drafting, the job we can actually win versus Spellbook and Robin AI. Second, that Navigator's benchmarks are statistically credible per clause type and vertical, with customer consent to anonymized aggregation, the asset the entire thesis rests on. Third, that we ship both lawyer-grade redline UX and agent-callable negotiation APIs; deliver only internal review-assist while marketing counterparty-facing negotiation, and the value proposition collapses into shelfware that renews once and churns. None of these is proven today. The bull case is that no competitor holds the cross-customer dataset plus the distribution, so if attach and data density hold, this is a durable expansion of the value-creation plan and a credible exit narrative: DocuSign reframed from signing utility to system of record for what terms are market. The bear case is a category that never forms as a separate line, leaving TAM double-counted and the add-on stranded. The decision-relevant evidence, attach-rate and benchmark density from a contained enterprise pilot, is cheap to gather before committing platform-scale capital, and should be the explicit gate on further funding.
+
+Sources
+- [Jobs To Be Done (HBR 2016)](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - pitch anchored to best-funded buying-office job
+- [When Code Gets Cheap, What Comes After SaaS? (O'Neill)](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - data plus distribution as the defensible moat
+- [Amazon Working Backwards](https://www.aboutamazon.com/news/workplace/working-backwards) - customer-pitch framing for Pitch A

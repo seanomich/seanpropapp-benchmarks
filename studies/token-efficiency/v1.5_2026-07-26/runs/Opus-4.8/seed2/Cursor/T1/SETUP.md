@@ -1,0 +1,18 @@
+**(a) Company and initiative understanding**
+Cursor (built by Anysphere) is an AI-native code editor, forked from VS Code, that embeds large language models directly into the development workflow: multi-file edits, codebase-aware chat, autocomplete (Tab), and increasingly autonomous "agent" coding. The initiative under review is the AI-native coding environment itself. Cursor monetizes via subscription (Pro/prosumer seats and Business/Enterprise tiers) layered on usage of frontier models (Anthropic Claude, OpenAI, and its own routing/inference). It has scaled to reported nine-figure ARR very quickly, making revenue durability, not adoption, the central question. I treat the feature list and any growth figures as hypotheses, not validated facts, pending the diligence modules.
+
+**(b) Competitor research**
+No competitor URLs were supplied in the inputs, so I researched the relevant set independently. The target market is AI-assisted/AI-native software development environments. Key players: **GitHub Copilot** (github.com/features/copilot) - the incumbent, Microsoft-distributed, bundled into VS Code and enterprise GitHub, the primary enterprise threat. **Anthropic Claude Code** and **OpenAI Codex/CLI** - model providers moving down the stack into the tooling layer, the disintermediation risk. **Windsurf** (Codeium) - closest AI-native editor analog. **Replit** and **Lovable/Bolt** - adjacent, prosumer/agentic app generation. **JetBrains AI / Junie** - the other major IDE incumbent. Open-source agents (Cline, Aider) pressure the prosumer floor. The strategic tension: Cursor sits between the model providers it depends on (margin and disintermediation risk) and the distribution-rich incumbent (Microsoft/GitHub).
+
+**Input Information Key Unknowns**
+- **Enterprise vs prosumer revenue split:** unknown and decisive. Defensibility rests heavily on enterprise seat penetration and net revenue retention, not visible individual-developer popularity.
+- **Gross margin and model-cost pass-through:** the economics depend on inference cost terms with model providers; no figures provided.
+- **Scope confirmation:** "Specific Initiative" equals Cursor's core editor; confirm we are excluding any future platform/API ambitions.
+- **Competitor list:** none supplied; confirm the set above matches your intended frame, especially whether Microsoft/GitHub is the primary benchmark.
+- **Proprietary capability:** extent of Cursor's own models/inference routing vs reliance on third-party frontier models is unconfirmed and central to the moat thesis.
+- **Contributors/data:** no internal metrics (ARR, NRR, churn, seat counts) provided; analysis will rely on external estimates flagged as such.
+
+**Business model classification**
+**B2B / Digital / Subscription (usage-linked) / Repositioning-to-Established-sector competition.** B2B: the durable revenue and the defensibility question both center on enterprise/team seats, even though prosumer adoption is the visible funnel. Digital: software is the entire product and value chain. Subscription with usage-based cost exposure: seats are recurring but margins track model inference consumption, a critical economic nuance. Established-sector competition: AI coding assistants are now a defined category with incumbents (Copilot), known buyer budgets, and search terms, so Cursor competes on an existing value curve rather than creating new demand; the strategic question is differentiation and defense, not market formation.
+
+**Use Case:** Whole Business Investment Thesis

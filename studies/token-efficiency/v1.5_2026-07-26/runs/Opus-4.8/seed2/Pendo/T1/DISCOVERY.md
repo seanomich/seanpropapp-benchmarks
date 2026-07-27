@@ -1,0 +1,33 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether the Pendo + LaunchDarkly combination is a single defensible platform or two point tools sharing a logo. This matters because the entire acquisition premium rests on one unproven assumption: that a single buyer will fund both sides on one rationale (cross-sell attach clearing 15-20%). We sequence the work in two tracks: Early Adopter validation first (weeks 1-4) targets digital-native SaaS vendors already running both tools manually and stitching release-to-adoption data by hand (highest pain, lowest friction, fastest signal); Core TAM validation (weeks 3-8) then confirms the larger enterprise/regulated budget pool and the existence of a dual-budget CPTO buyer.
+
+**Top 5 riskiest assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| A single dual-budget buyer (CPTO) exists who funds both Eng and Product sides on one rationale, driving cross-sell attach ≥15-20%. **[Desirability + Viability]** — Core TAM | Catastrophic. Deal premium collapses; reads as two point tools. Underwrite on sum-of-parts, not category re-rate. | 25-30 discovery interviews with CPTOs/VP Eng/CPO at 200-5,000-employee software cos. Probe budget authority, who signs, whether one rationale unlocks both wallets. Plus current Pendo+LaunchDarkly co-customers: who renewed both? | ≥40% confirm a single exec with budget influence over both, and ≥15% express intent to consolidate spend. Weeks 1-8 (both tracks). |
+| Customers will pay specifically for the joined dataset (release event → user → adoption), not just for a discounted bundle. **[Desirability]** — Early Adopter | Moat thesis fails. Value is login-and-bundle, lost on price to Statsig/OSS. | 12-15 interviews + concept test with product leaders/Product Ops at digital-native SaaS already manually stitching this data. Show clickable prototype of auto-joined dataset; measure willingness to pay above standalone tool pricing. | ≥50% rank joined dataset as "must-have," est 8+ name a budget line. Weeks 1-4. |
+| The manual Eng-Product coordination pain (up to 3 days/sprint) is real and frequent enough to drive a purchase. **[Desirability]** — Early Adopter | Wedge is weaker than claimed; no urgent trigger. Sales cycles lengthen, SOM slips. | 12-15 interviews with Product Ops/Adoption Managers. Walk the actual workflow (Leaders must Walk the Value Chain). Quantify hours lost, current workarounds, who feels it. | ≥60% confirm recurring multi-hour-per-sprint toil and an active workaround. Weeks 1-4. |
+| A unified data model + shared API + cross-domain identity resolution is technically buildable in ≤12 months. **[Feasibility]** — Both | MVP slips to 24+ months; integration milestones missed; thesis stalls before revenue. | Technical deep-dive with both eng teams + 3-5 platform/DevOps engineers at target customers. Review identity-resolution edge cases, SDK/event schemas, latency constraints. | Architecture review confirms ≤12-month MVP path with named risks owned. Weeks 2-6. |
+| LaunchDarkly's core flag pricing holds against OSS (Unleash, Flagsmith) and cloud-native config commoditization. **[Viability]** — Core TAM | Pricing erosion within 12 months compresses LD revenue base, shrinking combined revenue and SOM. | Win/loss + competitor-customer interviews: 10-12 buyers who chose OSS/Statsig/cloud-native over LaunchDarkly. Probe price sensitivity, what kept them, what would pull them to a joined platform. | ≤30% cite price as decisive when joined-dataset value is present; LD net retention assumptions confirmed. Weeks 3-8. |
+
+**Sequencing note.** Early Adopter track (digital-native SaaS, assumptions 2-3) runs weeks 1-4 to generate fast PMF signal and 2-3 reference case studies. Core TAM track (enterprise/regulated dual-buyer, assumptions 1, 4-5) runs weeks 3-8, using early-adopter evidence to de-risk the larger pitch. The #1 assumption (dual-budget buyer) spans both because it is the single gating decision.
+
+**Evidence-type flag.** Interview data is attitudinal (what people say). For the two load-bearing desirability assumptions (#1 dual-budget buyer, #2 willingness to pay for joined dataset), treat stated willingness-to-pay with a skepticism discount and follow attitudinal signal with behavioral validation: a paid pilot or LOI tied to the joined dataset, and analysis of actual renewal behavior among existing co-customers. Stated intent to consolidate overstates real consolidation; require a signed pilot or budget commitment before underwriting attach above the floor.
+
+**Interview script — #1 assumption (dual-budget buyer / cross-sell attach)**
+Target: CPTO, or paired VP Eng + CPO, at a 200-5,000-employee software company.
+1. Walk me through how engineering-tooling budgets and product-analytics budgets are set and approved today. Who owns each?
+2. The last time a tool spanned both engineering and product needs, how did the purchase decision actually get made, and who signed?
+3. When you think about "release-to-adoption" as one workflow, is that a problem anyone in your org owns end-to-end today? Who?
+4. If a single platform joined what you ship to how it gets adopted, whose budget would fund it, and would that displace existing spend or require new money?
+5. What would have to be true for you to consolidate your feature-flagging and product-analytics spend onto one vendor?
+6. Where would this idea most likely die inside your organization, and who would object?
+7. If this existed today, what would you expect to pay, and against which budget line?
+
+**Sources**
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - framework for classifying risk type per assumption.
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - interview design around buyer jobs.
+- Leaders must Walk the Value Chain (Sean O'Neill): https://www.linkedin.com/pulse/leaders-must-walk-value-chain-sean-o-neill/ - direct-observation method for the coordination-pain workflow.
+- Hidden Revenue Leaks (Sean O'Neill): https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ - testing assumptions before underwriting.

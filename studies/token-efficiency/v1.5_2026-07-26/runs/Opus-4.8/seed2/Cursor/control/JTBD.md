@@ -1,0 +1,30 @@
+**Selected personas for JTBD deep dive** (B2B rule: 2 Buying Office, 2 User, 1 any; ordered by budget pool and pain intensity)
+
+1. **VP Engineering / Eng Director** (Buying Office) - owns the seat budget Cursor must convert and the ROI skepticism that gates expansion.
+2. **CTO / CIO** (Buying Office) - controls the enterprise budget and the governance/consolidation decision that decides Cursor vs the Microsoft bundle.
+3. **Senior/Staff Developer** (User, champion) - the highest-intensity pain and the engine of viral land and retention.
+4. **Agentic Tool Builder / Integration Engineer** (User, rising) - sits closest to the next budget pool (agent runtime) and the sharpest competitive attack surface.
+5. **Junior/Prosumer Developer** (User) - the highest-volume, lowest-ARPU funnel that feeds the bottom-up motion.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| VP Engineering / Eng Director | When I face a productivity mandate with flat headcount, I want to raise throughput with provable ROI, so I can justify the spend upward. | Anxiety about backing an unproven tool that gets cut; wants to be seen as the leader who modernized eng without reckless risk. | Already-budgeted Copilot seats plus manual cycle-time tracking; tolerates shadow Cursor use. | Hard ROI evidence (cycle-time, PR throughput) plus admin and security controls that survive procurement. |
+| CTO / CIO | When the board sets an AI-transformation mandate, I want a governable, non-locked-in AI dev platform, so I can show progress without governance blowback. | Fear of model lock-in and a public code-leak incident; wants to be seen as a forward but prudent steward. | Standardize on Microsoft/Copilot bundled with Azure and GitHub for single-vendor consolidation. | Privacy mode, data-residency/on-prem options, SSO, and proof Cursor beats the bundled default enough to break consolidation. |
+| Senior/Staff Developer | When I refactor across a large codebase, I want context-aware multi-file edits, so I can stay in flow and ship faster. | Frustration with context-switching and boilerplate; wants to be seen by peers as a high-leverage engineer. | Copilot autocomplete plus Claude/ChatGPT in a separate tab with manual copy-paste. | Already switched; retention hinges on Cursor staying ahead on agent quality vs Claude Code and Codex. |
+| Agentic Tool Builder / Integration Engineer | When I automate delivery, I want to wire Cursor agents into CI/CD and internal tools via API/MCP, so I can run autonomous tasks at scale. | Anxiety about governing unpredictable agent actions; wants to be seen as the pioneer who owns the agent runtime. | Stitch model-provider APIs (Claude Code, Codex) directly into scripts, bypassing the IDE entirely. | A robust programmatic surface plus agent audit/governance and parity with direct model-API access. |
+| Junior/Prosumer Developer | When I learn or build solo, I want affordable AI help that explains and writes code, so I can level up and ship without a team. | Cost anxiety; wants to feel capable and keep pace with senior peers. | Free Copilot tier, free ChatGPT, student plans. | Clear value over free tools at the $20/mo point; price-elastic and first to churn when budgets tighten. |
+
+**Agentic/Integration Note**
+
+The Agentic Tool Builder's job is only served if Cursor exposes a first-class API and MCP surface with agent-action governance, audit logs, and CI/CD hooks. When the product cannot be driven programmatically, this persona routes around the IDE and calls Anthropic or OpenAI model APIs directly, which both commoditizes Cursor to a UI layer and hands the emerging agent-runtime budget to the model providers that are also Cursor's suppliers. Owning the programmatic surface within 12 months is therefore a defensibility question, not a feature request.
+
+**Critical Assessment**
+
+For the User personas, the initiative is clearly solving the right problem: the developer's job (in-flow, codebase-aware multi-file editing) is genuinely met, which is exactly why land-and-retain works and the champion exists. The danger is that the most intense user job is now shifting to the Agentic Tool Builder, whose primary job (programmatic, governable agents) is precisely where model providers attack and where Cursor's surface is least mature, so the product risks excelling at yesterday's job while the budget migrates to tomorrow's. More acute: the renewal-controlling jobs belong to the Buying Office, and their primary jobs (provable ROI for the VP, governance and consolidation-avoidance for the CTO) are only partially served, because Cursor competes against a bundled default that already satisfies the CTO's one-vendor, one-throat-to-choke instinct. The mismatch is not that Cursor solves the wrong problem; it is that Cursor solves the champion's problem superbly and the buyer's problem incompletely, which is survivable only while developer love overrides procurement logic. The investment thesis turns on closing the buyer-governance gap and the agent-platform gap fast enough to hold the seat that controls the renewal, before Copilot's distribution or the model providers' direct access intercept it.
+
+**Sources**
+- Jobs To Be Done (Christensen): https://hbr.org/2016/09/know-your-customers-jobs-to-be-done (JTBD job-framing and switching-trigger structure)
+- When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ (agent-runtime value migration and supplier disintermediation risk informing the Agentic note and assessment)
+- Prior modules (ICP/Personas, Initial Framing) for persona definitions, budget-pool ordering, and competitive context

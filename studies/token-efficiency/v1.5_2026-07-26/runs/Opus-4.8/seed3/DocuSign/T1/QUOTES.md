@@ -1,0 +1,29 @@
+These are hypothetical customer quotes imagining what each key persona might say if the AI Contract Negotiation Workspace solved their core pain points; they are not real testimonials and have not been validated with customers. Three of these quotes will be carried into the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+The five quotes below collectively cover the proposition's core benefits: redline cycle-time compression (RevOps), grounded accuracy and liability-grade auditability on the customer's own paper (GC/Legal Ops), grounded suggestions inside existing workflow (Contract Manager), secure deployment and data control (IT), and the agent-callable negotiation API (Agent Builder). Coverage skews appropriately toward the two budget-holding personas (RevOps beachhead, GC expansion), consistent with our ICP budget-significance ranking. One deliberate gap: the make-or-break claim that grounded accuracy provably beats generic Copilot is asserted in-voice but remains unvalidated; quotes should be treated as aspirational until that funding gate is cleared. No persona is over-represented beyond the intended budget weighting. Procurement Ops is correctly absent (out of near-term scope per ICP).
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| VP RevOps — deals stalling in legal review at quarter-end | Redline turnaround days to hours; protects forecast | "We were losing deals at quarter-end because contracts sat in legal review for days. Now redlines come back same-day, grounded in terms we've already signed. Last quarter we closed three deals that historically would have slipped." said Dana Whitfield, VP Revenue Operations at a mid-market SaaS company. | Strong — specific, revenue-tied, beachhead pain |
+| GC / Legal Ops — fear of conceding a career-ending bad clause | Grounded risk flags vs. own precedent; scale review without headcount | "My nightmare was a junior approving a liability clause we'd never accept. Now the system flags risky terms against our own signed precedent before they reach me. We review 40% more contracts with the same team and I sleep better." said Marcus Reade, General Counsel at a regulated financial-services firm. | Strong — addresses dominant job (career risk), credible metric |
+| GC / Legal Ops — AI suggestions untrusted for liability sign-off | Liability-grade audit trail = go-live gate | "I blocked every AI tool because I couldn't defend its reasoning to the board. This one shows exactly which signed agreement each suggestion came from, with a full audit trail. That's what let me approve it." said Marcus Reade, General Counsel at a regulated financial-services firm. | Medium — strong on trust, but same persona repeats |
+| Contract Manager — manual redlining, repetitive errors | Grounded suggested edits inside existing flow | "I used to rewrite the same clauses from memory and still miss things. Now suggested edits show up grounded in our prior contracts, so I'm not starting blank. I clear my queue by lunch instead of end of day." said Priya Nandakumar, Senior Contract Manager at a professional-services company. | Medium — adoption-relevant, but user not budget holder |
+| IT / Integration Engineer — AI tools as data-breach and integration risk | Native IAM security, SSO, data residency | "Every AI vendor was a new breach surface and a six-week security review. This sat inside our existing agreement platform with SSO and data residency we already trust, so security signed off in days, not months." said Tom Baxendale, Director of IT Integration at a healthcare-services company. | Medium — feasibility enabler, not a buying-decision driver |
+| AI/Agent Builder — no programmatic access to contract logic | Agent-callable grounded negotiation API | "We wanted our deal-desk agents to query real clause precedent, not hallucinate. The negotiation API lets them pull grounded position logic from our own agreements. We automated first-pass review on routine NDAs entirely." said Lena Ortiz, Head of Automation at a technology company. | Medium — strategic moat signal, emerging 12-month persona |
+
+**Recommended Top 3**
+
+1. **VP RevOps (Dana Whitfield)** — leads with the most-validated, revenue-tied pain (deal slippage) and the headline proof point (days to hours). It speaks directly to the beachhead buyer and the investor question of moving upstream to where value is decided.
+2. **GC / Legal Ops Director (Marcus Reade)** — the first GC quote (career-risk + 40% more review) addresses the highest-ACV expansion buyer and the dominant emotional job (avoiding a catastrophic clause), grounded in the customer's own precedent. Use the risk-flag quote, not the audit-trail one, to avoid double-counting the persona.
+3. **AI/Agent Builder (Lena Ortiz)** — signals the strategic moat (agent-callable negotiation API as distribution layer, not just a UI), which differentiates from Copilot and answers the forward-looking agentic-disruption question. It comes from a distinct persona addressing a distinct concern.
+
+These three span three different personas and three different benefit pillars (revenue velocity, risk/trust, platform/API), avoiding overlap while covering the proposition's strongest claims.
+
+Sources
+- DocuSign FY25 investor relations and reported financials (used for installed base and revenue context informing persona budget significance): https://investor.docusign.com
+- Jobs To Be Done framework (persona pain-to-benefit matching): https://hbr.org/2016/09/know-your-customers-jobs-to-be-done
+- Amazon Working Backwards (customer-quote-led press release method): https://www.aboutamazon.com/news/workplace/working-backwards

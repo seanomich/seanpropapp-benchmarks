@@ -1,0 +1,33 @@
+NIHITO - Nothing Important Happens In The Office. These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive Summary.** We are validating whether Cursor's velocity-lift claim (more features merged per engineer) is real, measurable, and worth a premium over bundled Copilot, and whether grassroots developer love actually converts into governed enterprise contracts past the Security and Procurement veto. This matters because the entire est $9–10B valuation rests on prosumer-to-enterprise conversion and durable per-seat pricing, both unproven. The two-track approach validates early adopters first (weeks 1-4): velocity-mandate startups and scale-ups already expensing individual Cursor seats, who give fast product-market-fit signal and case studies. It then validates the Core TAM (weeks 3-8): mid-market and enterprise budget holders plus the gatekeepers who control the largest, most durable budget pools.
+
+**Top 5 Riskiest Assumptions to Validate**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Cursor produces a measurable, attributable velocity lift (est 28% features merged per engineer) that survives instrumentation. **[Desirability + Viability]** Both tracks. | The CFO-defensible ROI collapses; Cursor stays a developer-love anecdote, not a board-defensible purchase. Premium over Copilot evaporates. | Instrumented 60-day pilots with 4-6 early-adopter scale-ups already using Cursor; baseline vs. cohort on merged PRs, cycle time. Interview 5 churned/downgraded accounts. Behavioral, not stated. | At least 3 of 6 pilots show a double-digit, attributable lift the customer's own data confirms. Weeks 1-6. |
+| Grassroots adoption converts to paid Business/Enterprise contracts past Security and Procurement veto. **[Viability + Feasibility]** Core TAM. | The core thesis fails; bottom-up love never monetizes at enterprise scale; SOM and NRR assumptions are fiction. | Interview 8-10 VP Eng/CTOs and 6-8 Security/Procurement officers at orgs with existing Cursor expense-report sprawl. Probe SOC2, model routing, on-prem blockers. Competitor-customer interviews: 5 who chose Copilot. | 50%+ name a concrete path to standardize; gatekeepers cite no insurmountable blocker. Weeks 3-8. |
+| Enterprises will pay a premium over already-bundled, security-cleared Copilot. **[Viability]** Core TAM. | Pricing compresses toward the bundled incumbent; gross margin (already thinned by inference COGS) cannot sustain the valuation. | Van Westendorp / conjoint-style trade-off with 12-15 budget holders. Competitor-customer interviews with Copilot standardizers. Apply skepticism discount to stated WTP. | Budget holders accept a defensible premium tied to proven velocity ROI, not list price. Weeks 4-8. |
+| Cursor's proprietary models (Composer-class, fast-apply) stay near frontier and cut model dependence. **[Feasibility]** Core TAM. | Cursor remains a reseller of commoditizing third-party inference; margins compress toward Anthropic/OpenAI; moat fails. | Technical due diligence: benchmark Cursor proprietary vs. frontier on coding tasks. Interview Cursor platform engineers and 4-5 agentic tool builders on apply/edit quality. Behavioral usage telemetry. | Proprietary models handle a rising share of inference at near-frontier quality without churn. Weeks 2-8. |
+| A headless API / CLI surface is required to hold agentic builders against Claude Code and Codex CLI. **[Desirability + Feasibility]** Early Adopter. | Model providers disintermediate Cursor from supplier to substitute; CI-embedded seat expansion never materializes. | Interview 8-10 agentic tool builders and integration engineers, including 5 currently scripting against Claude Code / Codex CLI. Concept-test a documented Cursor headless surface. | Builders confirm they would adopt and pay for a unified GUI-plus-headless surface. Weeks 1-5. |
+
+**Evidence-type flags.** Assumptions 1 and 4 are validated behaviorally (pilot telemetry, benchmarks): highest-confidence. Assumptions 2, 3, and 5 lean attitudinal (interviews, stated WTP): treat as higher risk, discount stated willingness-to-pay by 30-50%, and convert to behavioral pilots (paid proof-of-concept contracts, live A/B on a headless beta) before underwriting the thesis. Validate locally per region; do not extrapolate North American buyer behavior to Europe or Asia.
+
+**Interview Script - Assumption #1 (velocity lift, the most devastating if wrong)**
+
+For a VP Eng / Eng Manager at an org already using Cursor informally:
+
+1. Walk me through the last time your team shipped a feature noticeably faster than expected. What actually changed in how the work got done?
+2. How do you measure engineering output today, if at all? What would your board or CFO accept as proof that a tool made your team faster?
+3. When your developers started using Cursor, what did you observe changed in their daily work, concretely, not impressions?
+4. If I asked you to prove Cursor lifted output, what data could you actually pull, and what would muddy that signal (new hires, easier roadmap, more headcount)?
+5. What would a velocity improvement need to be, in numbers, for you to standardize and pay for it org-wide over your current bundled option?
+6. Tell me about a tool your team loved that you still stopped paying for. What happened?
+7. If Cursor vanished tomorrow, what would your team do, and how much would it actually hurt?
+
+Sources:
+- [IDEO Desirability/Feasibility/Viability](https://designthinking.ideo.com) - risk-type classification of each assumption.
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - interview script design probing real jobs and switching triggers.
+- [Hidden Revenue Leaks: Test Your Assumptions](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - NIHITO discipline and behavioral validation over internal consensus.
+- [When Code Gets Cheap, What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - proprietary model/data flywheel as the moat being tested in Assumption 4.

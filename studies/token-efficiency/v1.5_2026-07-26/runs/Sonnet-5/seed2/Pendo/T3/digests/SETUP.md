@@ -1,0 +1,11 @@
+**DIGEST — Pendo/LaunchDarkly M&A Analysis**
+
+**Acquirer: Pendo** — Raleigh NC; founded 2013; B2B SaaS "product experience platform" (analytics, in-app guides/onboarding, feedback tool "Listen", free tier "Pendo Free" as PLG wedge). Buyer persona: Head of Product / VP Product Ops, mid-market–enterprise. Funding: Series F (2021), valuation ~$2.6B. Investors: Meritech, ICONIQ, Battery Ventures, Sapphire, General Catalyst. Competitors: Amplitude, Mixpanel, Heap (now owned by Contentsquare), Gainsight PX, Appcues; adjacent digital adoption platforms: WalkMe, Appcues.
+
+**Target: LaunchDarkly** — Oakland CA; founded 2014 by Edith Harbaugh & John Kodumal; feature-management/flagging category leader (progressive delivery, feature targeting, experimentation). Buyer persona: engineering leadership (VP Eng, platform teams) — NOT product management. Last valuation ~$3B (2021). Competitors: Split (acquired by Harness, 2024 — signals industry consolidation toward "flags + delivery platform" thesis), Statsig, Optimizely Feature Experimentation, Flagsmith, Unleash, GrowthBook.
+
+**Core Strategic Judgment**: Central open question is whether combining a PM-facing analytics tool with an engineering-facing delivery tool builds a defensible platform, or bolts together two products with mismatched buyers, architectures (client SDKs/edge evaluation vs. product telemetry), and sales motions. No incumbent currently spans both categories at scale — deal framed as genuine platform-adjacency bet, not response to an existing combined competitor.
+
+**Classification**: B2B, Digital, subscription/seat+usage SaaS (both cos). Analysis Shape = Repositioning within established category — Pendo moving from point-solution PLG analytics toward broader "product delivery and experience" platform; not new-demand creation.
+
+**Unknowns**: deal price/structure, LaunchDarkly ARR/NRR/customer overlap, integration roadmap, deal stage (LOI vs. hypothetical), evaluator persona. Competitor data unverified (no live web access; pre-cutoff knowledge).

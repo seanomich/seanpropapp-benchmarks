@@ -1,0 +1,21 @@
+**PITCH A - For engineering leaders adopting Cursor**
+
+Your competitors ship faster because their engineers have agentic leverage; yours are stuck with bundled autocomplete. Cursor turns frontier models into reliable, codebase-aware velocity: agents that reason across your whole repo, make multi-file changes, and run from first prompt to pipeline, with admin controls, analytics, and policy you can defend in a board review. Teams adopt Cursor bottom-up because engineers love it, then standardize because it measurably cuts cycle time per developer. Building this internally means chasing every model release and rebuilding the agentic flow your engineers already prefer. Copilot optimizes for generation; Cursor optimizes for governed, accountable velocity. Act before your rivals compound the lead.
+
+**#1 objection:** "Copilot is bundled, cheaper, and already approved through Microsoft."
+**Rebuttal:** Cheaper autocomplete that your engineers route around delivers no velocity, while Cursor wins the daily usage that actually moves cycle time. The defensible ROI is throughput per developer plus auditable agent governance, not the lowest per-seat line item.
+
+**PITCH B - For the PE board and shareholders**
+
+Cursor sits on a rare combination: genuine bottom-up love, a category-leading agentic UX, and est $500M–$1B run-rate reached in roughly two years. The funding ask backs the move from beloved editor to defensible platform: enterprise trust infrastructure (SSO/SCIM, zero-retention, on-prem and sovereign), a versioned programmable agent/CLI surface that becomes embedded pipeline infrastructure, and proprietary edit-acceptance data to fine-tune. That unlocks the est $6–9B enterprise pool currently gated by Microsoft lock-in and converts incremental prosumer spend into sticky, high-NRR enterprise logos. The return profile is land-and-expand compounding: prosumer virality feeds enterprise seat expansion, raising ARPU and exit multiple. New-logo potential spans 20K+ addressable enterprises plus regulated and sovereign buyers no model-owner CLI can credibly serve.
+
+**#1 objection:** "Cursor rents the frontier models it runs on, so model owners (Anthropic, OpenAI) can vertically integrate and crush margin and differentiation."
+**Rebuttal:** The defensible asset is not the model but the governed surface, the edit-acceptance telemetry, and the embedded pipeline dependency model owners cannot clone by shipping a CLI. This funding round exists precisely to convert today's usage lead into that proprietary, compounding moat before the layer beneath commoditizes.
+
+**On the core investor question: is this defensible as incumbents and model providers move in?**
+
+Partially today, and the thesis is binary on execution. Cursor's right to win is real but narrow: superior agentic UX and bottom-up pull that Copilot's bundled autocomplete and DIY rebuilds cannot match, since wiring raw frontier APIs captures maybe 70–80% of value but never the loved flow. The fragile flank is the model-owner agents (Claude Code, Codex, Amazon Q) attacking the exact Agentic Tool Builder persona where Cursor is least differentiated and holds no cost or model advantage. Pricing pressure on the est $300–600/developer/year monetization is plausible within 12 months; partial discovery displacement 12–24 months; full category displacement 2–3+ years and far from certain. Defensibility therefore is not a property Cursor has; it is one it must build, by closing three gaps before the window shuts: owned or fine-tuned models on proprietary edit-acceptance data, enterprise and sovereign deployment to reach the top budget pool, and a sticky versioned agent/CLI surface. Fund the company that is executing all three on a credible timeline; pass on the one still trading purely on UX delight.
+
+**Sources**
+- [When Code Gets Cheap, What Comes After SaaS? (Sean O'Neill)](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - value-stack and data-moat thesis behind the defensibility argument.
+- [Build vs Buy (Sean O'Neill)](https://www.linkedin.com/pulse/build-vs-buy-make-beer-taste-better-sean-o-neill/) - DIY-versus-adopt framing in Pitch A.

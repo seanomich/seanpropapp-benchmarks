@@ -1,0 +1,27 @@
+These are hypothetical customer quotes that imagine what Cursor's key personas might say if the proposition (a governed, model-agnostic AI development platform) actually solved their pain points. They are illustrative, not collected testimonials, and they describe the promised "Row B" state (governance, self-host, headless API) that is largely unbuilt today. Three of these quotes will be carried into the Future Press Release module.
+
+**Quote Coverage Assessment**
+The set covers the four core proposition benefits: velocity per engineer (VP Eng), governance and auditability (CISO, Platform Lead), codebase-aware ramp (Engineer), and programmatic/headless execution (Agentic Builder). Model-agnosticism is represented via the VP Eng cost quote. Coverage skews intentionally toward the two benefits that decide the investment thesis: enterprise governance (CISO/Platform) and the headless API (Agentic Builder), which are the unbuilt, durability-critical gaps. The beloved autocomplete experience is deliberately under-represented, consistent with positioning ("not selling the keystroke"). No persona is over-represented; VP Eng appears twice because two distinct pains (output, spend control) map to different benefits. Prosumer voice is omitted as low-ARPU and out-of-scope for an enterprise press release.
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| VP Eng — output flat under hiring freeze | More merged software per engineer | "We froze hiring but the roadmap didn't shrink, and the team was drowning. Six months on Cursor and our merged PRs per engineer are up 40 percent. The agent reads the whole repo, so people ship features instead of grep-ing for context," said Marco Brandt, VP Engineering at a B2B fintech scale-up. | Strong: concrete metric, real trigger, core benefit |
+| VP Eng — margin exposed to single model vendor | Model-agnostic, cost-governed | "I hated betting my dev workflow on one model vendor's roadmap and pricing. With Cursor we route to whichever model wins on cost and quality that quarter, and finance finally sees the spend. Switching models is a config change, not a migration," said Marco Brandt, VP Engineering at a B2B fintech scale-up. | Medium: differentiated, but model-choice value still emerging |
+| CISO — no audit trail or data isolation blocked rollout | Governance, audit, no-training guarantee | "I blocked the rollout for a year. No audit trail, no isolation, no proof our code wasn't training someone's model. The self-hosted deployment and SOC 2 controls changed that, so I co-signed enterprise instead of banning it," said Priya Nandakumar, CISO at a regulated healthtech firm. | Strong: names the gating blocker; this benefit is largely unbuilt |
+| Senior Engineer — slow ramp on unfamiliar codebase | Codebase-aware agent | "Onboarding onto a legacy service used to cost me two weeks of reading code I didn't write. Now the agent knows the repo better than the wiki does. I shipped my first real commit the same day I joined the team," said Tomas Larsson, Staff Engineer at a logistics SaaS company. | Strong: vivid pain, same-day measurable outcome |
+| Platform/DevEx Lead — shadow tool sprawl, no cost control | Standardized admin and usage governance | "Engineers were expensing AI tools on personal cards and I had zero visibility into cost or security. The admin console gave us one governed environment, SSO, and per-team usage caps. We cut redundant tool spend roughly 30 percent," said Aisha Okonkwo, Platform Lead at a digital-native retailer. | Strong: real sprawl pain, governance benefit, metric |
+| Agentic Tool Builder — coding only available inside editor | First-class headless API/CLI | "Our best automation lived trapped in a human's editor. We were copy-pasting agent output into CI by hand. The headless API let us invoke the same coding agent inside pipelines, so reviews and migrations now run unattended overnight," said Daniel Roth, Integration Engineer at a developer-tools startup. | Medium: high-value, but headless surface is unproven/unbuilt |
+
+**Recommended Top 3**
+1. **VP Eng (Marco Brandt)** — the budget holder articulating the board-level metric (merged PRs per engineer up 40 percent under a hiring freeze). This is the headline economic claim and the buyer the press release must convince.
+2. **CISO (Priya Nandakumar)** — directly answers the central thesis question (defensibility through governance) and converts the persona that gates enterprise NRR. It signals the proposition has crossed from beloved tool to enterprise-credible platform.
+3. **Agentic Tool Builder (Daniel Roth)** — represents the headless API, the single most strategic gap and the defense against model-provider disintermediation. Including it tells the market Cursor intends to own the control plane, not just the editor.
+
+These three span different personas (economic buyer, security gate, builder) and different concerns (velocity, governance, programmatic durability), avoiding overlap with the Engineer and Platform quotes.
+
+Sources
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - persona pain-to-benefit matching framework.
+- [Amazon Working Backwards](https://www.aboutamazon.com/news/workplace/working-backwards) - customer-quote convention for the forthcoming press release.
+- Prior modules (Positioning, ICP, JTBD, Competitive Landscape) - personas, benefits, and the unbuilt "Row B" caveat applied to quote realism.

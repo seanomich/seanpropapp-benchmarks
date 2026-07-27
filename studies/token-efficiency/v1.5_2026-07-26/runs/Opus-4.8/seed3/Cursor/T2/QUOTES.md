@@ -1,0 +1,29 @@
+These are hypothetical customer quotes imagining what each key persona might say if Cursor delivered on its proposition: more shipped output per engineer on a governed, context-aware surface. They are illustrative, not real testimonials. Three of these quotes will feed the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+The quotes cover the proposition's core benefits well: velocity lift (features merged per engineer), in-flow context-aware editing, fast onboarding, governance/auditability for procurement, and the unified GUI-plus-headless agent surface. The strongest proposition claim, proven velocity ROI that justifies displacing a bundled Copilot renewal, is represented by both buying-office personas, which is appropriate given that is the CFO-defensible thesis. One under-represented benefit is reduced model-dependence / proprietary-model cost advantage, which is an investor-facing point rather than a customer-felt one, so its absence from customer voice is correct. The prosumer developer is intentionally limited to one row to avoid over-indexing on the lowest-willingness-to-pay segment, consistent with the positioning decision to not lead with autocomplete. No persona is over-represented; the veto persona (Security/Procurement) is included because it gates enterprise revenue.
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| VP Eng / CTO, enterprise. Board demanding more output per engineer; unproven ROI | Measurable velocity lift on a governed surface | "Our board wanted more shipped per engineer and I had no lever. After standardizing on Cursor, features merged per engineer rose 28% in two quarters, and I could prove it in the dashboard, not just anecdotes," said Priya Raman, CTO at a publicly listed fintech. | Strong: ties to board metric, specific number, CFO-defensible |
+| VP Eng / CTO, enterprise. Security review and vendor risk vs Microsoft | Auditable governance and trust layer | "I assumed only Copilot would clear our security review. Privacy mode, SSO, and full audit logging got Cursor through procurement in six weeks, and my engineers actually wanted it," said Priya Raman, CTO at a publicly listed fintech. | Medium: governance still maturing, claim is aspirational per positioning |
+| Eng Manager, startup/scale-up. Hitting roadmap without hiring | Day-one productivity per developer | "We were three sprints behind and could not hire fast enough. Cursor got new engineers productive in unfamiliar repos in days, not weeks. We shipped the release without adding headcount," said Tomas Lind, Engineering Manager at a Series B logistics startup. | Strong: concrete outcome, avoids-hiring is a real budget pain |
+| Eng Manager, startup/scale-up. Seat sprawl, justifying cost over bundled Copilot | Consolidated, cost-justified tooling | "Cursor cards kept showing up on expense reports and I could not see the value. Once we consolidated to one Business contract, per-engineer output justified the seat cost over our bundled option within a month," said Tomas Lind, Engineering Manager at a Series B logistics startup. | Medium: ROI window plausible but unproven at scale |
+| Individual prosumer developer. Context-switching, slow autocomplete | In-flow, context-aware multi-file editing | "I lost hours bouncing between a chat tab and my editor. Cursor understands the whole codebase and edits across files in flow, so I stay in the work. I would not go back to copy-pasting," said Dev Okafor, Senior Engineer at a SaaS scale-up. | Strong: authentic developer voice, real felt pain |
+| Agentic Tool Builder / integration engineer. Editor-bound tools, no headless surface | Unified GUI-plus-headless agent surface | "I was scripting everything against raw model CLIs because our IDE could not run agents in CI. Cursor now drives the same agents headlessly in our pipeline and in the editor, so I stopped maintaining two stacks," said Mara Devlin, Platform Engineer at a developer-tools company. | Medium: most exposed flank; benefit depends on API maturity |
+| Security / Procurement officer. Code leaving perimeter, data-leak risk | Verifiable governance and approval confidence | "Every AI coding tool was a no from me over data handling. Cursor's SOC2, model-routing transparency, and privacy mode let me approve it without owning a breach risk. I became the enabler, not the blocker," said Anil Verma, Head of Security at an enterprise insurer. | Medium: gatekeeper trust is aspirational, air-gapped needs still unmet |
+
+**Recommended Top 3**
+
+1. **VP Eng / CTO, enterprise (Priya Raman)**: the velocity-lift quote, because it directly proves the CFO-defensible thesis (features merged per engineer) that the entire positioning rests on and that justifies displacing a Copilot renewal.
+2. **Eng Manager, startup/scale-up (Tomas Lind)**: the day-one productivity quote, because it represents the proven revenue engine, speaks to the avoid-hiring pain, and comes from a different budget tier and concern than the CTO.
+3. **Individual prosumer developer (Dev Okafor)**: the in-flow editing quote, because it is the most authentic, least marketing-polished voice and captures the bottom-up developer love that seeds enterprise adoption, a distinct persona and concern from the other two.
+
+These three span different personas (executive buyer, team buyer, end user) and different concerns (board-level ROI, roadmap delivery without hiring, daily developer experience), avoiding overlap while covering the proposition's strongest benefits.
+
+Sources:
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - persona pain-to-benefit matching for quote construction.
+- [Amazon Working Backwards](https://www.aboutamazon.com/news/workplace/working-backwards) - customer-quote convention for press-release development.

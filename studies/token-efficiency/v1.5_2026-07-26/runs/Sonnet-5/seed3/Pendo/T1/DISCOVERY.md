@@ -1,0 +1,30 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses must be validated with real prospects and clients, not internal consensus. The press release is a hypothesis document, not a strategy document. Every claim in it must be tested with people who would actually pay for this.
+
+This plan validates whether Pendo+LaunchDarkly's unified schema thesis is real demand or an internal narrative, since the deal's platform-multiple valuation case depends entirely on it. The single largest risk, repeated across every prior module, is that the LaunchDarkly budget holder (VP Eng/CTO) has no felt need for Pendo and may churn rather than adopt, turning a platform story into a customer-count roll-up. The two-track approach sequences Early Adopter validation (Growth/Data Analyst and CPO personas already showing organic pull for unified data) in weeks 1-4 to generate fast signal and case studies, then uses that evidence to de-risk Core TAM validation (Enterprise SaaS, platform-eng/DevOps expansion) in weeks 3-8, where the larger PE investment thesis actually lives.
+
+**Top 5 Riskiest Assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach | Success Criteria & Timeline |
+|---|---|---|---|
+| (Track: Both) VP Eng/CTO will not churn LaunchDarkly to Statsig, Split, or homegrown flags post-acquisition. **[Desirability + Viability]** | Deal reads as customer-count roll-up; retention (not growth) becomes the story; multiple-expansion thesis fails. | 15-20 interviews with existing LaunchDarkly CTOs/VP Eng (incl. churned-to-competitor accounts). Ask directly about acquisition reaction, not hypothetically. | Under 15% state likely/certain switch intent within 90 days of announcement. Weeks 1-3. |
+| (Track: Both) Unified schema (flag+experiment+adoption+revenue in one ledger) can ship as one integrated system within 12-18 months, not two stitched SKUs. **[Feasibility]** | "Platform" narrative collapses into "bundle"; JTBD "two no's" risk materializes; core differentiation vs. Optimizely/Statsig disappears. | Engineering feasibility review with Pendo/LaunchDarkly platform architects; concept test (clickable prototype) with 10 PM+eng pairs; competitor teardown (Statsig's existing unified schema). | Architecture review confirms single-schema MVP feasible in 9-12 months with named dependencies. Weeks 1-6. |
+| (Track: Early Adopter) CPO and Growth/Data Analyst personas will actively request and adopt the unified layer, not just tolerate it as a nice-to-have. **[Desirability]** | Beachhead segment (mid-market PLG) fails to convert; no case studies to carry into Core TAM pitch; early-adopter thesis was wishful reading of existing Pendo usage data. | Direct interviews with 12-15 existing Pendo CPOs/analysts (mix of high and low engagement accounts); cohort analysis of current Pendo+LaunchDarkly co-owned accounts' actual usage patterns, not survey intent. | 8+ of 15 rank unified schema as top-3 priority unprompted; behavioral cohort data shows manual cross-tool workarounds already in use. Weeks 1-4. |
+| (Track: Both) Customers will pay incremental price for the unified layer without perceiving it as a "PM tax" that triggers discount demands. **[Viability]** | ASP dilutes; SOM ($40-60M) becomes unreachable even if adoption succeeds; unit economics of the deal thesis break. | Pricing/conjoint-style concept test with 15-20 prospects across both existing bases; review actual renewal negotiation data (not stated WTP) from recent Pendo/LaunchDarkly deals. | Net-new ARR from unified add-on exceeds 60% of quoted list price on average, with under 20% requiring bundling discounts. Weeks 4-8. |
+| (Track: Core TAM) Enterprise SaaS and platform-eng/DevOps segments (Low-Medium access today per Market Sizing) can be converted via combined GTM beyond the mid-market cross-sell base. **[Viability]** | Core TAM ($3.5-4.5B) stays theoretical; growth ceiling hits at initial installed base; PE thesis of durable multi-year growth doesn't hold. | Interviews with 10-12 enterprise/platform-eng prospects who evaluated but did not buy Pendo or LaunchDarkly; win/loss analysis on recent enterprise deals from both companies. | 40%+ of interviewed prospects identify unified schema as a reason to re-engage; at least 3 pipeline opportunities sourced. Weeks 5-8. |
+
+Every attitudinal finding above (stated interest, stated WTP) should be treated as directional only; apply a 30-50% skepticism discount to any stated willingness-to-pay figure and prioritize the cohort/usage-data and win/loss evidence over interview sentiment wherever both are available.
+
+**Interview Script: VP Eng/CTO churn risk (most devastating if wrong)**
+
+1. Walk me through how you first heard about the Pendo acquisition of LaunchDarkly, and what your first reaction was.
+2. What does LaunchDarkly need to keep doing exactly as it does today for you to feel comfortable staying?
+3. Have you evaluated or piloted any alternative flagging tools in the past 12 months? What prompted that?
+4. If Pendo tried to bundle product analytics features into your LaunchDarkly renewal, how would you and your team respond?
+5. What would a "PM-led" product decision layered on top of your infrastructure need to prove before you'd trust it?
+6. Who else on your team would need to weigh in before you'd consider switching providers, and what would trigger that conversation?
+7. If nothing about your day-to-day API, SDK, or latency changed for 18 months, would that be sufficient reassurance, or is there something else you'd need to see?
+
+**Sources**
+
+- Christensen, Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - framing for interview script and assumption prioritization
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - risk classification framework applied to each assumption

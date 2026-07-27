@@ -1,0 +1,20 @@
+**ICP Definition**
+
+Target organizations: Mid-market to enterprise companies (500+ employees, $100M+ ARR) with complex, high-volume contract workflows. Primary verticals: technology, financial services, healthcare, pharmaceuticals, manufacturing. Geography: North America and EMEA (80% of TAM). Trigger events: contract cycle bottlenecks (legal review delays >2 weeks), high deal loss rates tied to negotiation friction, recent M&A integration requiring contract harmonization, or new regulatory requirements (data residency, compliance) driving contract review velocity.
+
+Budget holder: Chief Legal Officer or General Counsel (enterprise legal segment); Chief Procurement Officer or VP Procurement (procurement segment); Chief Commercial Officer or VP Sales (sales operations). Buying decision typically joint with Finance (cash flow impact) and IT (integration, data governance).
+
+**Personas Table**
+
+| Persona (Role, Buy Influence) | Key Jobs & Pain Points | Fit (1-5) |
+|---|---|---|
+| **General Counsel / Chief Legal Officer** (Buying Office, High) | Accelerate contract review cycles; reduce legal review time from 2–4 weeks to days; mitigate compliance risk in high-volume vendor/customer agreements | 5 - largest budget pool ($250–$400M segment); core platform use case; direct authority |
+| **VP / Chief Procurement Officer** (Buying Office, High) | Shorten vendor negotiation cycles; standardize T&Cs across supplier base; reduce manual back-and-forth on payment terms, SLAs, indemnities | 5 - second-largest segment ($150–$200M); direct pain point; cost savings driver |
+| **VP Sales / Chief Commercial Officer** (Buying Office, High) | Accelerate commercial negotiations; reduce deal-cycle time; provide sales teams AI-powered counteroffers and playbooks; increase win rates on complex deals | 4 - third-largest segment ($100–$150M); indirect pain point; adoption requires sales leadership sponsorship |
+| **M&A Director / VP Corporate Development** (Buying Office, High) | Rapidly review and harmonize contracts post-acquisition; validate deal terms; manage competing legal standards across merged entities | 4 - smaller audience (2K–4K orgs), but highest ACV ($200–$500K); time-critical use case; narrow vertical |
+| **Contract Manager / Negotiator** (Key User, High) | Reduce manual contract drafting and redline cycles; receive AI-generated counteroffers; accelerate time-to-signature for routine contracts | 5 - daily user across all segments; direct pain point (40–60% of deal-cycle time spent in negotiation phase) |
+| **Integration Engineer / AI Developer** (Agentic, Medium) | Embed AI contract negotiation into procurement workflows via APIs; deploy autonomous agents for routine vendor/customer agreements; integrate DocuSign data into RPA/AI workflows | 3 - emerging; AI agents in contracts are nascent but growing; critical for platform moat in 12+ months; programmatic adoption still unproven |
+
+**Who Are We Missing?**
+
+We may underweight **Finance and Treasury personas** - they approve contract terms with cash-flow impact, payment terms, and working-capital implications, and often represent a second veto gate if legal or procurement overlook financial risk. Additionally, **Compliance and Risk officers** in regulated industries (healthcare, financial services, pharmaceuticals) have contractual authority over data-handling, indemnity clauses, and audit-trail requirements, and may reject AI-generated contract language if it lacks sufficient transparency or provenance logging for audits. Finally, **external counsel** (law firms negotiating on behalf of corporate clients) represent a significant adjacency if positioned as a service-delivery tool rather than current incumbent-only model, though sales motion would differ from direct enterprise GTM. Cultural adoption risk is also underestimated: **risk-averse legal teams skeptical of AI-generated contract terms** may slow adoption despite operational benefits, particularly in highly regulated industries where legal liability concerns predominate.

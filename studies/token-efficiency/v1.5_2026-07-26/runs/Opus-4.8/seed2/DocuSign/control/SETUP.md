@@ -1,0 +1,17 @@
+**(a) Company and initiative understanding**
+DocuSign is a B2B, subscription-driven SaaS company (est $3B revenue, FY ending Jan 2025; roughly 95%+ subscription, low single-digit to high-single-digit growth). Its core franchise remains e-signature, a category it created and still dominates, but growth has matured and the market reads it as a single-product company facing commoditization. The strategic response is Intelligent Agreement Management (IAM), launched 2024, repositioning DocuSign from "sign here" to managing the full agreement lifecycle. The 2024 Lexion acquisition added AI contract intelligence. The **AI Contract Negotiation Workspace** initiative extends this thesis upstream: capturing the drafting, redlining, and negotiation phase where contract terms (and economic value) are actually decided, not just executed. The investor question (can DocuSign become central to contract decision-making, not just signature) is precisely the bet that justifies a re-rating from a mature e-sign utility to an agreement-platform compounder.
+
+**(b) Competitor research note**
+No competitor URLs were provided and web search was unavailable in this session, so the following draws on my own knowledge (training cutoff Jan 2026); treat specifics as needing verification. The contract negotiation / CLM space already has entrenched players: **Ironclad** (workflow-led CLM, strong mid-market/enterprise legal ops), **Icertis** (enterprise CLM, deep ERP/procurement integration), **Sirion** and **Agiloft** (enterprise CLM), **Conga** (CPQ-to-contract), **LinkSquares** and **Juro** (mid-market, AI-native drafting/repository), and **Evisort** (AI contract intelligence, acquired by Workday in 2025). The sharpest threat to a negotiation workspace is not a pure CLM rival but **Microsoft Word + Copilot**, since negotiation happens in Word today, plus legal-AI entrants (**Harvey, Spellbook, Robin AI, LegalOn**). **Adobe Acrobat Sign** pressures the signature base, not negotiation.
+
+**Input Information Key Unknowns**
+- Latest verified revenue split: enterprise/commercial direct vs. self-service web, and CLM/IAM contribution vs. core e-sign (unverified here).
+- Whether this initiative is a funded product, a roadmap concept, or an acquisition thesis (e.g., build on Lexion vs. buy a negotiation vendor).
+- Target buyer for the negotiation workspace: in-house legal (GC/legal ops) vs. procurement vs. sales/revenue ops, as this reshapes ICP and competitor set.
+- Whether the actual competitor URLs intended differ from those inferred above.
+- Geographic and segment focus (US enterprise vs. global mid-market) and any partnership/OEM relationships (e.g., Microsoft, Salesforce, Workday) that are distribution vs. marketing.
+
+**(d) Business model classification**
+**B2B / Digital / Subscription / Established-sector competition (with a repositioning overlay).** B2B: sold to legal, procurement, and revenue teams. Digital: software is the product. Subscription: near-entirely SaaS seat/envelope-based recurring revenue. Established-sector competition: the contract negotiation/CLM category already exists with defined incumbents and budget lines, so DocuSign wins on an existing value curve rather than creating new demand; for DocuSign specifically it doubles as a repositioning from signature toward decision-making.
+
+**Use Case:** New Product Idea Analysis

@@ -1,0 +1,25 @@
+**Selected personas for JTBD deep dive** (B2B rule: 2+ Buying Office, 2+ User, 1 any; prioritized by budget pool size and pain intensity):
+
+- **VP Engineering / Platform** (Buying Office): funds LaunchDarkly, anchors the engineering wallet and the combined deal's defensive logic.
+- **CPO / VP Product** (Buying Office): funds Pendo, the second wallet the bundle must win to validate the multi-persona thesis.
+- **CPTO / GM Product-Eng** (Buying Office, the swing): the convergence buyer whose single budget the entire acquisition thesis depends on.
+- **Senior / Growth PM** (User): highest-frequency experimentation user; where the combined surface could create genuinely new value.
+- **Platform / DevEx Engineer** (User): daily LaunchDarkly user whose embedded integration drives retention and switching cost.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| VP Engineering / Platform | When I ship to production, I want to decouple deploy from release and contain blast radius, so I can roll out safely and kill bad changes instantly. | Eliminate 2am outage dread; be seen as the leader who ships fast without breaking prod. | LaunchDarkly already (incumbent), homegrown flags, or staged-environment gating. | A severe rollout incident, or a bundle that cuts cost while adding analytics eng currently lacks. |
+| CPO / VP Product | When I greenlight a feature, I want to tie its rollout to adoption and outcomes, so I can prove product ROI to the board. | Kill the anxiety of shipping into a black hole; be the data-driven CPO, not the gut-feel one. | Pendo for analytics/guides, run separately from eng's flags; manual stitching of release to impact. | A unified release-to-impact view no point tool offers; co-terminus renewal opening a bundle conversation. |
+| CPTO / GM Product-Eng | When I own the full lifecycle, I want one platform spanning build-release-measure, so I can cut vendor sprawl and connect disconnected data. | Eliminate fear of integration debt and PM-vs-eng finger-pointing; be the leader who consolidated the stack. | Separate LaunchDarkly + Pendo + experimentation contracts wired by internal glue code. | Single-vendor TCO case plus a credible integrated roadmap; a top-down consolidation mandate. |
+| Senior / Growth PM | When I test an idea, I want to run experiments and read results without an engineering bottleneck, so I can iterate fast. | Avoid looking dependent on eng; be the PM who ships winning experiments. | Ad hoc A/B via eng tickets, or standalone Optimizely/Statsig. | A self-serve experimentation surface unifying flags and analytics in one workflow. |
+| Platform / DevEx Engineer | When I wire features into CI/CD, I want reliable SDKs and targeting rules, so I can integrate once and not babysit it. | Avoid blame for fragile pipelines; be the engineer who made rollouts boringly reliable. | LaunchDarkly SDKs already embedded; custom targeting logic in-house. | High switching cost makes this a retention asset; only churns if integration degrades post-merger. |
+
+**Critical Assessment**
+
+The genuinely unmet job here belongs to the CPTO: closing the loop from release to measured impact across a fragmented build-release-measure stack. That is real, but it is also the weakest-footing persona, because it exists mainly in larger orgs and the single-budget convergence it implies is assumed, not proven (the central risk flagged in prior modules). The two anchor buyers who actually hold budget today, VP Engineering and CPO, each have their primary job already competently served by the standalone tool they currently fund: the acquisition does not make "contain blast radius" or "prove feature ROI" dramatically better on its own. It only creates new value if integration delivers the unified release-to-impact loop, which is precisely the hard, unproven, multi-year part of the thesis. The most promising net-new value sits with the Growth PM's experimentation job, yet that is exactly the ground where Statsig already converged analytics, flags, and experimentation in one product and now sits inside OpenAI. The honest read: the deal addresses a structural lifecycle gap that is real but secondary to each buyer's most intense job, and it risks building a bundle optimized for a convergence buyer who may never control one wallet, while the deepest pains stay solved separately and cheaply.
+
+Sources:
+- [Jobs To Be Done (Christensen)](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - JTBD situation-motivation-outcome and emotional/social job framing
+- Prior modules: Ideal Customer Profile (persona roster, buy influence, budget split), Initial Framing (dual-buyer friction, Statsig convergence), Market Sizing & TAM (segment budget pools, convergence risk)

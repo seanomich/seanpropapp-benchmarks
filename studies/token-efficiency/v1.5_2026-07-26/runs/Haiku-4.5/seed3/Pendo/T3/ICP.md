@@ -1,0 +1,22 @@
+**ICP Definition**
+
+Target organizations have 50+ engineers with distributed product development and feature velocity requiring safe, controlled rollouts. They invest in both analytics to understand user behavior and feature management to decouple code deployment from feature release. Critical insight for investor: Pendo's buyer (VP Product / Analytics-centric) and LaunchDarkly's buyer (CTO/VP Engineering / Infrastructure-centric) typically operate in separate budget silos. Consolidation success hinges on whether these two buyers can be reached through a unified commercial motion or whether separate sales campaigns are required. Buying offices: Engineering leadership (CTO/VP Eng) and Product leadership (VP Product). Geographic priority: North America (60%), Western Europe (25%). Trigger: scaling beyond 3-4 simultaneous feature releases per week, post-acquisition integration, or regulatory/compliance audit trail requirements.
+
+**Personas Table**
+
+| Persona (Role, Influence) | Key Jobs & Pain Points | Fit Score |
+|---|---|---|
+| **VP/CTO (Buying Office, High)** | Infrastructure platform consolidation; risk mitigation on failed rollouts; deployment safety. Pain: managing 8-10 point solutions, compliance audit trail gaps, on-call incidents from uncontrolled releases. | 5 - Controls infrastructure and platform engineering budget. LaunchDarkly buyer. Consolidation motivation. |
+| **Senior/Staff Engineer or Platform Lead (Key User, High)** | Safe feature rollout with minimal blast radius; CI/CD pipeline integration; flag management across services. Pain: legacy flag systems, flag drift and technical debt, slow incident response. | 5 - Daily LaunchDarkly user; primary internal advocate. Tight feedback loop with CTO. |
+| **VP/Director of Product (Buying Office, High)** | Data-driven experimentation; user behavior insights; rapid A/B testing. Pain: slow iteration due to manual test setup, inability to correlate feature adoption with engagement. | 5 - Pendo core buyer. Orthogonal to engineering buyer; separate budget authority. |
+| **Product Analytics or Growth Engineer (Key User, Medium-High)** | Segment-level feature adoption metrics; self-serve experimentation dashboards. Pain: manual data workflows, inability to isolate feature impact from confounds. | 4 - Bridges analytics and feature domains; sees unified platform value. Secondary user of both platforms. |
+| **DevOps/Platform Engineer (Key User, Medium)** | Infrastructure as Code integration (Terraform, K8s); API reliability; performance at scale. Pain: managing flags across multiple systems; integration complexity. | 3 - Influences platform selection if integration is friction-heavy. Secondary to Staff Eng. |
+| **Enterprise Architect or Technical Program Manager (Buying Office, Medium)** | Regulatory compliance (audit trails, change logs); cross-functional feature release coordination. Pain: manual sign-off workflows; inability to track who changed what and when. | 3 - High-influence in regulated industries (fintech, healthcare). Underrepresented in Pendo/LaunchDarkly bases. |
+
+**Who Are We Missing?**
+
+Investor perspective - Buying office adjacency risk: The core risk is structural, not tactical. VP Product (Pendo buyer) and CTO/VP Eng (LaunchDarkly buyer) sit in different budget silos and report to different C-suite leaders. Cross-sell assumes these two buyers converge on a unified platform decision, but historical SaaS evidence suggests infrastructure buyers and product buyers often work independently. If customer overlap is below 15% (vs. projected 25-35%), the "consolidation" thesis becomes "selling a new product to existing customers"—a harder, slower motion that requires separate sales plays, distinct business cases, and extended sales cycles.
+
+Emerging agentic relevance: AI agents are unlikely to commoditize feature flag infrastructure within 12 months. Flags are developer tools, not user-facing products. However, monitor whether multi-tenancy and multi-flag orchestration (agents invoking multiple flags per request) becomes a new use case. Low priority vs. traditional GTM execution risk.
+
+Adjacent personas worth prospecting: Technical Program Managers coordinating feature releases across distributed teams, and Enterprise Architects in regulated industries (fintech, healthcare, government) with mandatory change control and audit requirements. These personas drive decision-making but are under-represented in current sales patterns; prospecting efforts could unlock revenue in compliance-heavy verticals.

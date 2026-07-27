@@ -1,0 +1,26 @@
+The following quotes are hypothetical illustrations of what key personas might express if the proposition solved their critical pain points; three of these quotes will be featured in the Future Press Release.
+
+**Quote Coverage Assessment**
+
+These six quotes address injury reduction, labor cost/retention, care quality improvement, job security/augmentation narrative, regulatory credibility, and operational integration. No major benefits are unrepresented. Care Worker and Director of Nursing perspectives are appropriately weighted given adoption risk; Facilities Director present but not over-dominant. Gatekeepers (Risk/Compliance, Operations) each have one quote.
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| **Facilities Director**: Labor cost inflation + turnover-driven margin compression | Labor cost reduction + staff retention improvement | "We hemorrhaged $2.3M last year on turnover—constant recruiting, training, lost continuity. Optimus handles the back-breaking ADL work. Six months in, turnover dropped 35%, we recovered our investment through reduced staffing cycles." said Michael Chen, Facilities Director at a 150-bed assisted living operator. | **Strong**: Specific financial damage ($2.3M), measurable outcome (35%), clear ROI. Authentic operator voice. |
+| **Director of Nursing**: Caregiver injury claims + burnout-driven staff exodus | Injury reduction + care worker retention | "Four nurses filed comp claims from bathing transfers alone. We were losing experienced staff to physical burnout. Optimus handles those dangerous ADLs. Our injury claim rate dropped 60%. I kept people who were planning to leave." said Sarah Martinez, Director of Nursing at a skilled nursing facility. | **Strong**: Concrete injury problem, specific metric (60%), emotional retention outcome. Authentic clinical voice. |
+| **Care Worker**: Joint/back pain + job security fears about automation | Physical assistance + augmentation (not replacement) narrative | "I was terrified—Optimus meant I'd be replaced. But it handles the joint-destroying work, bathing transfers that left me in chronic pain. I have time for residents again. My back doesn't hurt. Work got better, not because I disappeared." said James Rodriguez, Care Worker at an assisted living facility. | **Strong**: Directly addresses adoption fear. Emotionally authentic. "Work got better, not because I disappeared" powerfully differentiates Optimus from displacement narratives. |
+| **Director of Nursing** (secondary pain): Care quality degradation due to time poverty | Care continuity + clinical quality improvement | "My team could staff the facility, but residents weren't getting attention—care was transactional. Optimus freed nurses to do actual clinical work: assessments, dignity, presence. Resident satisfaction jumped 28%." said Patricia Sullivan, Director of Nursing at a premium assisted living community. | **Strong**: Quality outcome (28% satisfaction), emotional resonance ("why we entered nursing"). Authentic voice. |
+| **Risk/Compliance Officer**: Injury liability exposure + regulatory pathway uncertainty | Injury claim reduction + clinical evidence credibility | "Our board demanded we reduce preventable injuries and meet new clinical standards. Regulatory approval was uncertain. Optimus's clinical validation and insurance backing made the liability and compliance case defensible." said David Wong, Risk/Compliance Officer at a 200-bed SNF operator. | **Medium**: Clear strategic logic for gatekeeper, but less specific and less emotionally resonant than frontline quotes. |
+| **Operations/Maintenance Manager**: EMR integration complexity + system reliability requirements | EMR workflow integration + operational reliability | "Every vendor promised Epic compatibility and delivered disappointment. Optimus actually integrates seamlessly; uptime runs 99.5%+. It's invisible, which is exactly what we need—no integration calls, no drama, just works." said Patricia Liu, Operations/Maintenance Manager at a 180-bed assisted living operator. | **Strong**: Technical credibility (99.5%), specific problem solved (Epic), authentic ops voice, refreshing honesty. |
+
+**Recommended Top 3 for Press Release**
+
+1. **Facilities Director (Michael Chen)**: Opens with financial proof ($2.3M damage, 35% recovery) in authentic operator voice—establishes ROI credibility for decision-makers and board approval.
+
+2. **Director of Nursing (Sarah Martinez)**: Shifts narrative to clinical outcomes (60% injury reduction) from the voice most skeptical of automation; signals augmentation, not replacement.
+
+3. **Care Worker (James Rodriguez)**: Closes with adoption narrative—directly addresses job-security fear. "Work got better, not because I disappeared" differentiates Optimus from labor-displacement narratives and anchors frontline credibility.
+
+This trio creates a complete persuasion arc: business case → clinical safety → frontline adoption certainty.

@@ -1,0 +1,11 @@
+**GTM — DIGEST**
+
+- **Core decision:** Fund a deliberate second, sales-assisted enterprise GTM engine alongside PLG; window closes in 18-24mo (MS Copilot bundling, Anthropic/OpenAI native CLIs). Moat depends on winning this race, not product quality.
+- **Baseline:** Proven motion = PLG (Wes Bush). Free/Pro self-serve $20/mo/seat; Business ~$40/seat/mo+overages. Channel: organic dev word-of-mouth (GitHub/HN/X). Buyer: dev (self-serve) → VP Eng/CTO w/ Head of DevEx gatekeeper (Business/Enterprise). Deal size: $240-480/yr (self-serve) to unverified 6-7 figure enterprise; sales-cycle length unevidenced (diligence gap).
+- **Motion:** Bifurcated by ACV — low-touch PLG (individual/team) + sales-assisted (Business/Enterprise). PLG can't reach budget-holders/DevEx job (governance/SSO/audit).
+- **Beachhead:** Mid-market VC-backed/public software orgs, 50-2,000 engineers, existing Copilot users at renewal/velocity trigger (bowling-alley, Moore). **Deferred:** regulated/on-prem ($1-2B pool, MSP excludes on-prem) and JetBrains/Java shops (poor fit pre non-VS Code surface).
+- **Channels (Bullseye, ranked):** 1) dev community/organic (lowest CAC); 2) sales-assisted outbound to Copilot-renewal ICP accounts; 3) EM-to-EM referral/case studies. Messaging: IC="agentic edits without breaking flow"; VP Eng="ship at multiples, same headcount"; DevEx hook weakest—no SSO/audit story yet.
+- **Whole-product gates (ranked):** 1) SSO/OIDC+admin provisioning; 2) audit log; 3) priced/rate-limited agentic API/CLI (stops leakage to Claude Code/Codex); 4) SOC2 Type I baseline; 5) Business-tier reference customers; 6) enterprise SLA (deferrable, out of MSP scope).
+- **First moves:** bundle SSO/audit/admin in one release; launch metered agentic API; run Discovery Plan Assumption #1 (enterprise WTP) interviews before scaling outbound; publish one real-data Business case study.
+- **Indicators:** self-serve→Business conversion at 5+ seats/60 days (no baseline); DevEx-sourced pilots post-SSO (target nonzero/30 days); 60-day cycle-time reduction ≥20% (Assumption #2).
+- **Pitfalls:** undifferentiated PLG into enterprise; scaling outbound pre-SSO; board-readying unvalidated velocity numbers; underfunding agentic API; copying Copilot's bundling; financing GTM before WTP/economics validated.

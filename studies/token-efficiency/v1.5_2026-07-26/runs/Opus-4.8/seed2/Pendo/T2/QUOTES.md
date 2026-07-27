@@ -1,0 +1,25 @@
+These are hypothetical customer quotes imagining what each key persona might say if the combined Pendo + LaunchDarkly platform delivered on its proposition. They are illustrative, not validated testimonials. Three of these quotes will be carried into the Future Press Release module.
+
+**Quote Coverage Assessment**
+The quotes collectively cover the deal's three core benefit pillars: the governed release-to-adoption loop (CPTO and VP Product), release safety with measured outcomes (VP Engineering), the unified flags-plus-analytics experimentation pipeline (Growth Lead), and the headless, agent-callable control surface (Developer). One benefit is deliberately under-weighted: vendor consolidation and cost rationalization (CFO/Procurement), because that buyer is an enabler, not a champion, and a procurement quote would dilute the product story. The highest-pain personas (VP Engineering, Developer) are represented as retention-and-trust voices rather than pure praise, which is honest given the prior JTBD finding that the acquired base experiences this deal as a risk first. No persona is over-represented; the consolidated CPTO buyer leads because the entire thesis rests on it. Caveat for investors: these quotes assume the single consolidated budget materializes, which remains attitudinal, not behaviorally proven.
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| CPTO / Product Ops: fragmented data, tool sprawl across PM and eng | Single governed build-release-measure loop | "We were stitching flag data from one tool and adoption data from another in spreadsheets every QBR. Now release state and usage sit in one governed system. We cut two redundant contracts and finally answer 'did that ship work?' same-day," said Priya Raman, CPTO at a mid-market fintech SaaS firm. | Strong: names the consolidation pain and a measurable outcome, but leans on the unproven single-buyer thesis |
+| VP Product: ships features blind to rollout state | Native flag-to-adoption linkage | "I used to approve a rollout and then wait days for engineering's flag data to reconcile with my adoption numbers. Now I see adoption tied to the exact rollout the moment it goes live, so I kill or scale in hours, not the next sprint," said Marcus Bell, VP Product at a B2B workflow software company. | Strong: concrete time compression, Pendo's proven buyer, central differentiator |
+| VP Engineering: rollback risk, no link to product outcomes | Progressive delivery plus measured impact | "My fear was always the 2am rollback and the postmortem after. What sold me was that the SDKs and kill switches I already trusted did not change, and now every gated rollout carries an adoption and revenue number. Same reliability, less flying blind," said Dana Kova, VP Engineering at an enterprise B2B platform. | Medium: credible and on-pain, but frames retention/trust over new value, reflecting acquired-base risk |
+| Growth / Experimentation Lead: manual join of flags and analytics | Unified, trustworthy experimentation pipeline | "Every experiment meant exporting flags and joining them to behavioral events in warehouse SQL, and I never fully trusted the result. Now flags and analytics run in one pipeline, so my A/B wins hold up under scrutiny and ship faster," said Sofia Lindqvist, Growth Lead at a digital-native commerce company. | Medium: real pain, but the contested layer Statsig is commoditizing, so durability is weakest here |
+| Developer / Integration Engineer: brittle integrations, governance | Headless, agent-callable control surface | "Our flag glue code was custom Terraform and brittle scripts I babysat constantly. The APIs and SDKs stayed stable through the acquisition, so I now gate AI-generated features straight from our agent pipeline with governance built in, no human in the loop," said Tomas Reyes, Platform Engineer at a B2B AI tooling startup. | Strong: names LaunchDarkly's most durable asset and the AI-rollout beachhead; conditional on SDK trust surviving |
+
+**Recommended Top 3**
+For the press release, select three quotes from distinct personas addressing distinct concerns:
+
+1. **VP Product (Marcus Bell)**: the cleanest articulation of the core differentiator, flag-to-adoption linkage, from Pendo's proven, lowest-risk buyer. It anchors the release proposition in the safest revenue base.
+
+2. **Developer / Integration Engineer (Tomas Reyes)**: covers the headless, agent-callable surface and the AI-feature rollout beachhead, signaling LaunchDarkly's developer trust survived integration, the single most important investor concern.
+
+3. **CPTO / Product Ops (Priya Raman)**: speaks to the consolidation thesis and quantified vendor reduction, giving the buying-office voice that justifies the platform's consolidation premium.
+
+This trio spans the proven PM buyer, the durable developer asset, and the consolidated buyer the deal is priced on, while deliberately excluding the weakest (experimentation) and the non-champion (procurement) voices.

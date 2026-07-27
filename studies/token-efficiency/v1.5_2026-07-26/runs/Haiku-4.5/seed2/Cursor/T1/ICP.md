@@ -1,0 +1,18 @@
+**ICP Definition**
+
+Cursor's primary ICP is mid-market software companies (100–1K developers) with engineering leadership open to tooling innovation. Trigger events include developer toolkit consolidation, GitHub Copilot evaluation cycles (creating switching windows), or AI cost-reduction pressure. Secondary ICP is high-growth startups (10–100 developers) seeking cost-effective, Claude-native code completion before enterprise procurement friction arrives. Enterprise (1000+ developers) is expansion-stage due to security cycles, bundle pressure from Microsoft/Copilot, and centralized procurement. Budget holders: startup founders and CTO/Engineering Managers at mid-market; VP Engineering, Cloud Operations, and Procurement at enterprise. Cursor competes for fresh tooling budget (not bundled into larger enterprise contracts), creating cleaner buying dynamics at SMB but requiring separate procurement conversations at scale.
+
+**Personas Table**
+
+| Persona (Role, Buy Influence) | Key Jobs & Pain Points | Cursor Fit (1–5) |
+|:---|:---|:---|
+| VP Engineering/CTO (Enterprise, H) | Budget approval, vendor lock-in risk, security/compliance, Microsoft/Copilot bundling pressure, team standardization across 100+ engineers | 3 - Strong product but faces enterprise maturity gaps (SLA/support, identity integrations) and Copilot's Microsoft bundling advantage |
+| Engineering Manager (Mid-market, H) | Cost efficiency per seat, team adoption ease, context awareness quality, integration with existing CI/CD | 4 - Ideal fit: responsive to feedback, no bundling pressure, $20/seat accessible to SMB budgets |
+| Senior/Staff Engineer (All segments, H) | Best-in-class code completion, context window depth, multi-file editing, customization, reasoning quality | 4 - Claude reasoning and Composer are strong; frequent UX improvements; minor lag on maturity/stability vs. competitors |
+| Platform/DevOps Engineer (Enterprise, M) | API stability, license compliance reporting, security controls, CI/CD integrations, audit logs | 3 - APIs documented but less mature than GitHub/JetBrains; limited enterprise integrations; security controls underdeveloped relative to enterprise demand |
+| Founder/Tech Lead (Startup 10–100 devs, H) | Rapid capability, minimal setup friction, affordability ($20/mo), data privacy (no usage tracking), community response | 5 - Direct product-market fit: single-seat activation, no procurement cycle, privacy-first positioning, strong developer advocacy |
+| AI Agent Developer / Autonomous Tool Builder (12-month emerging, M) | SDK/API stability, context passing for code generation, async execution, fine-tuning capabilities, reproducibility | 3 - APIs exist but lack maturity; documentation spotty; no clear story vs. direct Anthropic/OpenAI APIs; may defect to platforms with better agent tooling |
+
+**Who Are We Missing?**
+
+Enterprise procurement buyers (sourcing, IT asset management) are underrepresented but increasingly control adoption decisions at scale. Security engineers are also absent; at enterprises with code-scanning or data-residency policies, security approval can block adoption even if developers demand it. Frontend engineers may be underserved if marketing emphasizes Python/backend over JavaScript/React workflows. Contractors and fractional teams may require different pricing models (usage-based, project-length discounts) than current per-month-per-user. Finally, the internal champion—the architect or platform lead tasked with evaluating and rolling out Cursor—often bears adoption risk distinct from VP Eng and bridges Engineering, Security, and Procurement; their perspective on switching costs from incumbent IDEs and organizational friction is underexplored.

@@ -1,0 +1,28 @@
+**Selected personas for JTBD deep dive (B2B: 2 Buying Office, 2 User, 1 Agentic)**
+
+1. **CPO / VP Product (Buying Office, H)** - largest existing budget pool and core Pendo buyer; owns the "measure + experiment" thesis.
+2. **VP Engineering / Platform Eng (Buying Office, H)** - the net-new buyer the deal must win; the entire defensibility case rests here.
+3. **Product Manager (User, M)** - highest-frequency daily user where combined value is realized or not.
+4. **Senior / Platform Engineer (User, M)** - LaunchDarkly's true user; defection risk and SDK loyalty live here.
+5. **Integration / DevTools Engineer (Agentic/Integration, M)** - programmatic release governance, the API/SDK moat central to whether the combined entity is more defensible than two point tools.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---------|--------------|----------------------|-------------------|-------------------|
+| CPO / VP Product | When I greenlight a release, I want to tie rollout to adoption and retention, so I can prove feature ROI to the board. | Eliminate fear of flying blind on whether features land; be seen as an outcomes-driven leader, not a shipper of output. | Manually reconcile LD flag exposure with Pendo/Amplitude in spreadsheets; quarterly post-hoc reviews. | Renewal forcing stack consolidation; board demand for feature-level ROI; a botched launch with no measurement. |
+| VP Engineering / Platform Eng | When I roll out a risky change, I want progressive delivery with an instant kill-switch, so I can ship fast without incidents. | Eliminate dread of a 2am outage tied to a bad release; be seen as the leader who enables velocity safely. | Standalone LaunchDarkly procured independently; or in-house config / AWS AppConfig. | A production incident or consolidation mandate pulls them in; distrust of product-suite ownership pushes them toward Statsig/Unleash. |
+| Product Manager | When I launch to a cohort, I want to target and read adoption without an eng ticket, so I can iterate independently. | Remove the frustration of eng dependency; be seen as autonomous and self-serve. | File tickets for flag changes; stitch exposure to analytics by hand. | Native flag + analytics in one UI that removes the ticket dependency. |
+| Senior / Platform Engineer | When I wrap a release in flags, I want SDK depth and clean targeting, so I can manage rollouts and pay down debt. | Avoid lock-in anxiety; be respected for tooling rigor; loyalty is to best-in-class LD, not a suite. | LD SDKs already deeply embedded; open-source Unleash as fallback. | Will move only if the combined entity preserves LD SDK quality and roadmap; any degradation triggers defection. |
+| Integration / DevTools Engineer (Agentic) | When I embed flags and events into CI/CD and AI coding agents, I want governed programmatic control, so I can automate releases with audit trails. | Eliminate fear of ungoverned machine-driven changes; be seen as the guardian of safe automation. | LD API/SDK plus custom scripts; manual audit reconciliation. | A compliance/audit failure from programmatic changes; demand for agent-ready release governance. |
+
+**Agentic/Integration Note:** The combined value depends on a unified, well-documented API surface where flag state, event data, and audit logs are addressable programmatically and where AI agents can create/toggle flags under policy guardrails. LaunchDarkly's API and governance layer is genuinely strong; Pendo's is thinner, so the integration risk is on the analytics/guidance side, not the flag side. If the merged product cannot be driven programmatically, this persona keeps LaunchDarkly standalone and routes around Pendo entirely, collapsing the "one platform" thesis to "two tools sharing a logo." Confidence: medium; enterprise agent-driven release governance is early (demos, not deployed at scale).
+
+**Critical Assessment**
+
+The deal partly solves the right problem and partly solves a secondary one. The genuinely unmet, high-intensity job is the CPO's closed loop (release decision tied to measured outcome) and the PM's eng-ticket dependency, both of which the combination addresses well and both of which sit on the budget Pendo already owns. The danger is that the most intense pain (the VP Engineering's safe-delivery job and the Senior Engineer's SDK-depth job) is already fully served by standalone LaunchDarkly, so the acquisition does not unlock a new job for them; it risks degrading a job they consider solved, which is a defection trigger, not a switching trigger. In JTBD terms, Pendo is hiring LaunchDarkly to win a buyer (engineering) whose job-to-be-done does not require Pendo to be in the room, while the jobs that do need Pendo (measurement, guidance, experimentation) are concentrated in personas with the smaller budget. The honest read for an investor: the deal strengthens Pendo's hold on the product org and adds a defensible agentic/API moat, but it does not, by itself, make engineering want a unified platform, so cross-sell stalls at the org chart unless joint CTO sponsorship or experimentation convergence forces the issue.
+
+Sources:
+- [Jobs To Be Done (Christensen)](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - framework for Primary and Emotional/Social JTBD structure.
+- [Build vs Buy](https://www.linkedin.com/pulse/build-vs-buy-make-beer-taste-better-sean-o-neill/) - informed the engineer DIY/defection (Unleash, AppConfig) workaround analysis.
+- Persona budget pools, fit scores, and the agentic API-moat thesis drawn from the prior ICP and Initial Framing module outputs (no live web access this session; estimates indicative).

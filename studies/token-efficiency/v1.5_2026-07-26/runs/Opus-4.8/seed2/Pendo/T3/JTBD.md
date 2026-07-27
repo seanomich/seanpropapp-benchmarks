@@ -1,0 +1,31 @@
+**Selected Personas for JTBD Deep Dive**
+
+1. **Chief Product Officer / VP Product** (Buying Office) - anchors the largest budget pool (product analytics, est $8–10B segment); the core Pendo economic buyer.
+2. **VP Engineering / Platform Eng Lead** (Buying Office) - controls LaunchDarkly's defensible release-safety budget; the second budget pool the thesis must unify.
+3. **CTO / Chief Digital Officer** (Buying Office) - the rare convergence buyer the entire platform thesis depends on; selected to stress-test whether that persona is real.
+4. **Product Manager / Growth PM** (User) - highest daily-use intensity across both products; experimentation is their shared workflow.
+5. **Platform / DevEx Engineer (Agentic/Integration)** (User) - wires the programmatic surface; rising as agent-driven release automation moves from idea to pipeline.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional / Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| CPO / VP Product | When I defend product spend in a cost-pressured budget cycle, I want to prove feature ROI from release to adoption, so I can justify headcount and tooling. | Anxiety: being seen as a cost center, not a value driver. Wants to be perceived as the leader who unified a fragmented stack. | Pendo analytics + separate experimentation tool + manual stitching to engineering's flag data; spreadsheets to connect release to outcome. | A consolidation mandate plus evidence the bundle measurably shortens release-to-insight; a renewal on Amplitude/Statsig. |
+| VP Engineering / Platform Eng Lead | When I ship to production continuously, I want to decouple deploy from release and roll back instantly, so I can protect reliability without slowing teams. | Anxiety: a flag-driven incident on their watch. Wants to be the calm operator whose releases never page the CEO. | LaunchDarkly already entrenched; flag hygiene managed in-platform. Pendo adoption data is someone else's screen. | Almost nothing on the LD side - incumbency is sticky. Risk is the inverse: an analytics-led bundle they did not choose feels like product-org overreach. |
+| CTO / Chief Digital Officer | When I own both product and engineering outcomes, I want one lifecycle platform with fewer vendors, so I can cut integration cost and sprawl. | Anxiety: signing a premium bundle that two siloed teams resist. Wants to be the consolidator who simplified the stack. | Manages two budgets, two contracts, two vendor relationships; tolerates overlap as the cost of team autonomy. | A replatforming, M&A integration, or board cost mandate that forces standardization - and proof both teams will actually adopt one platform. |
+| Product Manager / Growth PM | When I run an experiment, I want flags, targeting, and adoption analytics in one flow, so I can ship and read results without stitching tools. | Frustration with brittle handoffs. Wants to be seen as the PM who ships fast and backs decisions with clean data. | Manually reconciles LaunchDarkly flags, an A/B tool, and Pendo dashboards; exports to a shared sheet. | A genuinely unified experiment-to-adoption workflow that removes the stitching tax; not a procurement decision they control. |
+| Platform / DevEx Engineer (Agentic) | When I automate releases, I want stable flag, SDK, and analytics APIs, so I can build auto-rollback and AI-gated rollout pipelines. | Anxiety: integrations breaking silently in production. Wants to be the engineer who made releases self-driving. | LaunchDarkly APIs/IaC for flags; bespoke scripts and webhooks to pull Pendo events; glue code they own and maintain. | A documented, versioned unified API surface; conversely, any analytics-side capability that is dashboard-only and not callable is a reason to route around it. |
+
+**Agentic / Integration Note**
+
+The agentic persona buys the API, not the UI. LaunchDarkly's flag and config APIs are already a credible control plane for agent-driven release pipelines (auto-rollback, AI-gated rollouts), which deepens the moat. Pendo's analytics side faces the inverse exposure: if product data is only reachable through dashboards rather than a clean query/event API, agents and platform teams will bypass it, and the combined platform loses its connective value exactly where the thesis claims synergy. A unified, versioned API across release control and product data is a prerequisite, not a nice-to-have.
+
+**Critical Assessment**
+
+The two largest-budget personas are solving different jobs, and neither's primary job actually requires the other product. The VP Engineering's core job (decouple deploy from release, protect reliability) is fully served by LaunchDarkly standalone, with effectively no switching trigger toward a product-analytics bundle; the CPO's job (prove adoption ROI) is served by Pendo standalone. The only persona whose JTBD genuinely demands the merged platform is the CTO/CDO convergence buyer, who the prior modules already flagged as scarce, which means the deal solves a real problem for a thin slice of the market while the two big budget pools remain satisfiable separately. The strongest authentic pull sits with the PM/Growth user, whose stitching pain is real but who controls no budget, so it converts to retention and expansion, not a platform sale. Honest read: the acquisition addresses a secondary, integration-convenience job rather than either buyer's primary unmet job, so value creation likely comes from land-and-expand cross-sell and reduced experimentation leakage to Statsig/Amplitude, not from a new unified buyer the market does not yet have.
+
+Sources
+- Jobs To Be Done (Christensen): https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - JTBD situational and emotional/social job framing
+- [LaunchDarkly product](https://launchdarkly.com) - feature management and AI config APIs (marketing source, treated skeptically)
+- [Pendo product](https://pendo.io) - product analytics and in-app guidance (marketing source, treated skeptically)
+- [When Code Gets Cheap, What Comes After SaaS? — Sean O'Neill](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - programmatic-surface moat framing for the agentic persona

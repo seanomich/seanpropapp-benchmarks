@@ -1,0 +1,23 @@
+**RECOMMENDED POSITIONING**
+For engineering teams who treat shipping velocity as a board-level metric, Cursor is the AI-native coding environment that lets developers and autonomous agents build software together inside one trusted, context-aware workspace. Unlike GitHub Copilot's bundled add-on or model-provider CLIs like Claude Code and Codex, Cursor combines best-in-class in-flow editing, a unified GUI-plus-headless agent surface, and proprietary apply/edit models that keep quality near frontier while giving enterprises the governance to deploy at scale.
+
+**POSITIONING IF WE WERE 10x BOLDER**
+Cursor is the operating system for software creation: the environment where every line of code, written by a human or an agent, is authored, reviewed, and governed. Unlike point tools that automate autocomplete, Cursor owns the full loop from intent to merged, audited code, so engineering orgs run their entire delivery pipeline on Cursor's models, memory, and trust layer rather than renting commoditizing assistance from whoever owns the frontier model that week.
+
+**Critique**
+RECOMMENDED: Strong because it claims the GUI-plus-headless seam neither pure-IDE nor pure-CLI rivals own, and ties differentiation to proprietary models (the real moat from the moat analysis). Risky because "trusted enterprise governance" is aspirational, not proven, and Security/Procurement veto remains unmet. Assumption that must hold: Cursor's own models stay near frontier on coding tasks, escaping pure dependence on Anthropic/OpenAI.
+
+10x BOLDER: Strong because "operating system for software creation" reframes Cursor as infrastructure, not a seat-priced tool, justifying the est $9–10B+ valuation. Risky because it directly attacks suppliers (Anthropic, OpenAI) who can throttle or reprice inference. Assumption that must hold: the data-and-model flywheel produces switching costs faster than model providers reach developers from below the IDE.
+
+**10x Alternative Positioning**
+"Cursor is where senior engineers manage fleets of coding agents, not where junior developers get autocomplete." This stakes Cursor to the agent-orchestration job: the human as tech lead directing parallel autonomous agents across a codebase, with Cursor as the cockpit, review surface, and audit trail. It is more effective despite the risk because it abandons the commoditizing autocomplete battle (which Copilot and free model tiers win on price) and claims the higher-value, defensible job the agentic shift creates. The edge: it tells a CTO exactly what changes (output per engineer multiplies via supervised agents) and gives a measurable outcome (features shipped per engineer per quarter). It is uncomfortable because it implicitly cedes the entry-level autocomplete user, but that user has the lowest willingness-to-pay and the highest churn to free alternatives.
+
+**What are we NOT?**
+Cursor is NOT a free autocomplete utility competing on price against bundled Copilot or model-provider free tiers; that race commoditizes to zero. We are NOT a headless-only CLI for terminal purists (Claude Code, Aider own that). We are NOT a no-code/citizen-developer tool for non-engineers, and NOT a hosted cloud IDE like Replit. A prospect expecting the cheapest seat, a pure scripting agent, or a beginner's learn-to-code app is mis-fit. We serve professional engineering orgs where velocity, code quality, and governance carry budget.
+
+**Acquire logos and grow faster, concretely**
+The tangible outcome a client points to: measurable increase in features merged per engineer per sprint, plus reduced onboarding time to productive code in an unfamiliar repo. The crisp enterprise pitch is "more shipped output per engineer at a fully governed, auditable surface." That is the metric that justifies displacing a bundled Copilot renewal. Red flag to address before the press release: Cursor must instrument and prove this velocity lift with customer data, or the differentiation stays a developer-love anecdote rather than a CFO-defensible ROI.
+
+Sources:
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - persona-anchored positioning for the agent-orchestration job.
+- [When Code Gets Cheap, What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - commoditization of the editor layer and the data/model flywheel as moat, informing the NOT and 10x framing.

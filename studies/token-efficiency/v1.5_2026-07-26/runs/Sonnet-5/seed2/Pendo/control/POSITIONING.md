@@ -1,0 +1,27 @@
+**RECOMMENDED POSITIONING**
+
+Pendo is the product operations platform that connects every feature rollout to the usage and revenue outcomes it produces, for product and engineering leaders at software companies who are tired of shipping blind. Unlike LaunchDarkly alone, Optimizely, or standalone analytics tools like Amplitude and Mixpanel, Pendo closes the loop between what gets shipped behind a flag and what the business learns from it, in one system of record spanning release, adoption, and impact.
+
+**POSITIONING IF WE WERE 10x BOLDER**
+
+Pendo is the operating system for how software gets decided, built, and proven, for every company whose product is software, whether the "feature" is a UI element or an AI model. Unlike point tools that manage flags, analytics, or experiments in isolation, Pendo is the only vendor with a single data model spanning human-facing features and AI-driven ones, making it the default system of record for product decisions in the AI era.
+
+**Critique**
+
+Recommended: strong because it targets the deal's clearest evidence (CPO/VP Product pain from [Jobs To Be Done], 5/5 fit from [ICP]) and names real competitors buyers already compare against. Risky because it assumes VP Engineering and Platform/DevOps, who show no felt need for analytics integration per the JTBD workaround analysis, will adopt it anyway; if they don't, "every feature rollout" overstates coverage. Must hold true: API-level flag-to-usage linkage ships fast enough to be more than a UI dashboard, per the [Competitive Landscape] Part C mandate.
+
+10x Bolder: strong as a long-horizon vision that pre-empts Statsig's AI-native positioning and gives the AI/ML Engineer persona a reason to care now rather than in three years. Risky because it is aspirational relative to today's product; AI Configs is described in JTBD as "nascent," and claiming an "operating system" role invites scrutiny the combined company cannot yet back with adoption data. Must hold true: LLM Ops/AI Config usage scales materially within the 12-24 month window, not just the 2-3+ year horizon flagged in [Competitive Landscape].
+
+**10x Alternative Positioning**
+
+Pendo is the credit bureau for software decisions: the only vendor whose cross-client dataset, spanning thousands of flagged rollouts and their usage outcomes, lets a product or engineering leader know before they ship whether a feature will move the metric they care about. This is riskier than the bolder statement above because it makes a falsifiable, specific claim (predictive signal from proprietary data) rather than a scope claim (broad platform coverage). It is more effective precisely because it is uncomfortable: it forces the combined company to prove the flag-to-usage correlation dataset is real and predictive, the exact asset [Competitive Landscape] Part C identifies as the deal's actual moat, rather than hiding behind category breadth that Statsig can also claim natively.
+
+**What are we NOT**
+
+Pendo is not a CI/CD or deployment pipeline (that is Harness, GitHub Actions); not a standalone experimentation platform for marketing teams (that is Optimizely's legacy base); not the low-cost flagging option for cost-sensitive engineering teams running lean (that is Unleash or AWS AppConfig, which will win on price, not workflow); and not a fit for engineering organizations without a dedicated product management function to consume the usage side of the data. A prospect evaluating us purely as "cheaper LaunchDarkly" or "cheaper Optimizely" is a mismatch and a probable churn risk.
+
+**Red flag check.** Per [Jobs To Be Done], the benefit is obvious and measurable for the CPO/VP Product (rollout-to-adoption correlation replacing manual Slack/Jira cross-referencing) but is not yet obvious for VP Engineering or Platform/DevOps, whose workaround (LaunchDarkly alone) already satisfies their core job. Until the combined product can show a Platform Engineer a concrete, measurable outcome (e.g., fewer rollback incidents or faster time-to-safe-rollout attributable to linked telemetry), positioning that claims to serve "every feature rollout" is aspirational, not evidenced, and should be flagged to the deal team before external messaging locks in.
+
+**Category Design**
+
+Category to own: "Product Operations," the connective layer between release management and product outcomes. Today's frame of reference: buyers compare us against two separate categories, product analytics (Amplitude, Mixpanel, Heap) and feature management (LaunchDarkly, Split, Unleash), and see no reason those budgets should merge. Value innovation: eliminate manual correlation between flag rollout data and usage data; reduce vendor count and total tool spend across product and engineering; raise confidence in ship/no-ship and scale-up decisions with linked telemetry; create a proprietary flag-to-outcome dataset, drawn from the combined customer base, that no single-category competitor (including Statsig, per [Competitive Landscape]) can replicate without years of joint usage. Education burden: buyers must come to believe that release risk and product adoption are two views of one event stream, not two disciplines owned by separate teams with separate budgets, and that this convergence is worth a governance change, not just a tooling change.

@@ -1,0 +1,57 @@
+**GTM diagnosis:** Execute a dual-motion go-to-market—product-led individual acquisition paired with sales-led mid-market expansion—within an 8-12 month window before agentic tools commoditize the prosumer segment and compress pricing defensibility.
+
+**Current GTM baseline**
+
+Cursor's current motion is pure product-led growth. Distribution via VS Code extension marketplace; acquisition via organic channels (Hacker News, dev Twitter, Discord, YouTube demos); $20/mo Pro subscription with 7-day free trial. Deal size: $240 annually per individual. Sales cycle: 1-2 week conversion from trial. No published enterprise sales motion or team/organizational pricing. Primary economic buyer: individual practitioner; secondary influencer: tech Twitter and developer communities. This motion succeeds for single-seat velocity (low CAC, high virality coefficient likely >1.1 given paid-referral adoption) but explicitly does not solve organizational buying (Eng Manager, CFO, IT) or scale to enterprise segments where procurement cycles extend 4-6 months and security/compliance gates (SOC 2, SSO, audit logs) are non-negotiable. Limited public signal on current ARR or retention; prior module estimates $10-30M actual vs. $150M forward-projected, suggesting current base is early-stage, individual-heavy, and dependent on rapid team-tier conversion to meet growth targets.
+
+**Initiative fit and GTM reconsideration**
+
+"AI-native coding environment" is Cursor's core product, not an adjacency. However, the business model classification reveals a critical GTM mismatch: the existing PLG motion optimizes for individuals ($20/mo, 1-week cycle), while the market opportunity is concentrated in mid-market and enterprise organizational buying (100-2K dev teams, 8-16 week cycles, governance and compliance decision gates). Individual enthusiasm does not translate to team adoption. An Eng Manager evaluating Cursor against GitHub Copilot Business ($30/seat bundled with GitHub Enterprise) asks fundamentally different questions: governance, audit logs, cost-per-organization, team onboarding, support SLAs. These questions are orthogonal to individual-tier messaging. GTM reconsideration is not discretionary—it is mandatory. Cursor must build a parallel sales-led motion targeting mid-market Eng Managers by Q2 2026 (concurrent with PLG acceleration), or risk losing the 12-24 month window before agentic tools fully commoditize coding tasks and shrink prosumer TAM by 30-40%.
+
+**Beachhead and deferrals**
+
+The beachhead is mid-market innovation-led Eng Managers (100-500 dev teams, Series B-D growth-stage companies, $150K-$300K ACV at $35-50/seat). This segment is addressable now because: (i) Copilot Business $30/seat is perceived as fragmentation tax (Copilot + ChatGPT + Continue.dev overhead); (ii) high-growth companies have discretionary tooling budget and prioritize engineering velocity; (iii) 30% faster shipping and consolidation ROI directly justify premium pricing to CFO; (iv) Eng Manager has authority to adopt without full procurement cycle. Second beachhead (lower priority, parallel): early-career startup founders (10-100 devs, <$5K ACV individual pricing), who value frictionless adoption and already embrace Claude via ChatGPT but seek IDE-native advantage. Deliberately defer enterprise (1K+ dev teams) until SOC 2 Type II + SAML SSO are production-ready (Q2 2027). Why: enterprise procurement cycles require 4-6 months and non-negotiable security table-stakes; upfront investment in SOC 2 ($300K-800K first, $100K-200K annually) is only justified by 5K+ seat TAM and multi-year commitment. Deferring is not avoiding; it is sequencing capital and GTM bandwidth to the segment with highest success probability in the 12-month window. Incumbents locked into Visual Studio + Copilot are also deferred; switching cost and procurement inertia too high before mid-market proof points exist.
+
+**Recommended motion and channels**
+
+Motion selection by ACV and cycle (Wes Bush, motion-by-ACV): individuals at $240/year deploy via PLG (free trial, in-product upsell, viral loops); mid-market at $150K-300K annual ACV (100-500 seat band) deploy via sales-led land-and-expand (Eng Manager champion, financial buyer approval, 8-12 week close); enterprise custom pricing follows sales-led pathway with security/IT stakeholder gates post-SOC 2 launch. Prioritized channels (Bullseye, Weinberg & Mares): (1) Structured mid-market pilot program (30-seat, 30-day, zero cost, metrics capture) launched via outbound sales targeting high-growth (Series B-D) Eng Managers at 100-500 dev companies; message hook: "30% faster shipping, consolidate Copilot + ChatGPT fragmentation, $35/seat vs Copilot Business $30 + governance dashboards." AIDA stage: Action. (2) Technical case studies (published anonymized productivity benchmarks, cost displacement vs. Copilot) seeded to engineering leadership communities (dev Twitter, engineering podcasts, Dev.to, internal engineering channels); maps to Desire and Action stages. (3) Paid demand generation (Google, LinkedIn, dev newsletters) targeting "engineering leader," "Eng Manager," "CTO" keywords; message: "consolidate developer tools" and "faster shipping metrics." Maps to Awareness and Interest. (4) Organic channel (word-of-mouth, developer community evangelism) to sustain individual PLG at <$50 CAC. Individual channel is mature and should remain self-sustaining; do not over-invest sales resources here.
+
+**Whole-product readiness**
+
+Geoffrey Moore's Whole Product frame applied to B2B sales-led mid-market motion. Unified prioritized list:
+
+1. **Team tier pricing page and volume licensing calculator** - mid-market procurement requires transparent, publicly available pricing and seat-band discounts; current $20/mo does not signal organizational scale. Ship by Q2 2026 ($35-50/seat bands, 5-250 seats; volume discount at 100+ seats).
+2. **Governance dashboard** (RBAC, usage analytics by team/project, spend reporting, seat management) - Eng Manager cannot justify premium over Copilot Business to CFO without visibility into adoption and ROI; table-stakes feature, not nice-to-have. Ship by Q2 2026.
+3. **Benchmarking data vs. Copilot Business** (time-to-code-completion, reasoning success rate vs. side-panel completion, error/hallucination rates, user satisfaction scores) - de-risks $35-50/seat premium; must be third-party validated or published with methodology. Ship by Q2 2026.
+4. **Published case studies and pilot results** (3-5 anonymized mid-market wins; quantified 40% faster shipping, consolidation ROI, team expansion from 30-seat pilot to 100+ seats) - proof points for next cohort of buyers; critical for founder effect credibility. Ship by Q3 2026.
+5. **Pilot program framework** (30-seat, 30-day, zero cost, defined success metrics, expansion option) - lowers organizational risk and Eng Manager approval friction; operationalize via sales playbook.
+6. **Support tiers and SLAs** (email/Slack for Team tier, <24-hour response; escalation to engineering for critical issues) - mid-market expects documented support; builds credibility vs. freemium or solo-founder support.
+7. **Roadmap commitment: SOC 2 Type II + SAML SSO** (Q2 2027 target, public timeline) - mid-market Eng Managers signal to IT and security that enterprise-grade controls are incoming; de-risks adoption decision for future-focused teams.
+8. **Model diversification and multi-model strategy** (published by Q3 2026; commitment to Anthropic, OpenAI, and open-source model support) - de-risks Anthropic pricing shock or service disruption; signals technical independence.
+
+**Leading indicators and first moves**
+
+Immediate 90-day actions: (1) Launch Team tier pricing page and pilot program signup flow; (2) Execute 15-20 structured pilots with mid-market Eng Managers (target: 10+ closed within 8 weeks); (3) Deploy paid demand generation on LinkedIn and developer newsletters targeting Eng Manager role (budget: $30K-50K); (4) Publish 2 anonymized case studies capturing productivity delta and consolidation ROI. By week 12, measure: pilot conversion rate (target: 8+ pilots close to multi-seat contracts at $35-50/seat, >$10K ACV); individual CAC trending (target: <$75 per seat via word-of-mouth + referral); mid-market NRR signal (target: 3+ pilot cohorts upsell from 30 to 50+ seats within 6 weeks post-contract). Success threshold for beachhead proof: 20+ mid-market organizations at $35-50/seat, 85%+ 6-month retention, NRR >130% in cohorts. Once proven, expand to enterprise with SOC 2 ready and 2-3 dedicated AEs deployed.
+
+**Pitfalls**
+
+(1) **Channel spray before beachhead proof.** Temptation to launch enterprise sales, agency/partner channels, and SMB simultaneously. Result: GTM signal dilutes, sales bandwidth scattered, mid-market motion under-resourced. Reality: concentrate 6-9 months on mid-market Eng Managers (highest fit, fastest cycle, highest NRR potential); defer enterprise and SMB.
+
+(2) **Underinvesting in governance dashboard.** Eng Manager cannot justify $35-50/seat over Copilot Business $30 without RBAC, usage analytics, spend reporting. Team tier messaging without governance = stalled mid-market conversion and downward pricing pressure to Copilot parity.
+
+(3) **Pricing confusion (individual vs. team tier).** If Team tier read as "bundled individual subscriptions," net-new TAM is minimal. Position Team as distinct product (organizational controls, analytics, volume economics) with 50-200% premium and multi-year discount incentive.
+
+(4) **CAC:LTV mismatch at mid-market.** Pilot programs cost $5K-15K to operationalize. If CAC lands at $8K+ and LTV at $18K-24K (18-24 month payback), churn risk rises. Must prove 85%+ year-one retention and NRR >120% before scaling AE headcount beyond 2-3.
+
+(5) **Launching sales before positioning lock.** Copilot and JetBrains will move. If Cursor's "consolidation + governance + independence" value prop is not locked by Q2 2026, competitive messaging will fragment mid-market buyer intent and extend sales cycles 3-6 months beyond 8-week model.
+
+(6) **Agentic commoditization compression.** If agents handle 50%+ routine coding by late 2026, junior engineer value collapses and $20/mo individual pricing becomes indefensible. Team tier and organizational governance become the business. If mid-market motion is immature by Q4 2026, TAM shrinks 30-40%. Dual GTM (PLG + sales) must launch in parallel by Q2 2026, not sequentially.
+
+**Sources**
+
+- Crossing the Chasm: https://www.amazon.com/Crossing-Chasm-Marketing-High-Tech-Products/dp/0060517129 (Geoffrey Moore, beachhead strategy and segment sequencing)
+- Product-Led Growth: The Go-To-Market Strategy: https://productledgrowth.com (Wes Bush, motion-by-ACV framework)
+- Bullseye Framework: https://leanstartup.co/bullseye-framework/ (Gabriel Weinberg & Justin Mares, channel prioritization)
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done (Clayton Christensen, JTBD-driven GTM)
+- Hooked: How to Build Habit-Forming Products: https://www.nirandfar.com/hooked (Nir Eyal, adoption and retention loops)
+- When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ (Code cost curve and value migration)

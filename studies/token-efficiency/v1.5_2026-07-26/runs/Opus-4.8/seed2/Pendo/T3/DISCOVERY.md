@@ -1,0 +1,33 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether the combined Pendo plus LaunchDarkly thesis rests on a real converged buyer or merely on opportunistic cross-sell, because the entire platform-multiple investment case (est $450–550M ARR in 24 months) depends on engineering and product budgets uniting behind one governed release-to-adoption loop. The Early Adopter track (weeks 1-4) targets Platform Engineering / IDP teams already stitching flags to data via DIY, giving fast product-market-fit signal and first case studies. The Core TAM track (weeks 3-8) tests the CTO/CDO and joint VP Eng plus VP Product buyer who must fund the larger product-analytics pool. Sequencing early-adopter evidence first de-risks the harder enterprise convergence pitch.
+
+**Top 5 riskiest assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| A converged buyer (CTO/CDO or joint VP Eng + VP Product) will fund one platform spanning release control and product data. **Core TAM. [Desirability + Viability]** | Thesis collapses to opportunistic cross-sell at near-merger-of-equals price; SOM halves; no platform multiple at exit. | 15-20 interviews with CTO/CDO and paired VP Eng + VP Product at ICP accounts (500-10,000 employees); test joint buying willingness, budget ownership, who signs. | 40%+ confirm a single accountable owner or formal joint process for both pools. Weeks 3-8. |
+| Platform Engineering / IDP teams feel acute pain wiring flags to adoption data and will adopt a unified callable API first. **Early Adopter. [Desirability + Feasibility]** | No fast beachhead; we wait on scarce converged buyer; loses speed to Statsig. | 10-12 interviews with Staff/Platform Engineers already running DIY flag-to-analytics glue; review job postings and OSS usage (GrowthBook, Unleash) as behavioral evidence. | 50%+ describe active DIY workaround and rank a versioned cross-estate API top-3 priority. Weeks 1-4. |
+| Customers will pay a platform premium that exceeds the sum of separate point-tool spend. **Core TAM. [Viability]** | Consolidation becomes a discount event, not expansion; NRR and margin thesis fails. | Pricing interviews plus van Westendorp / simple conjoint on bundle vs. components with current Pendo, LaunchDarkly, Amplitude, Statsig buyers. | Stated premium tolerance net of 30-50% skepticism discount still beats standalone sum. Weeks 4-8. |
+| The unified, versioned, callable API across release control and product data is buildable on owned assets within ~12 months. **Both. [Feasibility]** | Agents route around dashboard-only Pendo; the one defensible moat never ships; synergy evaporates. | Technical deep-dives with own LaunchDarkly and Pendo platform engineers; 5 design-partner architecture reviews; prototype one end-to-end flag-to-outcome call. | Working prototype on one real workflow; design partners confirm integration feasibility. Weeks 2-8. |
+| Real customer-base overlap is large enough to make cross-sell the credible base case. **Core TAM. [Viability]** | Cross-sell denominator too thin; incremental est $100–200M unreachable; underwriting unsupported. | Market-data analysis: match Pendo and LaunchDarkly account lists; segment-level NRR; win/loss interviews with customers who chose Statsig or Amplitude. | 25%+ named-account overlap and evidence of intent to consolidate at renewal. Weeks 3-6. |
+
+**Evidence-type flags.** Assumptions 1 and 3 will initially yield attitudinal (stated) evidence only; treat as higher risk and follow with behavioral validation (paid pilot, renewal-cohort consolidation data, live bundle quote acceptance). Apply a 30-50% discount to any stated willingness-to-pay. Assumptions 2, 4, and 5 can draw on behavioral signal (DIY job postings, OSS usage, prototype adoption, actual account-overlap data); weight these above interviews. Validate North America and Western Europe separately rather than extrapolating.
+
+**Interview script - Assumption 1 (converged buyer), the most devastating if wrong.** For CTO/CDO or paired VP Eng + VP Product, open-ended only:
+
+1. Walk me through the last time your engineering and product teams bought tools that touched the same workflow. Who held the budget, and who made the final call?
+2. Today, who owns the decision and the money for feature-flagging and release control? And separately for product analytics and adoption? Are those ever the same person or budget line?
+3. Describe a recent release where you wanted to know whether a shipped feature actually drove adoption or revenue. What did you have to stitch together, and who paid for each piece?
+4. If a single platform governed both releasing and measuring outcomes, who in your org would have to sign off, and what would have to be true for them to fund it jointly?
+5. What has stopped you from consolidating these tools onto one vendor already? Where does that conversation break down internally?
+6. When you last consolidated vendors, what actually triggered it (cost mandate, incident, M&A, renewal), and who drove it?
+7. If I came back in six months with this platform, what would have to be true for it to be a must-have rather than a nice-to-have for you specifically?
+
+Listen for whether a single accountable owner emerges unprompted, or whether respondents instinctively split the decision across two orgs; the latter is the disconfirming signal that matters most.
+
+Sources
+- [IDEO Desirability/Feasibility/Viability](https://designthinking.ideo.com) - framework mapping each assumption's risk type.
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - structuring buyer-job validation in the interview script.
+- [Hidden Revenue Leaks - Sean O'Neill](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - testing load-bearing assumptions before underwriting.
+- [Leaders must Walk the Value Chain - Sean O'Neill](https://www.linkedin.com/pulse/leaders-must-walk-value-chain-sean-o-neill/) - direct-observation and NIHITO discipline behind the plan.

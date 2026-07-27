@@ -1,0 +1,13 @@
+# DIGEST — Value Stack
+
+**ICP:** procurement, legal, sales-ops negotiating B2B agreements.
+
+**Part A — Stack position (base→top):** cloud infra (AWS/Azure) → foundation models (OpenAI, Anthropic, per-token commodity) → system of record (DocuSign signature + Navigator, est $3.0B co. revenue) → AI redlining copilots (Spellbook, Robin AI, est $1.0B seat pool) → CLM (Ironclad, Icertis, Sirion, est $2.5–3.0B) → agreement-intelligence layer (NEW, $0 today) → enterprise buyer (pays est $25K–$1M/yr).
+**Decisions:** DocuSign today = System of Record (signature+repository). Workspace = bid to become **Vertical SaaS/data-moat layer** monetizing proprietary outcome data — explicitly NOT a Focused Application/copilot play (that layer commoditizes). Aims to create new outcome-benchmark layer no player occupies.
+**24-mo outlook:** Winners — System of record, Agreement-intelligence (NEW), Cloud, Enterprise buyer. Losers — DIY/IT build, AI copilots, Foundation-model margins. CLM holds top, pressured below.
+
+**Part B — Code Cost Curve:** cost-to-produce-code halves ~every 12mo. Cheapening: UI shell, generic LLM redlines, version tracking, clause extraction, integrations. Valuable: proprietary post-signature outcome corpus (1.6M customers), fallback benchmarks, audit trail, SOC/data-residency, distribution. **Timeline:** commodity-redline pricing pressure within **12mo**; by **24mo** UI/generic-AI Workspace materially weaker. Required by 24mo: own-data benchmarking engine, counsel-cleared cross-customer aggregate benchmarks (existential moat per Gap Analysis), agent-ready API.
+
+**Part C — Winners/Losers (1-3yr):** Win — proprietary outcome-data + SoR owners (DocuSign if benchmark engine ships), cloud, buyers. Lose — standalone copilots, sub-scale CLM, foundation-model margins. **Human labor downward:** junior contract reviewers, paralegals, legal-ops associates ("40% more volume, same 5 people"). Jevons may expand demand long-run; 1-3yr effect downward. DocuSign = **mid-spectrum today** (owns data+distribution, not yet priced intelligence layer).
+
+**Part D — Jevons:** cheaper intelligence → rising negotiation volume. Workspace UI+generic AI = commodity end (swappable, price falls); outcome-benchmark data layer = surplus-capture end (essential, uncopyable, data flywheel). **Mandate:** (1) price benchmarks as defensible product (Bloomberg-terminal-for-terms), not UI feature; (2) clear cross-customer data rights; (3) expose agent-ready API so volume flows through DocuSign's data.

@@ -1,0 +1,34 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether Cursor's bottom-up developer love converts into defensible, governed enterprise revenue at the ACVs and NRR the investment thesis requires, and whether the data flywheel plus a headless layer can hold off model-provider disintermediation. This matters because the entire exit multiple turns on Cursor being a workflow-and-data system of record rather than a margin-thin reseller of others' inference. A two-track approach sequences Early Adopter validation first (weeks 1-4: agentic builders and digital-native scale-ups already running shadow-IT Cursor) to generate fast PMF and case-study signal, then Core TAM validation (weeks 3-8: VP Eng/CTO and Platform/DevEx buyers at digital-native enterprises) to confirm the budget pool, governance requirements, and pricing that justify the business case.
+
+**Top 5 riskiest assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Bottom-up shadow-IT adoption converts to governed enterprise contracts at $100K-1M+ ACV with strong NRR. **Core TAM. [Viability + Desirability]** | Thesis collapses to low-ACV prosumer churn; exit multiple compresses to reseller levels. | 15-20 VP Eng/CTO + Platform/DevEx interviews at firms with existing organic Cursor usage; pull actual seat-expansion and renewal data from Cursor's own cohort analytics (behavioral, not stated). | 8+ confirm a budgeted path from pilot to org-wide standard; behavioral expansion data shows net seat growth >120% in seeded accounts. Weeks 3-8. |
+| Cursor can demonstrate a credible, measurable velocity/ROI delta versus bundled Copilot. **Core TAM. [Desirability + Viability]** | Core "ship 30% more" headline is unprovable; buyers default to bundled Copilot. | Instrumented head-to-head pilots (merged-PR throughput, cycle time) at 4-6 prospects; interview Copilot-Enterprise buyers who evaluated Cursor and declined. | 3+ pilots show statistically credible velocity lift attributable to Cursor; decliners cite addressable gaps, not "no measurable difference." Weeks 2-7. |
+| Model-provider agents (Claude Code, Codex CLI) will not disintermediate the editor for the highest-value programmatic work. **Both. [Feasibility + Viability]** | Fastest-growing headless budget accrues to providers; Cursor relegated to human-in-loop niche. | Interview 10-12 Agentic Tool Builders/Integration Engineers on where pipeline budget is flowing; agent/CLI interaction testing comparing Cursor vs CLI agents in real CI tasks. | 6+ confirm willingness to route headless work through Cursor IF a parity API ships; behavioral test shows no fatal capability gap. Weeks 1-4. |
+| Proprietary apply/retrieval models + edit-accept flywheel produce per-customer quality competitors cannot match (real switching cost). **Core TAM. [Feasibility]** | Differentiation is UX-thin; moat erodes as frontier models commoditize. | Blind quality benchmark of Cursor apply/tab vs Copilot/CLI on customer-representative large codebases; interview senior engineers on perceived improvement over tenure. | Measurable accept-rate / quality edge that widens with usage tenure; engineers report tool "knows our code" better over time. Weeks 2-6. |
+| Gross margin after inference COGS supports per-seat + usage pricing buyers will accept. **Both. [Viability]** | Provider price moves or repricing erase economics even as logos grow. | Internal unit-economics teardown by segment; conjoint-style pricing trade-off test with 20+ buyers on seat vs usage vs hybrid; FinOps/procurement interviews on inference-cost scrutiny. | Positive gross margin at scale under modeled provider pricing; pricing structure clears procurement at target ACV. Weeks 3-8. |
+
+**SAY/DO and skepticism notes.** Assumptions 1, 2, and 4 must rest on behavioral evidence (actual seat expansion, instrumented PR throughput, blind accept-rates), not interview enthusiasm; treat any stated "we'd standardize on this" as attitudinal until renewal/expansion data confirms it. For assumption 5, discount stated willingness-to-pay by 30-50%; engineers and budget holders systematically overstate tolerance for tools billed on consumption. Where regional buying differs (EU procurement, data-residency sensitivity), validate locally rather than extrapolating from US design-partner signal.
+
+**Interview script - Assumption #1 (most devastating if wrong: prosumer-to-governed-enterprise conversion).**
+Target: VP Eng / CTO or Platform/DevEx Lead at a digital-native firm where engineers already use Cursor informally.
+
+1. Walk me through how Cursor first showed up in your organization, and who is using it today without a formal contract.
+2. The last time you turned an engineer-favorite tool into an org-wide standard, what actually had to be true before you signed and paid for it?
+3. When you imagine standardizing on a coding tool across all your engineers, what would Security, Procurement, or Platform need that would stop the deal if missing?
+4. How do you currently justify and measure the ROI of developer tooling to your board or CFO, and what evidence would make that case for an AI coding tool?
+5. GitHub Copilot is often already bundled in your GitHub Enterprise agreement. What would have to be true for you to pay extra, on top of that, for a different tool?
+6. If you did move to a paid enterprise agreement, how would you expect to be billed, and at what point does per-seat-plus-usage pricing start to worry you?
+7. What would make you rip this out or fail to renew a year in?
+
+Probe for revealed behavior (budget lines moved, contracts signed, renewals) over intentions; capture verbatim deal-breakers from gatekeepers.
+
+Sources:
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - risk-type classification of each assumption.
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - interview-script and switching-trigger framing.
+- Hidden Revenue Leaks: https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ - assumption-testing and NRR/conversion validation discipline.
+- When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - flywheel and disintermediation hypotheses under test.

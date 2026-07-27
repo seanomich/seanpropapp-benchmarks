@@ -1,0 +1,35 @@
+**The Value Stack maps where value is created and captured across the technology and services ecosystem serving DocuSign's enterprise legal buyers, from the foundation models underneath to the General Counsel who ultimately pays for the outcome.**
+
+Today, before any negotiation workspace is at scale, pre-signature spend flows mainly to three places: outside counsel and law firms (a meaningful slice of est $50B+ global legal services spend goes to hourly first-pass redlining and risk sign-off), enterprise CLM incumbents (Ironclad, Icertis, LinkSquares) capturing an estimated combined $400-600M ARR from Global 2000 licenses, and Microsoft, which bundles Copilot redlining assist into M365 at effectively $0 incremental price, reinforcing 365 lock-in rather than charging directly for legal AI. DocuSign captures est $2.9B in FY25 total revenue (public filings), almost entirely from eSignature and CLM/IAM subscriptions; negotiation-specific revenue is currently $0. The End Customer (GC, Legal Ops) pays through both license fees and outside-counsel hours, and receives faster deal cycles, reduced risk exposure, and liability transfer in return, a real, non-zero exchange: no rational GC keeps paying by the hour for redlines a junior associate could triage in minutes unless the risk transfer is worth it.
+
+| Value Stack Layer | DocuSign's Role | Current Value Capture | 24-Month Outlook |
+|---|---|---|---|
+| End Customer (GC / Legal Ops, Global 2000) | Buyer, bears liability | est $1.2B enterprise legal ops budget pool | Winner (gains leverage as tools cheapen) |
+| Outside Counsel / Law Firms (redline billing) | Threatened incumbent, not DocuSign | Portion of est $50B+ global legal services spend | Loser (hourly redline pricing pressured) |
+| In-House Legal Engineering / DIY AI Build | Competitor DocuSign must pre-empt | Near-zero direct spend, absorbed as eng time | Holds short-term, Loser long-term (can't sustain audit-grade trust infra) |
+| Enterprise CLM Incumbents (Ironclad, Icertis, LinkSquares) | Direct competitor | est $400-600M combined ARR | Holds (differentiated by workflow depth) |
+| AI-Native Negotiation Startups (Spellbook, Robin AI, Luminance) | Adjacent competitor | Sub-$100M combined, VC-funded | Loser (clause-suggestion is what's commoditizing) |
+| Generic AI Drafting Assist (Microsoft Copilot/Word) | Existential threat to drafting layer | Bundled, $0 incremental fee | Winner (captures distribution value, not fees) |
+| DocuSign System of Record (IAM/CLM/Navigator) | DocuSign's core current position | est $2.9B FY25 total revenue; $0 negotiation-specific | Winner if moats ship, Holds otherwise |
+| Foundation Models (OpenAI, Anthropic, Google) | Upstream input supplier | Captures API spend across all above | Winner (surplus capture) |
+| Cloud Infrastructure (AWS, Azure, GCP) | Upstream input supplier | Captures compute spend | Winner (surplus capture) |
+
+DocuSign sits today as a **System of Record** play, not yet a **Vertical SaaS with Real Moats** in negotiation specifically. Its signature/CLM installed base is defensible; its negotiation-native capability is unproven and unshipped per Initial Framing.
+
+**Part B.** The Code Cost Curve is the observed trend of the cost to produce equivalent code output halving approximately every 12 months, driven by GenAI coding tools ([When Code Gets Cheap](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/)).
+
+**What gets cheaper:** clause suggestion, first-pass redline drafting, and diff-summarization, exactly the capabilities Microsoft is already bundling free into Copilot, per the Competitive Landscape module's DIY threat assessment.
+
+**What gets more valuable:** audit-trail and explainability infrastructure GCs require for liability sign-off, cross-client clause-performance benchmarking, and existing signature/CLM system-of-record integration, none replicable by a generic LLM wrapper.
+
+**Timeline pressure:** within 12 months, basic redlining assist is commodity-priced (already underway via Copilot). By 24 months, DocuSign's value proposition is materially weaker without a shipped audit trail and at least early cross-client benchmarking. By 36 months, absent those moats, the workspace is a feature parity checkbox, not a premium SKU.
+
+**Part C.** Winners: foundation model and cloud providers (surplus capture regardless of who wins the application layer), Microsoft (bundling captures distribution value), and GC/Legal Ops buyers (more leverage, lower cost). Losers: outside counsel and paralegal/junior-associate labor performing first-pass redlines (near-term wage and hours pressure, a genuine displacement effect); AI-native point solutions lacking distribution (Spellbook, Robin AI, Luminance risk being commoditized or absorbed). DocuSign sits ambiguously: distribution advantage is real, but without shipped trust infrastructure it risks sliding toward the loser column as its negotiation ambitions get commoditized by tools already inside customers' M365 stack.
+
+**Part D.** The Jevons Paradox holds that as technology makes a resource more efficient to use, total consumption of that resource tends to rise rather than fall ([Wikipedia](https://en.wikipedia.org/wiki/Jevons_paradox)). As AI-assisted redlining gets cheaper, total contract volume negotiated with AI assistance will likely rise, but whether DocuSign captures that surplus depends entirely on what it builds. If DocuSign ships only generic clause-suggestion, it drifts toward commodity-pressure economics, indistinguishable from Copilot's bundled equivalent, and rising demand flows to Microsoft's distribution, not DocuSign's pricing power. If DocuSign ships audit-grade explainability and cross-client benchmarking, a data network effect no point solution can replicate without DocuSign's signature-base scale, it moves toward surplus-capture economics, where rising demand for AI-assisted negotiation increases DocuSign's pricing power rather than eroding it. The shift requires three things: audit trail and explainability shipped within 12-18 months, cross-client clause benchmarking built at scale (18-36 months), and usage-based IAM monetization rather than flat per-seat pricing.
+
+**Sources**
+- [When Code Gets Cheap: What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - Value Stack and Code Cost Curve framework applied throughout.
+- [Jevons paradox, Wikipedia](https://en.wikipedia.org/wiki/Jevons_paradox) - surplus capture vs. commodity pressure framing in Part D.
+- [Build vs Buy](https://www.linkedin.com/pulse/build-vs-buy-make-beer-taste-better-sean-o-neill/) - referenced for DIY/agentic threat velocity, consistent with Competitive Landscape module.
+- Prior module outputs (Initial Framing, TAM, Competitive Landscape, Positioning) for revenue figures, competitor set, and product-status caveats.

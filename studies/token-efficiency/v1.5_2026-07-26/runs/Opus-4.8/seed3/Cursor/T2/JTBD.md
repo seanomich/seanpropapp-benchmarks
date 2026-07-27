@@ -1,0 +1,28 @@
+**Selected personas for JTBD deep dive (B2B: 2 Buying Office, 2 User, 1 flex)**
+
+1. **VP Eng / CTO, enterprise** (Buying Office) - controls the largest tooling budget pool (est $3–5B enterprise segment) and owns the velocity mandate that triggers purchase.
+2. **Eng Manager, startup/scale-up** (Buying Office) - highest-velocity budget holder; fastest self-serve-to-team conversion and the proven revenue engine today.
+3. **Individual prosumer developer** (User) - the beachhead; daily user whose love drives bottom-up adoption and seeds enterprise deals.
+4. **Agentic Tool Builder / integration engineer** (User) - Cursor's most exposed flank against model-provider CLIs; defines the programmatic future of the category.
+5. **Security / Procurement officer** (Buying Office, veto) - flex slot; the under-weighted gatekeeper who can block enterprise conversion despite strong developer pull.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| VP Eng / CTO, enterprise | When my board demands more output per engineer, I want a tool that lifts measurable velocity, so I can justify headcount and spend. | Eliminate fear of betting on a startup over Microsoft; be seen as a modernizer, not a reckless spender. | GitHub Copilot bundled with existing Azure/GitHub enterprise agreement; ad hoc internal AI experiments. | Proven ROI data plus a Copilot renewal window, once security and procurement clear the vendor. |
+| Eng Manager, startup/scale-up | When my team scrambles to ship under deadline, I want every developer productive day one, so I can hit roadmap without hiring. | Avoid looking wasteful on spend; be the leader whose team ships visibly faster than peers. | Mix of free Copilot tiers, individual Cursor cards expensed, and unmanaged AI tool sprawl. | Seat sprawl on expense reports forcing consolidation; a clear per-seat ROI versus bundled Copilot. |
+| Individual prosumer developer | When I am deep in a complex codebase, I want AI that understands full context and edits across files, so I can stay in flow. | Kill the frustration of context-switching; be seen as a fast, modern engineer who ships. | Free Copilot, ChatGPT in a browser tab, manual copy-paste between editor and chat. | A noticeably better autocomplete/agent experience worth the est $20/mo over free alternatives. |
+| Agentic Tool Builder / integration engineer | When I wire coding agents into CI/CD pipelines, I want a stable programmatic surface, so I can automate workflows headlessly. | Avoid being locked into an editor-bound tool; be the engineer who built the autonomous pipeline. | Claude Code, OpenAI Codex CLI, Aider, Cline, and custom scripts against model-provider APIs directly. | A mature, documented Cursor API/CLI matching CLI-native rivals; otherwise they never adopt. |
+| Security / Procurement officer | When I vet a developer tool, I want proof code stays controlled and auditable, so I can approve without raising data-leak risk. | Eliminate anxiety of being blamed for a breach; be seen as the enabler, not the blocker. | Block or restrict the tool; mandate approved-vendor list; allow only on-prem or incumbent toolchains. | SOC2, verifiable model routing, privacy mode, and (for regulated buyers) on-prem/private-model deployment. |
+
+**Agentic/Integration Note:** The Agentic Tool Builder needs a first-class, documented API and headless CLI surface (auth, batch edits, agent invocation, CI hooks) on par with Claude Code and Codex CLI. When Cursor can only be driven through its editor GUI, these users do not adopt a degraded version; they default entirely to the model-provider CLIs they already script against. This is both a TAM-expansion opportunity (CI-embedded seats) and the channel through which Anthropic and OpenAI can disintermediate Cursor from supplier to substitute over a 12–24 month horizon. Confidence: moderate, based on observed rival momentum.
+
+**Critical Assessment**
+
+For the prosumer and engineering-manager personas, Cursor is solving the right primary job: in-flow, context-aware, multi-file coding is genuinely their most intense pain, and the product is purpose-built for it, which is why bottom-up love is real. The defensibility risk is not that Cursor solves a secondary problem, but that the job it nails best (the IDE experience) is precisely the layer frontier-model providers and Microsoft are moving to commoditize, while the two personas that gate durable enterprise revenue, Security/Procurement and the Agentic Tool Builder, have primary jobs Cursor does not yet fully serve (auditable governance, on-prem deployment, a headless API). The investor-relevant mismatch: developer desirability is strongest exactly where switching costs are lowest, and the personas controlling the largest budgets and the veto are the ones whose jobs remain partially unmet. The thesis holds only if Cursor converts editor love into governance and programmatic surfaces fast enough to win the gatekeepers before the model providers reach the same developers from below the IDE.
+
+Sources:
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - Christensen JTBD framing of functional, emotional, and social jobs.
+- [Stack Overflow Developer Survey](https://survey.stackoverflow.co) - developer AI tool adoption and workaround behavior.
+- Cursor tier, model, and competitive details: press-sourced (The Information, TechCrunch, 2025); moderate confidence, not company filings.

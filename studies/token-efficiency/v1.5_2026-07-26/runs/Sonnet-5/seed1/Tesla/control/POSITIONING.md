@@ -1,0 +1,25 @@
+**RECOMMENDED POSITIONING**
+
+Optimus is a general-purpose robotic labor platform that eliminates the physical-injury and unfilled-shift crisis draining margin from multi-facility senior-living operators. Unlike single-task facility robots (Diligent Robotics' Moxi) and consumer-first companion devices (1X NEO, Intuition Robotics' ElliQ), Optimus pairs Tesla's manufacturing scale and FSD-derived autonomy to deploy one flexible robotic worker across mobility-assist, delivery, and chore tasks that would otherwise require several single-purpose devices, backed by a safety and insurer-certification track record no venture-funded rival has yet built.
+
+**Critique:** Strong because it matches the beachhead the ICP and JTBD modules already validated (institutional labor augmentation, not ADL care), and it differentiates on flexibility plus Tesla's balance sheet rather than an unproven hardware-cost claim. Risky because "eliminates the crisis" overclaims against a SOM that is pilot-scale (est $50-150M), not proven at scale. Must hold true: Tesla actually commits a dedicated GTM function to senior living, and safety/insurer certification arrives on a timeline operators will wait for.
+
+**POSITIONING IF WE WERE 10X BOLDER**
+
+Optimus is the operating system for physical human care: a general-purpose robotic workforce that lets any household or facility on Earth staff physical assistance the way software staffed customer support, on demand, at near-zero marginal cost. Unlike every care model built on scarce human labor, Optimus decouples the availability of physical care from the local labor market, turning trustworthy in-person assistance into a manufactured good rather than a scarce service.
+
+**Critique:** This is genuinely category-defining, aligned with Musk's stated ambition that Optimus's TAM exceeds the vehicle business. Risky because it implies dignity and trust are solvable by manufacturing scale alone; the JTBD module found the resident's primary job is dignified, trusted personal care, precisely the ADL-grade capability with no regulatory pathway today. Must hold true: full clearance for frail-elderly physical contact is eventually achieved, and consumer acceptance follows falling price, neither of which is evidenced yet.
+
+**10x Alternative Positioning:** Optimus is the robot senior-living operators buy to stop paying agency-staffing markups, full stop, not a companion, not a medical device: a capital asset priced against avoided overtime and turnover cost within an 18-month payback window. This is riskier than the bolder vision above because it makes a hard financial promise Tesla cannot yet back (Optimus unit economics are undisclosed, per the competitive landscape module), but it is more effective as positioning because it gives a CFO buyer a number to underwrite the purchase against, rather than a vision to believe in. Specificity sells capital equipment; vision sells consumer products, and this is not yet a consumer product.
+
+**What are we NOT:** Optimus is not a medical device and does not perform ADL tasks (bathing, medication management). It is not a companion or loneliness-focused device like ElliQ. It is not, today, an in-home consumer product; any household framing is a 2028+ ambition, not a near-term offer. It is not a replacement for the emotional and relational dimension of human caregiving; it augments institutional staff capacity, it does not substitute for trusted personal care. Prospects expecting a certified in-home aide today would be buying the wrong thing.
+
+**Category Design**
+
+Category to own: Robotic Labor Augmentation for Care Operations. Buyers today compare any offer here to temp-staffing agencies, mechanical lift equipment, and single-task facility robots like Moxi, not to "robots" as a category. Eliminate: agency-staffing markups, device sprawl from stacking multiple single-task tools. Reduce: lift-injury claims, dependency on a shrinking local caregiver labor pool. Raise: staff safety and facility capacity without proportional headcount growth. Create: a new capital-equipment class, general-purpose robotic labor that improves continuously via software update, the FSD precedent applied to physical care. Education burden: operators must believe one general-purpose robot can reliably replace several single-task devices, that insurers will underwrite resident-contact tasks, and that Tesla's automotive safety and manufacturing credibility transfers into a regulated care setting, none of which is established today.
+
+**Sources**
+
+- Sean O'Neill, When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - applied to the "manufactured good vs. scarce service" framing in the bolder positioning.
+- W. Chan Kim and Renée Mauborgne, Blue Ocean Strategy (value innovation: eliminate-reduce-raise-create) - framework applied in Category Design section.
+- Prior modules from this session (Competitive Landscape, ICP, JTBD, TAM): used for beachhead framing, certification and unit-economics caveats, and the resident-dignity finding cited in the bolder positioning's critique.

@@ -1,0 +1,31 @@
+**Selected Personas**
+
+1. CPO / VP Product (Buying Office) - Largest product analytics budget; primary Pendo buyer; cross-sell to experiment outcomes is the highest-value bundled motion.
+2. VP Engineering / Head of Platform (Buying Office) - Controls release engineering budget; primary LaunchDarkly buyer; DORA metrics from Accelerate add measurable engineering leadership value.
+3. Product Manager (Key User) - Daily workflow spans both products; integration quality determines whether this is a genuine productivity gain or co-billing.
+4. Senior / Staff Engineer (Key User) - Implements flags in code; flag debt and SDK complexity are the acute pain points that drive or kill adoption at the technical layer.
+5. AI Product Builder / Platform Engineer (Agentic User) - Emerging budget holder for AI feature gating; represents the highest-growth use case within 12 months and validates the API-first architecture thesis.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| CPO / VP Product | When I need to connect feature releases to adoption outcomes, I want unified analytics and experiment results, so I can prove product decisions drive business metrics | Anxiety: accountable for KPIs with fragmented, conflicting data. Social: wants to be seen as data-driven, not gut-instinct | Amplitude or Heap exports stitched manually to LaunchDarkly flag logs in spreadsheets | A single dashboard linking flag state to NPS and adoption, eliminating the manual spreadsheet handoff |
+| VP Eng / Head of Platform | When I ship a major release, I want controlled rollout with instant rollback, so I can protect production without slowing deployment velocity | Anxiety: a bad release triggering an all-hands incident. Social: wants to be known as the leader who never breaks prod | Homegrown flag scripts or environment toggles; post-incident hotfixes | A production incident caused by an uncontrolled rollout that a feature flag would have contained |
+| Product Manager | When I set flag targeting rules, I want to see downstream adoption and retention data in the same tool, so I can close the experiment loop without switching tabs | Anxiety: shipping features into a black box with no fast feedback. Social: wants data to back roadmap choices in planning | LaunchDarkly in one browser tab, Pendo or Amplitude in another; manual cohort correlation | Pendo surfaces adoption data inline with flag configuration, reducing context-switching to zero |
+| Senior / Staff Engineer | When I maintain feature flags in production, I want clear flag lifecycle management and low SDK overhead, so I can ship fast without accumulating hidden technical debt | Anxiety: discovering 200 stale flags in prod with no owner. Social: wants to be trusted to own the release process end-to-end | Manual flag audits in code reviews; periodic cleanup sprints; internal dashboards tracking flag age | Stale-flag detection with automated ownership attribution baked into the SDK |
+| AI Product Builder / Platform Engineer | When I roll out a new LLM (large language model) model version or prompt variant, I want API-controlled targeting by user cohort, so I can gate AI features without a full redeploy | Anxiety: a prompt regression reaching all users simultaneously. Social: wants to be seen as the engineer enabling safe AI velocity | Environment variables or custom middleware per deployment; no cohort-level targeting without redeploys | A native AI feature flag type with model version control and cohort targeting exposed via REST API |
+
+**Agentic/Integration Note:** LaunchDarkly's API-first SDK design is the primary reason the AI Product Builder persona reaches for it over alternatives. If flag management cannot be accessed programmatically, this persona either builds custom middleware (increasing churn risk) or migrates to a competitor with a native agent SDK. The combined entity should expose a dedicated API surface for AI feature gating (model version, prompt variant, safety threshold) as a first-class product concept within 12 months to capture this emerging spend category before Statsig or Harness do.
+
+**Critical Assessment**
+
+The combined Pendo + LaunchDarkly proposition addresses a real workflow friction - the context-switching a product manager endures when connecting flag state to adoption outcomes - but the most acute pain for the highest-budget buyer (VP Engineering) is release risk containment, which LaunchDarkly already solves adequately as a standalone product. The central investor question is whether the analytics layer materially improves the VP Eng's job or whether it is primarily a CPO-side benefit bundled onto an engineering purchase. The two buying offices have structurally different switching triggers: VP Product switches when the data connection story is compelling; VP Eng switches (or stays) based on SDK reliability and rollback speed. A bundled platform sale that conflates these two motions risks being sold as a vision and evaluated as two separate line items side-by-side during renewal. The most honest read: the combined entity solves the right secondary job (experiment-to-analytics loop closure) well, but the primary job for the engineering buyer (zero-downtime releases with instant rollback) was already solved before the acquisition - meaning the bundle must prove incremental value to the engineering buyer specifically, not just the product buyer, to justify combined pricing and reduce churn risk at renewal.
+
+**Sources**
+
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - primary framework for JTBD structure and emotional/social job dimension
+- Prior module outputs (ICP, Market Sizing, Initial Framing) - persona selection, pain point evidence, and budget pool prioritization
+- LaunchDarkly G2 reviews (2023-2024) - SDK complexity and flag debt pain point validation
+- Pendo G2 reviews (2023-2024) - product manager workflow and context-switching pain validation
+- [Hidden Revenue Leaks](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - testing assumptions underlying the cross-sell JTBD hypothesis

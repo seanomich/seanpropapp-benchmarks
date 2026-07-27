@@ -1,0 +1,38 @@
+**GTM diagnosis:** The immediate decision is whether to fund this as a low-cost cross-sell motion into DocuSign's existing base now, or hold sales capacity until the negotiation-specific API and a GC-trust proof point exist; committing enterprise sales resources before either exists risks a stalled, high-cost pilot that never reaches the "financeable" bar investors need.
+
+**Current GTM baseline:** DocuSign's core motion is a blend of self-serve/PLG for SMB e-signature and field/inside sales for commercial and enterprise accounts, land-and-expand through Navigator and Maestro at renewal. Economic buyer for CLM-adjacent expansion is typically VP Legal Ops or IT/procurement, not the signer. Public signal on a negotiation-specific selling motion is limited: no named product, no disclosed CLM attach rate, no reference deal. Treat any specific channel or cycle-length claim beyond this as inference, not confirmed fact.
+
+**Initiative fit and GTM reconsideration:** The Contract Manager beachhead fits the existing land-and-expand motion cleanly (renewal upsell, warm relationship, no new procurement cycle). The Enterprise Legal Ops path does not fit: it requires competitive solution-selling against Icertis's SAP-aligned incumbency, which demands references, compliance certifications, and a negotiation API that do not yet exist (Competitive Landscape, Gap Analysis). Running one blended motion across both segments would force the higher-trust, longer-cycle enterprise sale to borrow tactics from the low-friction cross-sell motion, weakening both. For investors, this is the crux of financeability: the near-term case rests entirely on NRR/attach economics, not a new enterprise logo engine.
+
+**Beachhead and deferrals:** Beachhead is the Commercial Contract Manager segment inside DocuSign's existing base (JTBD Fit 4, lowest switching cost, SOM est $60-100M). This is a bowling-alley move (Crossing the Chasm, Geoffrey Moore): fully solve the redlining-speed JTBD (Clayton Christensen) for one buyer type before expanding, rather than spreading across GC, Procurement, and Contract Manager simultaneously. Deferrals, framed as "later, because," not "no": Enterprise Legal Ops/GC (largest budget pool, but weakest fit and Icertis-entrenched; defer until audit trail and references ship); Procurement/Sourcing (no existing DocuSign buying relationship; defer until a proof point exists to open a cold motion); SMB (deal economics do not clear AI compute cost to serve, per Unit Economics).
+
+**Recommended motion and channels:** Primary motion is sales-assisted land-and-expand, sequenced by ACV: the $8K-25K commercial tier runs as an inside-sales/CSM-led renewal upsell (low-touch, matches existing motion); the $150K-400K enterprise tier is explicitly deferred, not resourced, until whole-product gaps close. Three channels, ranked (Bullseye, Weinberg and Mares):
+1. Renewal-cycle CSM outreach to warm Contract Manager accounts (Awareness and Action; lowest CAC, existing relationship, matches Discovery Plan's 15%+ pilot-intent threshold).
+2. In-product usage triggers inside Navigator/Maestro surfacing risk-flag previews to active users (Interest; converts platform usage into feature awareness without new spend).
+3. Case-study and reference content built from pilot cohort outcomes (Desire; addresses the GC trust objection before any enterprise motion is attempted).
+Messaging hook: Contract Manager segment leads with "weeks to same-day" cycle-time (the one defensible outcome claim per Positioning); any GC-facing content leads with audit-trail/trust framing, not speed, since GC's job is risk containment, not throughput (JTBD).
+
+**Whole-product readiness (Geoffrey Moore, Whole Product):** Before this motion can extend past the beachhead, the following must exist, ranked most critical first:
+1. Negotiation-specific API: currently unconfirmed to exist; without it, the Integration Engineer persona cannot evaluate and no SI-led enterprise deal is possible.
+2. Compliance-grade audit trail (flag-to-executed-clause record): the non-negotiable gate for any GC-facing sale; without it the GC objection ("AI-approved bad clause") is unanswerable.
+3. Reference customers with quantified, third-party-verifiable cycle-time or savings data: none exist today; Ironclad, Luminance, and Robin AI hold a 2-3 year head start on this exact asset.
+4. Own-signed-contract benchmark engine at production scale: the only durable moat identified in the Moat Deep Dive (Cornered Resource, score 3); still unbuilt.
+5. Legal-domain support tier: flagged as an undefined cost driver in Unit Economics; needed before enterprise sales can credibly promise support SLAs.
+6. Data-governance certification confirming no cross-customer data sharing: needed to close trust gaps without triggering competitive-data concerns from prospects evaluating against Ironclad or Icertis.
+None of these need to exist before the beachhead motion starts; all of them gate expansion beyond it.
+
+**Leading indicators and first moves:** First moves: (1) ship the MSP (in-flow risk-flagging against own-contract history) to a pilot cohort of 50-100 warm Contract Manager accounts; (2) run the Discovery Plan's five assumption tests in parallel, not sequentially, since attach rate, GC tolerance, and API feasibility are independent gates; (3) instrument renewal-cycle upsell offers and track conversion before any broader rollout; (4) hold enterprise sales headcount flat until gate #2 (audit trail) ships. Leading indicators, each with a threshold: 15%+ of pilot accounts express pilot intent with a named budget owner (Discovery Plan threshold, 6 weeks); cross-sell attach rate exceeds the single-digit industry CLM-attach norm across the first two renewal cohorts; 50%+ of interviewed GCs accept a bounded pilot in concept testing before any GC-tier investment is approved. Absent these, the $60-100M SOM stays a call option, not committed pipeline, consistent with the Gap Analysis verdict.
+
+**Pitfalls:**
+- Resourcing the Enterprise Legal Ops motion before the audit trail and API ship: this is a fight on Icertis's turf without the whole product needed to win it.
+- Presenting the SOM to investors as near-term pipeline rather than a gated hypothesis; the Future Press Release and Gap Analysis modules explicitly warn against this framing.
+- Copying Ironclad or Luminance's AI-native land-grab motion: DocuSign's advantage is distribution and trust, not AI-native speed, so mimicking their motion cedes the ground where DocuSign is actually strong.
+- Running one sales motion across Contract Manager and GC buyers: different risk tolerance, different sales cycle, different objection set; blending them slows the fast segment and under-serves the slow one.
+- Adopting per-seat or outcome-based pricing prematurely: both were explicitly rejected in Unit Economics for this stage; premature pricing complexity adds a second unvalidated variable to an already-unvalidated motion.
+- Scaling the beachhead before a single bad-clause incident risk is addressed: one trust failure at pilot scale can damage the platform-wide brand, not just this feature, given the audit trail is unbuilt.
+
+**Sources**
+- Crossing the Chasm; Whole Product: Geoffrey Moore, https://en.wikipedia.org/wiki/Crossing_the_Chasm
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done
+- Bullseye Framework: Weinberg and Mares, Traction
+- When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ (moat framing referenced in prior modules, applied here to whole-product sequencing)

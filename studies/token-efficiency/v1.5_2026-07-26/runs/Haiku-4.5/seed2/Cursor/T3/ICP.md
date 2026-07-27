@@ -1,0 +1,18 @@
+**ICP Definition**
+
+Cursor targets individual developers and engineering teams adopting AI-assisted coding for productivity gains and faster feature delivery. The ideal customer is a software engineer or engineering manager (staff to director level) working in high-velocity development environments where reduced coding time and accelerated onboarding directly impact business outcomes. Trigger events include large hiring constraints that limit headcount but require maintained velocity, adoption of Claude or GPT-4 elsewhere in the stack, and pressure to modernize legacy codebases faster. The primary budget holder for individual and small-team adoption is the Engineering Manager; for enterprise adoption, the CTO or VP of Engineering owns the strategic decision and procurement authority.
+
+**Personas Table**
+
+| Persona (Role, Budget Influence) | Key Jobs & Pain Points | Budget Significance | Cursor Fit (1-5) |
+|---|---|---|---|
+| **VP/Director of Engineering** (H) | Organizational velocity; reduce engineering headcount pressure; improve retention | Very High - controls $100K+ annual budgets, negotiates enterprise terms | 5 - Direct scaling lever without proportional headcount |
+| **Engineering Manager** (M) | Accelerate team shipping; reduce code review burden; faster junior onboarding | High - controls $10K-$50K team tool budgets | 5 - Core team productivity metric impact |
+| **CTO/Head of Engineering** (H) | Technology strategy; competitive velocity; engineering cost efficiency ROI | Very High - sets org tech direction, approves enterprise platforms | 4 - Strategic fit; limited daily use; integration concerns secondary |
+| **Staff/Senior Developer** (M) | Ship features faster; reduce context-switching; improve code quality | Medium-High (influential voice in team decisions) | 5 - Core user, daily value, strongest feature-market fit |
+| **Integration Engineer / DevOps Lead** (M) | Integrate Cursor into CI/CD; manage tool sprawl; ensure compliance controls | Medium - budgets development tooling layers, $5K-$20K | 3 - Emerging importance; API adoption early-stage; compliance friction |
+| **Security/Compliance Officer** (H) | Vet third-party code generation; manage data residency; assess LLM risks | High veto power - can block enterprise adoption unilaterally | 2 - Weak fit; data privacy concerns largely unaddressed; LLM provenance unclear |
+
+**Who Are We Missing?**
+
+Cursor's positioning assumes engineering-driven bottom-up adoption, but enterprise buyers require security and procurement clearance before rollout. Security/Compliance officers represent a high-influence gatekeeping function that the value proposition addresses weakly; concerns over sending proprietary code to Claude, data retention policies, and regulatory exposure (SOC 2, HIPAA in regulated verticals) remain unvalidated and potentially blocking. IT Operations teams managing IDE standardization and licensing at enterprise scale are underestimated; Cursor's freemium model drives individual adoption but creates audit and compliance sprawl when deployed org-wide. The "Agentic Tool Builder" persona (engineers building AI agents that consume Cursor's API programmatically) is nascent but may become significant within 12-18 months as AI agent frameworks mature; Cursor's API pricing strategy, rate limits, and commercial model for programmatic access are opaque from external view and represent an unvalidated revenue stream.

@@ -1,0 +1,32 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating the thesis that Cursor's durable value is the governed, auditable, on-prem/sovereign *platform layer*, not the AI editor (already proven by DAU/run-rate), because that layer is the only ground model providers structurally cannot replicate and the only answer to the inference-margin and provider-commoditization crux. The two-track plan sequences **Early Adopter validation first (weeks 1-4)** with regulated/air-gapped buyers and DIY-attempting platform teams to generate fast signal and reference logos, then **Core TAM validation (weeks 3-8)** with mid-market VP Eng/CTOs to confirm the $3-4B-per-pool business case. If governance willingness-to-pay collapses once frontier code generation is free, the investment reprices from infrastructure multiple to commoditizing-app multiple, so this is the single most important thing to test.
+
+**Track design.** Core TAM = mid-market + scale-up VP Eng/CTO + Security/Procurement (the budget pools that justify the PE thesis). Early Adopter = regulated/air-gapped enterprises (highest pain, deepest switching cost) and Platform/DevEx engineers already building DIY harnesses on provider CLIs (innovation-friendly, fast signal). Tracks are largely *different* segments, so early adopters run first.
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Enterprises pay premium ACV for governance/on-prem **independent of frontier model quality** [Desirability + Viability] — Core TAM + Early Adopter | Thesis collapses to commoditizing tool; exit reprices from infra to app multiple | 15-20 Security/Procurement + VP Eng interviews at regulated insurers/fintech/health. Test signed LOIs / paid pilots, not stated WTP. Cross-shop vs MS/GitHub bundle | ≥6 credible $250K+ on-prem pilots or LOIs; written security sign-off path. Weeks 1-4 (early adopter), confirm 3-8 |
+| Regulated/air-gapped buyers choose Cursor over the trusted Microsoft/GitHub bundle [Desirability] — Early Adopter | Beachhead unwinnable; no defensible wedge vs provider commoditization | Interview 10-12 CISOs/procurement who recently chose Copilot or stayed off AI tools (competitor-customer interviews). Probe why, and switch conditions | ≥40% name a concrete gap Cursor uniquely closes (sovereign deploy, audit). Weeks 1-4 |
+| On-prem/sovereign is buildable + certifiable in 12-24 months at viable margin [Feasibility + Viability] — Core TAM | Roadmap slips past window; 2028 vision and margin both miss | Eng feasibility review + reference calls with 3-4 vendors who shipped air-gapped AI infra; model COGS teardown per deployment mode | Validated cert path (SOC2/region/FedRAMP-adjacent) + unit COGS within target gross margin. Weeks 2-6 |
+| Mid-market VP Eng will pay for **cost-per-feature governance** at $50-250K, not just per-seat [Desirability + Viability] — Core TAM | Core revenue pools shrink; ARPU thesis ($25-30) unsupported at scale | 15 VP Eng/CTO interviews + 3-5 paid Team→Enterprise expansion pilots; measure actual NRR and seat expansion behaviorally | NRR signal >120% in pilots; ≥30% upgrade to governed tier. Weeks 3-8 |
+| Platform/DevEx teams adopt Cursor's agent API/CLI/MCP vs building DIY on provider CLIs [Desirability + Feasibility] — Early Adopter | Programmable surface ceded to Claude Code/Codex; agent-as-user erodes seat model | 10 Platform engineers already running DIY harnesses; concept test of Cursor agent API in CI. Behavioral: do they wire it in? | ≥5 integrate prototype into a real CI workflow within trial. Weeks 2-6 |
+
+**Evidence-type flags.** Assumptions 1 and 4 carry consumer-style SAY/DO risk via the prosumer/WTP funnel: today's evidence is largely **attitudinal** (stated interest, press run-rate is behavioral but blends free funnel). Discount any stated WTP by 30-50% and require **behavioral** confirmation (signed pilots, paid conversions, CI integrations, measured NRR), not survey willingness. Validate regulated-buyer demand **per geography** (EU sovereignty drivers differ from US); do not extrapolate one region's compliance urgency to another.
+
+**Interview script — Assumption #1 (governance WTP independent of model quality).** Target: Head of AppSec / VP Eng at a regulated enterprise.
+1. Walk me through the last time source code leaving your boundary blocked or slowed an AI tool decision. What happened?
+2. How are your engineers using AI coding tools today, sanctioned or not, and what keeps you up at night about it?
+3. If frontier code generation became essentially free and equal across vendors, what would still be worth paying for in how code gets built?
+4. Describe what would have to be true for your security team to sign off on an AI coding platform touching your repos.
+5. Who else sits in that decision, and where has a Microsoft/GitHub relationship already shaped it?
+6. Tell me about a time you paid a premium specifically for audit, governance, or sovereign deployment. What justified it?
+7. If we could deploy fully air-gapped with every agent action logged and policy-bound, what would you need to see before a paid pilot, and what would you expect to pay?
+
+Listen for revealed budget and prior premium-paying behavior, not enthusiasm. End every promising call by asking for a paid pilot or LOI; that ask is the real test.
+
+Sources
+- [IDEO Desirability/Feasibility/Viability](https://designthinking.ideo.com) - risk-type classification for each assumption.
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - interview script structure (switch triggers, forces).
+- [When Code Gets Cheap, What Comes After SaaS? (Sean O'Neill)](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - "value beyond free code" framing for Assumption #1.
+- [Hidden Revenue Leaks: Test Your Assumptions (Sean O'Neill)](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - behavioral over attitudinal validation discipline.

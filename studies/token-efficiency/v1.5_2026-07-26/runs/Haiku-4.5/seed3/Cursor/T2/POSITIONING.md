@@ -1,0 +1,26 @@
+**Recommended Positioning**
+
+Cursor is an AI-native IDE and development platform that enables engineering teams to solve complex multi-file problems faster while maintaining code quality, designed for mid-market software teams facing hiring and retention pressure. Unlike GitHub Copilot (which generates isolated code snippets without architectural context) and traditional IDE-embedded AI tools (which treat AI as a secondary feature), Cursor embeds persistent codebase understanding and agentic multi-file reasoning into the core workflow, allowing teams to ship complex systems with fewer senior engineers and competitive total cost of ownership.
+
+This positioning directly addresses the Engineering Manager's core JTBD from the ICP analysis: maintain team velocity while scaling headcount. It also serves the Senior Engineer persona (solve architectural complexity without manual code archaeology). The market segment is real and underserved - Copilot's enterprise bundling creates friction for mid-market independent budgeting, and Copilot's snippet-generation approach leaves multi-file reasoning gaps. What is strong: realistic, defensible beachhead with proven willingness to pay ($20/month at scale). What is risky: feature differentiation is not architecturally durable. Copilot will ship equivalent multi-file reasoning within 6-12 months per competitive analysis. Critical assumption: Cursor sustains material technical differentiation while building enterprise compliance infrastructure (SAML, audit, SOC 2) within 12-18 months. Without both, mid-market becomes commodity pricing competition where Copilot's $10/month bundling advantage dominates.
+
+**Positioning If We Were 10x Bolder**
+
+Cursor is the operating system for AI-native development teams, transforming agentic code generation from a developer productivity feature into a governed, production-ready development platform. Unlike point tools like Copilot (vendor-locked to GitHub/Microsoft, feature-first, snippet-oriented) and fragmented agentic workflows (unscalable, hard to govern), Cursor allows teams to architect AI-first products by integrating code reasoning, compliance, testing, and cross-team collaboration into a single platform that teams version, test, and deploy like application code itself.
+
+This repositions Cursor from "better IDE alternative" to "platform for AI-native product architecture," structurally a larger market with platform-based defensibility (API lock-in, ecosystem effects, governance moat). Targets enterprises building AI-first products (agentic features in core offering), not just using AI to accelerate legacy engineering. What is strong: avoids commodity feature competition, captures emerging long-term market, builds defensibility via platform effects and API maturity. What is risky: requires production-ready API, team and governance features, enterprise compliance, and multi-file agentic capabilities within 12-18 months (currently not in product). Leaves significant near-term revenue on table from individual developers and small teams (highest funnel volume). Critical assumption: enterprise demand for "AI-native development platform" as infrastructure is real and will sustain pricing power. If enterprises continue treating AI as supplemental tooling (not architectural), this is aspirational.
+
+**10x Alternative Positioning**
+
+Cursor is the only IDE where humans review code and agents write it. Unlike traditional development (humans write, humans review, expensive, slow) and Copilot (isolated snippet generation requiring manual integration), Cursor shifts engineering economics: agents handle implementation and refactoring across entire repositories while humans focus on architecture, security, and business logic. This is a fundamental restructuring of the development flywheel, not a productivity multiplier.
+
+This positioning is intentionally provocative and future-facing. It acknowledges Cursor's survival advantage is not "better snippet generation" but "the IDE that thrived during the shift from human-written to agentic-written code." It currently oversells product capability (agents are not yet there), but it is honest about trajectory and compounds with each capability milestone.
+
+**What Are We NOT?**
+
+Cursor is NOT a cheaper Copilot alternative with identical feature parity. NOT enterprise software requiring six-month implementations and large sales organizations. NOT a general-purpose code generation tool that works equally well on one-liners and full-repository refactors. NOT a DIY model builder or LLM wrapper. NOT a compliance or security platform (we lack SOC 2, SAML, audit logging at launch). NOT trying to win Copilot's enterprise customers by matching GitHub's bundled motion. NOT for developers who are happy with Copilot and shopping on price alone. NOT for cost-conscious organizations on hiring freezes or not investing in AI-enabled development practices.
+
+**Sources**
+
+- Prior Cursor proposition modules: Ideal Customer Profile, Jobs To Be Done, Competitive Landscape, Market Sizing and TAM
+- O'Neill, Sean, "When Code Gets Cheap, What Comes After SaaS?": https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ (moat defensibility, feature convergence risk)

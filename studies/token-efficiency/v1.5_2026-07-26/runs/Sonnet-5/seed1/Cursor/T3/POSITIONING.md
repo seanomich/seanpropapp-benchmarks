@@ -1,0 +1,21 @@
+Cursor is the AI-native coding environment that lets engineering teams ship production code at the speed of thought, for organizations that have outgrown autocomplete-only tools. Unlike GitHub Copilot and JetBrains AI Assistant, Cursor combines a tuned, codebase-aware context engine with multi-step Agent mode, so engineers spend less time re-explaining intent and more time reviewing finished work.
+
+**Critique:** Strong: grounded in the JTBD finding that ICs rate Cursor 5/5, and it differentiates on the defensible layer (context/retrieval engine), not raw model quality, which the Competitive Landscape module flagged as the most replicable, least defensible layer. Risky: "production code" implies enterprise-grade trust Cursor has not yet earned (CISO fit 2/5, no SOC2/FedRAMP parity with GitHub). The assumption that must hold: Cursor's context engine plus Agent mode stays measurably better at task completion than Copilot or Claude Code, or this collapses into "nicer UI, same underlying model."
+
+**POSITIONING IF WE WERE 10X BOLDER**
+
+Cursor is the operating system for how software gets built, where AI agents and engineers work as one team, for every engineering organization that wants software delivered, not just code written. Unlike GitHub Copilot, an autocomplete plugin bolted onto legacy tooling, and Devin, a narrow task-bot, Cursor replaces the IDE itself as the unit of work, billed on outcomes delivered rather than seats occupied.
+
+**Critique:** Strong: reframes the competitive set away from per-seat budgets and toward the outcome-based pricing shift flagged as a risk in Market Sizing, expanding addressable value beyond the current $3-5B SAM. Risky: outcome-based billing requires ROI instrumentation Cursor has not built (a gap JTBD identified for CTO/CISO buyers), and "replaces the IDE" invites platform risk if Microsoft bundles an equivalent agentic experience into VS Code for free. Must hold true: multi-step agent reliability provably exceeds Copilot, Claude Code, and Devin at enterprise scale, and Cursor owns the ROI measurement layer before a hyperscaler commoditizes it.
+
+**10x Alternative Positioning**
+
+Cursor is the only coding environment built to outlive the model war: while GitHub, Anthropic, and OpenAI each push their own AI into your workflow, Cursor is the neutral, model-agnostic layer engineering leaders trust to run the best model for every task, today and whichever wins tomorrow.
+
+This is riskier than the 10x-bolder version because it is not about scope, it is about picking a single, falsifiable identity: neutrality as the moat, not the model. It puts Cursor in visible tension with Anthropic, its own model supplier, a channel-conflict risk the Competitive Landscape module already flagged. It invites the obvious rebuttal: why wouldn't a frontier lab build that neutrality itself. But it names the one structural truth none of Cursor's rivals can credibly claim (Copilot leans OpenAI/Microsoft, Claude Code is Anthropic-only), converting a supplier-dependency weakness into the reason enterprises standardize on Cursor rather than a single model vendor.
+
+**What are we NOT**
+
+Cursor is not an autonomous "AI software engineer" that replaces developers and completes tickets unsupervised; that is Devin's claim, and Cursor keeps a human reviewing and directing every change. Cursor is not a compliance-first, air-gapped enterprise platform until its certification gaps close; that segment belongs to GitHub Enterprise today. Cursor is not a general-purpose chatbot, project-management tool, or ticket tracker. A prospect expecting FedRAMP-ready, zero-review autonomous coding today is buying the wrong tool, and sales should say so rather than oversell.
+
+For an investor: the benefit is measurable in principle (cycle time, PR throughput, task completion rate) but currently unverified at enterprise scale. Positioning that claims productivity gains without the ROI instrumentation flagged in the JTBD module is a claim Cursor cannot yet defend in a board-level renewal conversation, which is the real test of whether this positioning converts to durable enterprise ARR.

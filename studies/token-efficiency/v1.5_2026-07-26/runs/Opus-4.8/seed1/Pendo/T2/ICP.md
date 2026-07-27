@@ -1,0 +1,20 @@
+**ICP Definition**
+**Ideal organization:** B2B software companies (and software-led enterprises) with 200–5,000 employees, mature product and engineering functions running continuous delivery, est $50M–$2B revenue, headquartered in North America or EMEA, post product-market-fit and scaling release velocity. Sweet spot: orgs already running Pendo for analytics/DAP that also ship behind feature flags.
+**Trigger events:** A painful production incident from an un-gated release; adoption of trunk-based / continuous deployment; a Statsig or Amplitude renewal forcing a "consolidate the analytics + flags + experiments stack" decision; a new VP Eng or CPO mandating measurable release governance; M&A integration requiring unified product tooling.
+**Budget holder:** Historically the CPO/VP Product (Pendo's buyer). The deal's strategic test is whether Pendo can also win the VP Engineering / Platform Eng budget (LaunchDarkly's buyer), which today sits in a separate cost center. Joint sponsorship by both, or a CTO who owns both, is the high-value path.
+
+**Personas Table**
+
+| Persona (Role, Buy Influence H/M/L) | Key Jobs & Pain Points | Pendo Fit (1-5) |
+|---|---|---|
+| CPO / VP Product (Buying Office, H) | Tie release decisions to adoption and retention; prove feature ROI. Pain: flags and analytics live in disconnected tools, no closed loop. | 5 - core Pendo buyer; the combined "measure + experiment" loop is the thesis. |
+| VP Engineering / Platform Eng (Buying Office, H) | Safe progressive delivery, kill-switch risk control, release governance. Pain: Pendo has no credibility with eng today; procures flags independently. | 2 - the critical net-new buyer the deal must win; weak existing trust. |
+| Product Manager (Key User, M) | Run experiments, target cohorts, read adoption data without engineering tickets. Pain: stitching flag exposure to analytics manually. | 4 - strong daily-use alignment if exposure data flows into Pendo. |
+| Senior / Platform Engineer (Key User, M) | Wrap releases in flags, manage targeting rules, technical debt cleanup. Pain: skeptical of product-suite lock-in; values LD's SDK depth. | 3 - real fit via LD, but loyalty is to LD, not Pendo. |
+| Growth / Experimentation Lead (Key User, M) | Unified A/B testing on one source of truth. Pain: overlapping experimentation in both tools causes confusion. | 4 - benefits most from convergence; also where product overlap must be rationalized. |
+| Integration / DevTools Engineer (Agentic/Integration, M) | Embed flags and event data into CI/CD, IaC, and AI coding agents via API/SDK. Pain: governance and audit across programmatic flag changes. | 3 - LD's API surface is strong; Pendo's is thinner. |
+
+**Agentic Tool Builder (12-month view):** Increasingly relevant. AI coding agents now create and toggle flags programmatically; LaunchDarkly's API/SDK and audit/governance layer is a genuine moat as machine-driven releases scale. Pendo alone has limited programmatic pull, so this persona is a real reason the combined entity is more defensible than two point tools. Confidence: medium; adoption of agent-driven release management at enterprise scale is early, mostly demos not deployed governance.
+
+**Who Are We Missing?**
+The core assumption (one budget, one buyer) is likely too narrow. Eng and Product budgets are usually separate, so cross-sell may stall at the org chart, not the value prop. Overlooked segments: SRE/DevOps and Release Engineering (true flag owners, not "product" people), Security/Compliance (flag audit, SOC2), and FinOps (usage-based LD cost control). Internal resistance is the real risk: engineering teams who distrust a product-suite acquisition may keep LaunchDarkly only until contract renewal, then defect to Statsig or open-source Unleash. Net-new logos outside Pendo's install base remain unproven.

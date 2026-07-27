@@ -1,0 +1,29 @@
+The quotes below are hypothetical, imagining what key buyer personas would say if Tesla Optimus resolved their most acute pain points. Three will appear in the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+Five proposition benefits are represented: EBITDA recovery from labor cost reduction (Group CFO / COO, two rows), clinical safety validation (Director of Nursing), resident engagement and family satisfaction (Activities Director), and enterprise deployment scalability (Robotics Integration Engineer). Buyers express the physical ADL task execution moat as an outcome, not a capability, so it surfaces in every row without requiring a row of its own. The Home Care Agency COO persona is intentionally excluded: it is the lowest-priority ICP segment with materially harder Phase 1 unit economics, and including it would overstate near-term addressable revenue. The CFO / COO persona appears twice because CapEx approval and ongoing cost reduction are separate conversations in the buying process, each requiring distinct evidence.
+
+**Customer Quote Table**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| Group CFO / COO: Agency staffing cost at 1.3-1.8x standard wages; CNA vacancy rate exceeding 20% | RaaS unit cost at or below fully-loaded agency shift; measurable reduction in labor cost per resident day | "Agency fees were running $4,200 per open shift and vacancy kept climbing. Year one of the Optimus pilot, we cut agency hours 38% across two facilities. Labor cost per resident day is finally moving in the right direction." said Marcus Tran, CFO at a PE-backed senior living group. | Strong: specific dollar figure and percentage reduction directly validate the EBITDA thesis. Most financially credible quote in the set. |
+| Group CFO / COO: Justifying est $500K+ CapEx to a PE board without existing reference operators | RaaS monthly cost at price parity with agency shift; zero turnover, overtime, and no-show cost exposure | "I approved CapEx on one condition: unit cost below a fully-loaded agency CNA shift. At $4,500 per month we hit parity before counting zero turnover and zero no-shows. The math works." said Sandra Kowalski, COO at a regional senior living REIT. | Strong: price-parity framing resolves the CapEx approval objection directly; credible for PE board presentations. |
+| Director of Nursing / VP Care Operations: Clinical safety liability; risk of a resident incident and personal accountability | Controlled deployment evidence: zero falls attributable to robot interaction over a 90-day supervised cohort | "My biggest fear was a clinical incident I'd have to defend. After a 90-day supervised cohort: zero falls attributable to robot interaction, fewer near-miss events per shift. The evidence gave me enough to move forward." said Priya Mehta, VP Care Operations at a multi-state assisted living group. | Medium: the hedged close is authentic but softens testimonial impact. Better suited to clinical audiences than a general press release lead. |
+| Resident Experience / Activities Director: Resident isolation when activity staff time is rationed across 30+ residents | One-on-one engagement capacity restored without incremental headcount; measurable family satisfaction score improvement | "Thirty-four residents, 1.5 activity staff per hour; I had to choose between group programming and one-on-ones. Optimus handles structured one-on-ones for isolated residents while my team runs groups. Family satisfaction scores moved from 3.6 to 4.2 in six months." said Teresa Alvarez, Activities Director at an assisted living community. | Strong: before/after satisfaction score quantifies resident quality of life impact; accessible to non-technical investor and journalist audiences. |
+| Robotics Integration Engineer: Manual task logging across two systems eroding the labor savings case post-deployment | Automated PointClickCare integration; weekly compliance reporting reduced from four staff hours to 20 minutes | "Before the connector was live, staff were logging every task handoff manually in two systems; the overhead was destroying the labor savings argument. Once the PointClickCare integration went live, compliance reporting dropped from four hours to 20 minutes." said Anika Schulz, Robotics Integration Engineer at a senior living technology company. | Medium: technically credible but low press release appeal; strongest in enterprise sales collateral and investor due diligence packages. |
+
+**Recommended Top 3 for the Press Release**
+
+Group CFO / COO (Marcus Tran): the financial anchor. A 38% reduction in agency hours and a specific per-shift cost figure ($4,200) give journalists and investors a concrete data point that converts the cost thesis from hypothesis to reference-case evidence.
+
+Director of Nursing / VP Care Operations (Priya Mehta): addresses the hardest barrier in the buyer journey. A safety-validation quote from a clinical authority pre-empts the objection that dominates every media and investor inquiry about humanoid robots in care settings.
+
+Resident Experience / Activities Director (Teresa Alvarez): a measurable human outcome that makes the announcement legible beyond the C-suite. The satisfaction score shift (3.6 to 4.2) signals resident quality of life, not just cost reduction, broadening the audience for the announcement.
+
+Together they cover financial ROI, clinical safety, and resident quality of life across three distinct stakeholder audiences without repetition.
+
+**Sources**
+
+No new external sources referenced. All personas, pain points, and proposition benefits derive from prior module outputs (ICP, JTBD, Positioning).

@@ -1,0 +1,33 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether Cursor can capture durable, infrastructure-grade revenue rather than a fragile seat-tool premium that Microsoft bundling and model-provider CLIs erode. This matters because the entire investment thesis rests on three unproven demand claims (CFO-defensible productivity delta, CISO governance pull, WTP resilience) plus two margin/feasibility claims. We sequence an Early Adopter track first (weeks 1-4: high-velocity scale-ups and agentic tool builders already running multi-model DIY setups) to generate fast PMF signal and case studies, then a Core TAM track (weeks 3-8: mid-market/enterprise CTO + CISO budget pools) to confirm the larger business case before doubling down on capital.
+
+**Two tracks.** Early Adopter = 20-200 engineer scale-ups where velocity is existential and switching cost is near zero; these reveal whether the value is real and where we win first. Core TAM = mid-market and enterprise (CTO owns the est $3.5-8B velocity budget; CISO holds the veto), confirming whether the big, durable, expansion-priced market exists.
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Eng leaders can defend a productivity delta vs bundled Copilot to their CFO. **[Desirability + Viability]** — Core TAM (+EA) | Thesis collapses; Cursor is a "nice-to-have" displaced at renewal by near-zero-marginal-cost Copilot. | Interviews: 15 CTO/VP Eng on Business/Enterprise; 8 Copilot-renewal buyers who evaluated and declined Cursor (competitor-customer interviews). Pull merge-cycle/seat telemetry from 5 friendly accounts. | 8/15 cite a quantified delta they would defend at renewal; telemetry shows >30% active-seat uplift in 2 cohorts. Weeks 3-8. |
+| CISOs will champion (not just tolerate) the governed AI-authorship ledger + VPC inference, converting veto into purchase. **[Desirability]** — Core TAM | No CISO pull means no enterprise expansion; governance build (12-24mo, partly aspirational) wasted. | Interviews: 12 CISOs in regulated/scaling software cos; concept-test the audit ledger + zero-retention prototype. Ask for written security-requirement checklists. | 5/12 add Cursor governance to an approved-tooling shortlist; 3 willing to co-design a pilot. Weeks 4-8. |
+| Per-seat WTP holds as Claude Code / Codex CLI usage pricing compresses. **[Viability]** — both | Margin and revenue-per-seat erode; "infrastructure multiple" reverts to commodity tool multiple. | Van Westendorp + pricing-sensitivity interviews with 20 buyers across EA and Core; analyze public CLI token pricing vs blended Cursor seat cost. Test platform/API price framing. | Median acceptable Business price >=$40/seat/mo with stated renewal intent; platform framing beats seat framing in 60% of tests. Weeks 2-6. |
+| Gross margin survives inference cost pass-through at enterprise volume. **[Feasibility + Viability]** — Core TAM | Growth is unprofitable; the more we sell, the worse unit economics get. | Internal COGS/seat teardown by tier; model routing-mix analysis; benchmark against own-inference cost curve. Validate with 3 high-usage accounts' actual token consumption. | Blended gross margin >=60% at Business tier with realistic heavy-user mix; routing reduces COGS >=15%. Weeks 1-5. |
+| Agentic builders stay on a Cursor API/agent surface rather than migrating to model-provider CLIs within 12 months. **[Desirability + Feasibility]** — Early Adopter | The leading-indicator segment leaks first; signals category disintermediation moving up-stack. | Interviews + prototype test: 12 integration/agentic engineers already scripting against Claude Code/Codex. Test a Cursor headless/API prototype against their actual workflows. | 7/12 prefer Cursor API for orchestration + governance over raw CLI in a live task; 3 commit to pilot. Weeks 1-4. |
+
+This is a B2B/Digital analysis; the SAY/DO consumer methods, conjoint panels, and stated-WTP discounts do not apply. The behavioral proxy here is usage telemetry: weight active-seat rates, merge-cycle deltas, and renewal intent over stated buyer enthusiasm, and prefer accounts' actual token/usage logs over interview claims wherever available.
+
+**Interview script - Assumption #1 (CFO-defensible productivity delta vs Copilot).** Target: CTO/VP Eng and Eng Managers on paid team plans, plus Copilot renewers who declined Cursor.
+
+1. Walk me through the last time you had to justify a developer-tooling spend to finance. What number did they actually care about?
+2. How do you measure engineering output today, if at all, and which of those metrics does your CFO or board ever see?
+3. Tell me about your current AI coding setup - what you use, what it costs, and how that decision got made.
+4. When you've tried AI coding tools, what changed in your team's actual delivery - and how do you know it wasn't just a feeling?
+5. If Copilot is already bundled in your GitHub or Azure agreement, what would another tool have to prove to win a separate budget line?
+6. Describe a time you removed or downgraded a dev tool. What triggered it, and what evidence drove the call?
+7. If I claimed a tool let you ship roughly twice the working software at the same headcount, what would you need to see before you believed it enough to pay a premium?
+
+Probe throughout for revealed behavior (what they bought, kept, cut) over stated intent, and capture any hard metric they already track.
+
+**Sources**
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - risk-type classification of each assumption.
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - interview-script framing around buyer jobs.
+- Sean O'Neill, "Hidden Revenue Leaks: Test Your Assumptions": https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ - NIHITO and assumption-testing discipline.
+- Sean O'Neill, "When Code Gets Cheap, What Comes After SaaS?": https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - WTP/margin and disintermediation risk framing.

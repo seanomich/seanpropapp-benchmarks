@@ -1,0 +1,30 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses must be validated with real operators, agencies, households, and insurers, not internal consensus. The press release is a hypothesis document, not a strategy document.
+
+**Executive Summary**
+
+This plan validates whether Tesla can certify Optimus for paid physical contact with vulnerable people before a rival does, and whether either buyer group (operators or affluent households) will actually pay at the assumed price. This matters because the entire positioning collapses if certification and underwriting do not materialize, per the Positioning module's stated dependency. The two-track approach sequences Early Adopter validation (senior living operators, home care agencies: higher pain, existing budget lines, faster liability path via supervised non-clinical tasks) in weeks 1-4 to generate real evidence, then uses that evidence to de-risk Core TAM validation (affluent DTC households, the larger long-term revenue pool Tesla's public narrative depends on) in weeks 3-8. If early adopter pilots stall on certification, Core TAM validation should pause rather than proceed on hope.
+
+**Top 5 Riskiest Assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach | Success Criteria & Timeline |
+|---|---|---|---|
+| **[Early Adopter]** Insurers will underwrite Optimus for physical contact tasks near residents. **[Feasibility + Viability]** | No underwriting means no legal pilot path; the entire liability-first positioning collapses regardless of product quality. | Interview 8-10 workers' comp and general liability underwriters/brokers serving senior living; interview 10 operator risk managers on what evidence underwriters require. | 3+ underwriters confirm a plausible (even if conditional) path to coverage within weeks 1-4. Zero paths found = pivot positioning away from liability-first framing. |
+| **[Both]** Current Optimus autonomy (vs. teleoperation) is sufficient for unsupervised task execution near people. **[Feasibility]** | If tasks require hidden teleoperation, unit economics and scalability assumptions collapse; this is a labs-stage capability, not deployed. | Request third-party technical audit or site visit to a live Fremont/Giga deployment; cross-reference against Reuters/The Information reporting; ask Tesla directly for autonomy-rate disclosure. | Independently verified autonomy rate for target tasks obtained by week 4. No verification obtainable = flag as unresolved, high-severity gap in every downstream module. |
+| **[Early Adopter]** Operator COOs will pilot an uncertified device despite liability exposure. **[Desirability]** | If operators require certification before any pilot, the "pilot now, certify later" sequencing in the pitch is invalid, delaying all evidence generation. | Interview 15-20 COOs/VPs of Operations at 50-200+ bed operators (existing Tesla contacts plus cold outreach); ask what evidence threshold triggers a pilot commitment. | 5+ operators commit to a defined pilot scope within weeks 1-4 under current (uncertified) conditions. Fewer than 3 = reframe pilot terms or delay launch. |
+| **[Core TAM]** Affluent households will pay est $20,000-$30,000 (hardware plus subscription) at scale, not just in survey response. **[Desirability + Viability]** | DTC is the largest long-term revenue pool per Market Sizing; if stated willingness to pay does not convert to purchase, the "10x bolder" and board-facing narratives both fail. | Survey panel (attitudinal, n=200+) as a floor only; follow with 15-20 behavioral interviews of adult-child decision-makers who have already paid for comparable care solutions (in-home aides, assisted living deposits); analyze PERS/ElliQ conversion and churn data as revealed-preference proxy. | Apply a 30-50% skepticism discount to any stated WTP figure. Require at least one behavioral proxy (deposit, financing pre-qualification, or analogous purchase) before treating DTC demand as validated. Weeks 3-8. |
+| **[Early Adopter]** Frontline caregivers and unions will not block deployment even when leadership approves. **[Desirability]** | Per JTBD, staff trust is a hard gate independent of the buying decision; union resistance can stall or kill deployment regardless of COO sign-off. | Interview 10-15 frontline CNAs/caregivers and 3-5 union representatives at target facilities; observe a supervised task demo and measure stated and observed comfort level before/after. | Majority of interviewed staff report neutral-to-positive sentiment after a live demo, with no formal union objection raised, by week 4. |
+
+**Interview Script: Senior Living Operator COO / Risk Manager (Insurer Underwriting Assumption)**
+
+1. Walk me through what happens today when you add new equipment or a new service line that touches direct resident care, what does your insurance review process look like?
+2. What would your broker or underwriter need to see before covering a robot performing physical tasks (transfers, mobility assistance) near residents?
+3. Have you ever had a coverage request denied or delayed for new technology? What happened?
+4. If Tesla offered pre-negotiated underwriting terms, what would make you trust those terms versus verifying independently?
+5. What is your current annual workers' comp premium trend, and how much of that is tied to lifting/transfer injuries specifically?
+6. If a pilot unit were involved in any incident, minor or major, what internal or regulatory process would that trigger?
+7. What is the single biggest reason you would say no to a supervised pilot today, even if it were free?
+
+**Sources**
+- Jobs To Be Done framework: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com
+- Prior module outputs (Market Sizing, ICP, JTBD, Competitive Landscape, Future Press Release Internal FAQ) carried forward segment sizing, beachhead logic, and the certification/autonomy dependencies this plan validates.

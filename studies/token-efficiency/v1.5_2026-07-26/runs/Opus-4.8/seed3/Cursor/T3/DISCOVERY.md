@@ -1,0 +1,33 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether Cursor's beloved bottom-up usage converts into defensible enterprise revenue: that a VP Eng will pay a premium for governed velocity over free, bundled Copilot, that Security will approve once on-prem/sovereign exists, and that the three capability gaps (owned models, sovereign deployment, agent/CLI surface) are buildable before model labs commoditize the layer. This matters because the entire PE thesis is binary on execution, not on UX delight. We run two tracks: Early Adopter first (weeks 1-4) to harvest fast signal from high-pain mid-market and regulated teams already attempting DIY, then Core TAM (weeks 3-8) to confirm the est $6-9B enterprise business case with the budget holders and veto holders who gate it.
+
+**Track definitions.** Early Adopter = digitally-native mid-market teams (50-500 engineers) already running Cursor bottom-up, plus regulated/sovereign teams whose rollouts are stalled on deployment (highest pain, fewest alternatives). Core TAM = enterprises up to 2,000 engineers where VP Eng owns the line item and Security holds veto, the budget pool that justifies the investment.
+
+**Evidence note (B2B SAY/DO):** stated willingness-to-pay from buyers overstates actual WTP. Treat any verbal "yes we'd pay" as attitudinal; require a behavioral proxy (signed pilot, paid POC, seat-expansion data) before scoring an assumption validated.
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| VP Eng pays a premium for governed, provable velocity vs free/bundled Copilot **[Desirability + Viability]** — Core TAM | Monetization collapses; Cursor caps at prosumer/SMB, SAM halves; thesis fails | 12-15 VP Eng/CTO interviews (current paying, churned, and Copilot-standardized prospects); pricing teardown; pull paid-POC conversion data. Behavioral, not attitudinal | 5+ name a board-defensible velocity metric and commit to a paid pilot at current ARPU. Weeks 3-8 |
+| Owned/fine-tuned models on edit-acceptance telemetry are buildable and add real value before labs commoditize **[Feasibility]** — both tracks | Margin stays hostage to frontier COGS; no durable moat; infra multiple unjustified | Technical due diligence with Cursor ML leads; benchmark fine-tuned vs frontier on retention/acceptance; interview 3-4 independent ML infra experts | Demonstrated acceptance-rate or cost lift from proprietary data, with a credible 12-month build path. Weeks 3-8 |
+| Security/IT approves rollout once on-prem/sovereign + zero-retention exist; deployment is the gate, not a permanent blocker **[Desirability]** — Core TAM | Top est $6-9B pool stays locked; enterprise motion stalls regardless of dev love | 8-10 Head of AppSec / CISO interviews at regulated and enterprise targets; review actual security checklists from stalled deals | 4+ confirm self-hosted + SOC2 + SSO/SCIM removes their veto and unblocks a named, sized deal. Weeks 2-7 |
+| Per-developer monetization (est $300-600/yr) holds and does not compress within 12 months as agentic pricing emerges **[Viability]** — both | Unit economics erode; growth masks declining ARPU; exit multiple compresses | Win/loss interviews; competitor customer interviews (chose Copilot/Claude Code/Codex on price); track NRR and ARPU cohorts as behavioral evidence | NRR above 110% in mid-market cohorts; no >20% realized price erosion in renewals. Weeks 1-8 |
+| Agentic Tool Builders standardize on Cursor's versioned CLI/agent surface rather than building on Claude Code/Codex/Amazon Q **[Desirability + Feasibility]** — Early Adopter, then Core | The one durable switching cost (embedded pipeline dependency) never forms; rivals route around the editor | 6-8 Platform/DevEx and agentic-builder interviews at teams already wiring agents into CI; concept-test a documented, SLA-backed CLI prototype | 3+ commit to building a production pipeline dependency on Cursor's surface over a model-owner CLI. Weeks 1-5 |
+
+**Sequencing.** Weeks 1-4 prioritize Early Adopter assumptions (monetization durability, agentic surface, deployment pain) because these teams give fastest, cheapest signal and generate the case studies that de-risk the enterprise pitch. Weeks 3-8 run the Core TAM assumptions (VP Eng premium, Security gate, feasibility DD) that confirm the large business case. The #1 most devastating assumption is the VP Eng premium: if buyers will not pay above free Copilot for governed velocity, no amount of UX love saves the thesis.
+
+**Interview script — VP Eng / CTO (validating the #1 assumption):**
+1. Walk me through the last time your team adopted or rejected a developer tool. Who decided, and what actually changed their mind?
+2. What are you using for AI coding today, and how did that choice get made (bottom-up, mandate, bundled)?
+3. When you justify engineering tooling spend to your board or CFO, what specific metric do you point to? Have you ever had to defend it?
+4. Copilot is bundled and effectively free inside your Microsoft agreement. What would have to be true for you to pay extra, per developer, for something else?
+5. Tell me about a time an AI agent or tool did something in your codebase you could not explain or audit. What happened next?
+6. If a tool let agents write a large share of your code with policy checks, logging, and reversibility, what would that be worth, and how would you prove it?
+7. What has stopped you from rolling an AI coding tool out company-wide so far?
+
+Listen for unprompted velocity metrics and security objections; discount any stated price until backed by a signed pilot.
+
+**Sources**
+- [IDEO Desirability/Feasibility/Viability](https://designthinking.ideo.com) - risk-typing framework for each assumption.
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - interview design anchored on buyer jobs and switching triggers.
+- [Hidden Revenue Leaks (Sean O'Neill)](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - testing assumptions over internal consensus (NIHITO).

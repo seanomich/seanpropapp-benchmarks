@@ -1,0 +1,32 @@
+**Persona Selection (5 of 6 from ICP)**
+
+1. **General Counsel / CLO** - Largest budget authority; the investor thesis on outside counsel cost reduction runs directly through this persona's P&L mandate
+2. **Legal Operations Director** - Highest ICP fit score (5/5); the daily orchestrator of the exact workflow problem IAM is targeting
+3. **VP Revenue / Commercial Operations** - Controls the est $900M mid-market SAM segment; represents the speed thesis that differentiates DocuSign from legal-only CLM competitors
+4. **Contract Manager / Senior Paralegal** - Highest-frequency user; product stickiness and retention are won or lost on their daily experience
+5. **Integration / LegalTech Engineer** - Required for API surface analysis; agentic adjacency identified in ICP as emerging within 12 months
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| General Counsel / CLO | When legal spend rises and contract risk goes unreviewed, I want a scalable AI governance layer so I can reduce outside counsel cost without increasing exposure | Fear: one missed indemnification clause triggering liability. Wants to be seen as a modern, data-driven GC - not a bottleneck | Outside counsel review for high-risk clauses; inconsistent associate-level screening for routine terms | Verified case study showing 20%+ reduction in outside counsel hours with measurable risk-coverage metrics |
+| Legal Operations Director | When I manage 500+ active contracts across email and Word, I want a single workspace tracking redlines, enforcing playbook, and surfacing version history so I can close faster and prove legal's efficiency | Anxiety: a version-control failure or missed clause that derails a live deal. Wants to run legal ops like a modern operations function, not a paper-shuffling department | Word tracked changes plus email plus SharePoint or Google Drive; fragmented and no playbook enforcement | IAM integrates with or replaces current CLM at comparable cost with documented cycle-time reduction |
+| VP Revenue / Commercial Operations | When legal review delays my deal close cycle, I want a self-service negotiation layer pre-approved by legal so I can move without creating compliance risk | Frustration: missing quarter-end because a contract sat in legal for two weeks. Wants to be the person who removed the bottleneck, not the one who accepted it | Escalate to legal, wait, then push through informally or lose the timing window | Proof that playbook-compliant terms can be negotiated without a legal touchpoint - quantified by days-to-close reduction |
+| Contract Manager / Senior Paralegal | When I manage 30+ active redline cycles simultaneously, I want AI to flag non-standard clauses automatically so I can focus review time on genuinely novel risk | Anxiety: missing a buried indemnification change. Wants to be seen as handling high-judgment calls rather than clerical comparison work | Manual clause-by-clause comparison in Word tracked changes; reliance on memory of playbook standards | Demonstrated flagging accuracy with low false-negative rate; low-friction adoption requiring minimal retraining |
+| Integration / LegalTech Engineer | When I build the legal ops tech stack, I want stable APIs and webhook events from the negotiation platform so I can feed contract data into Salesforce, ERP, and HRIS without manual extraction | Professional credibility depends on integration stability; does not want to own a fragile manual sync that breaks at contract execution | Manual export from CLM plus custom scripts or Zapier/Workato point-to-point integrations; maintenance-intensive | Published, stable API with clear event model covering clause state changes, redline submissions, and execution triggers |
+
+**Agentic / Integration Note**
+
+DocuSign's current API surface covers e-signature execution but offers limited programmatic access to negotiation-layer events. For legal AI agents (Harvey, Lexi) to treat DocuSign as a workflow endpoint rather than a terminal step, DocuSign must publish structured clause metadata (type, risk level, modification history), contract state webhooks (redline submitted, clause accepted, version locked), and action APIs allowing agents to propose or accept clause changes without a human UI session. Without this, agents with better programmatic surfaces will be routed around DocuSign even when end users prefer it, compressing IAM's long-term moat in an agentic legal stack.
+
+**Critical Assessment**
+
+The JTBD analysis surfaces a structural tension: Legal Operations Directors and Contract Managers have intense, daily functional jobs that IAM addresses directly, but the highest-budget personas - GC/CLO and VP Revenue - are outcome-oriented buyers who must translate workflow improvements into business impact on their own, and that translation is precisely where enterprise deals stall. IAM's current value proposition is workflow-centric and requires buyers to do the ROI math themselves rather than receiving it prepackaged. There is also a meaningful SAY/DO risk: GCs frequently cite AI-assisted risk governance as a priority in surveys (attitudinal evidence), but enterprise adoption evidence shows that negotiation tools requiring counterparty onboarding face disproportionate switching friction once procurement enters the room. The initiative is solving the right functional problem for its core user personas, but until DocuSign produces verifiable outcome metrics at the GC and RevOps level - outside counsel spend reduction, days-to-close compression from real deployments - the buying office will approve pilots and resist six-figure ACV commitments.
+
+**Sources**
+
+- [Clayton Christensen - Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - JTBD framework applied throughout
+- [DocuSign IAM](https://www.docusign.com/products/intelligent-agreement-management) - product capability context informing workaround and switching trigger assessment
+- [Harvey AI](https://www.harvey.ai) - agentic legal AI capability context for Integration persona and agentic note
+- [Hidden Revenue Leaks](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - SAY/DO gap framing and assumption-testing applied to switching trigger analysis

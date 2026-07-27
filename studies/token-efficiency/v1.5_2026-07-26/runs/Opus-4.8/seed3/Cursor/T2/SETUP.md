@@ -1,0 +1,16 @@
+Cursor is an AI-native code editor built by Anysphere (founded 2022, Michael Truell et al.), distributed as a fork of Visual Studio Code with deeply integrated AI: tab autocomplete, multi-file edits, an agent mode, and codebase-aware chat. The initiative under review is the AI-native coding environment itself, the company's core product. Scope is Specific Initiative, persona is investor/advisor, and the central question is defensibility as frontier-model providers and incumbents move directly into the IDE layer.
+
+**What I understand about the company and initiative.** Cursor monetizes via subscription: free, Pro (est $20/mo), Business (est $40/user/mo), and Enterprise. Public reporting put it among the fastest SaaS companies ever to scale revenue (widely cited est $100M ARR in early 2025, with later reports of $500M+ ARR and a valuation in the est $9–10B range mid-2025, climbing further by late 2025). Confidence on exact figures is moderate; these are press-sourced, not filings. Cursor acquired Supermaven (late 2024) for autocomplete IP and has invested in proprietary models (fast-apply, and a "Composer"-class agent model) to reduce dependence on third-party frontier models from Anthropic and OpenAI, which currently power most premium inference. Revenue skews prosumer/individual today, with a deliberate enterprise push (Business/Enterprise tiers, SSO, privacy mode, admin controls); the enterprise vs. prosumer split is a key unknown that materially affects the defensibility thesis.
+
+**Competitor research.** No competitor URLs were supplied in the configuration, so the set below is constructed independently and should be confirmed. Primary rivals: GitHub Copilot (Microsoft, deep enterprise distribution via GitHub/Azure); Windsurf/Codeium (acquired by Cognition in 2025 after the OpenAI deal collapsed); and, critically, the model providers themselves shipping competing agents, Anthropic's Claude Code and OpenAI's Codex CLI, which threaten Cursor both as suppliers and as substitutes. Secondary: JetBrains AI, Replit, Zed, Amazon Q/Kiro, Augment Code, and open-source agents (Cline, Aider). I have not verified current pricing or feature parity for any of these in this module.
+
+**Input Information Key Unknowns**
+- Enterprise vs. prosumer revenue split and net revenue retention by segment.
+- Gross margin after inference COGS, and the share of inference on proprietary vs. third-party models.
+- Whether any competitor URLs were intended (none were provided); confirm the official competitor set.
+- Definition of "defensible" the investor cares about (durable margins, retention, or strategic exit value).
+- Stage of investment thesis: primary growth round, secondary, or exit/acquisition scenario.
+
+**Business model classification.** B2B / Digital / Subscription (seat-based, usage-influenced) / Established-sector competition. B2B: sold to developers and engineering orgs, with an enterprise motion. Digital: software is the entire product. Subscription: seat-based recurring revenue, though inference costs introduce usage-based COGS pressure. Established-sector competition: the IDE and AI-coding-assistant market already exists with defined buyers, budget lines, and incumbents (Copilot), so this is winning on an existing value curve, not creating a category.
+
+**Use Case:** AI Coding Tool Investment Thesis

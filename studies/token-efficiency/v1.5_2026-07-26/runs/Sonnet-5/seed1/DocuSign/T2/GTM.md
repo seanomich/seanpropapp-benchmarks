@@ -1,0 +1,36 @@
+**GTM diagnosis:** DocuSign must decide, before this ships, whether it sells AI Contract Negotiation Workspace through the enterprise legal-ops motion it already owns, or invests in a Sales Ops/Deal Desk motion it does not yet have the buyer relationships to run (Bullseye Framework, Weinberg and Mares, for channel prioritization discipline).
+
+**Current GTM baseline:** DocuSign's dominant motion for CLM/IAM/Navigator is enterprise and mid-market direct sales layered on a historically high-volume, envelope-priced eSignature base. Economic buyer is General Counsel/VP Legal Ops; Senior Counsel/Contract Manager is the end user (ICP module). Typical enterprise legal-ops deal size is $40-80K with a 6-12 month cycle (ICP, Market Sizing). Limited public signal on current blended CAC, payback, or exact channel mix by segment; treat any figure below as directional.
+
+**Initiative fit and GTM reconsideration:** The MVP scope defined in Gap Analysis (clause-risk flagging, fallback language, unified system of record) fits the existing legal-ops motion cleanly: same buyer, same renewal trigger, same CS/support org. It does not fit the Sales Ops/Deal Desk or Procurement JTBD, which JTBD flagged as the more urgent, revenue-linked pain but a buying relationship DocuSign's legal-focused sales org doesn't hold today (Competitive Landscape: Conga owns that relationship). The Positioning module's "10x Bolder" platform framing implicitly requires a new motion; the recommended (non-bolder) positioning does not. Recommendation: finance and sell the legal-ops wedge on the existing motion; treat cross-functional expansion as a distinct, unfunded motion decision, not a GTM assumption baked into this launch.
+
+**Beachhead and deferrals:** Beachhead: enterprise and upper-mid-market accounts already on CLM/Navigator, 500+ contracts/year, entering a renewal window (concentration over spread, Crossing the Chasm, Geoffrey Moore; budget and accessibility already coincide per Market Sizing). Defer, not decline: Sales Ops/Deal Desk ("later, because" DocuSign has no deal-desk relationship and Conga is entrenched there); Procurement (lowest buying influence and weakest product fit in the ICP table); mid-market self-serve expansion (defer until the enterprise wedge proves quality parity, since a diluted redlining experience there would undercut the category-education burden Positioning already flagged).
+
+**Recommended motion and channels:** Primary motion is sales-led, not PLG: a $40-80K ACV enterprise deal with a 6-12 month cycle sits squarely in sales-led territory (motion-by-ACV). Three channels, ranked:
+1. Existing-account expansion via the renewal/CS motion into the installed CLM/Navigator base. Cheapest, fastest, and Awareness/Interest are already established by the existing relationship; the channel's job is converting Desire to Action at the renewal moment.
+2. GC-focused analyst and thought-leadership content built around the "Agreement Intelligence" category frame (Positioning module). Targets Awareness and Interest for accounts not yet in a renewal window.
+3. A targeted pilot channel into churned Ironclad and Robin AI prospects (the cohort Discovery already proposes interviewing). Targets Interest and Desire through a head-to-head proof point rather than a cold pitch.
+Messaging hook across all three: cost-per-contract and outside-counsel hours displaced, the one benefit with real evidence strength (Customer Quotes, Unit Economics), not the unproven cycle-time/Sales Ops claim.
+
+**Whole-product readiness:** Using Geoffrey Moore's Whole Product frame, ranked most critical first:
+1. AI negotiation quality at parity with Robin AI, Spellbook, and Luminance on the defined clause set. Without this, the core value claim doesn't clear the bar Discovery sets (60%+ blind-test preference).
+2. Compliance and security posture extension (SOC2/ISO scope covering pricing, IP, and PII data flowing through negotiation). Discovery flags this as a 3-6 month sales-cycle gate if unresolved; it is not optional infrastructure, it's a deal blocker.
+3. Reference customers from the pilot cohort with quantified outside-counsel hour reduction (the Elena Vasquez proof point in Customer Quotes), needed before enterprise legal will trust AI with negotiation rather than review.
+4. A documented negotiation API. Not required to land the legal-ops beachhead, but required before DocuSign can credibly claim the platform story investors would need for a re-rating; its absence today is a known gap (JTBD, Moat Deep Dive).
+5. Finalized two-part tariff pricing (platform fee by volume tier plus usage above ceiling, per Unit Economics) built into standard renewal paperwork.
+6. Internal sales enablement translating the cost-per-contract narrative into a CFO-facing business case legal-ops champions can carry upward.
+
+**Leading indicators and first moves:** First moves: (1) pilot with 5-10 existing enterprise CLM/Navigator accounts near renewal, targeting 4-6 week activation; (2) run the GC trust interview script from the Discovery plan; (3) instrument actual outside-counsel hours displaced per pilot account, not stated intent. Leading indicators, each with a threshold: pilot-to-paid conversion at or above 50% within one renewal cycle; blind redline quality rated equal or better than incumbent point tools by 60%+ of Contract Managers (Discovery's bar); security review cycles under 8 weeks in 60%+ of accounts; zero pilot accounts requiring a non-legal buyer's signature to close, since any break in that signal is the first real evidence a Sales Ops motion is actually needed.
+
+**Pitfalls:**
+- Funding the "10x Bolder" platform narrative before the legal-ops beachhead converts, spreading spend into Sales Ops/Procurement relationships DocuSign doesn't have.
+- Treating pilot enthusiasm as proof of paid conversion: Unit Economics' pilot-based ARR scenarios (est $200K-2.25M) sit an order of magnitude below the press release's claimed $15-30M SOM; that gap needs closing with data, not narrative.
+- Competing on redlining quality alone, where DocuSign is structurally undifferentiated (Moat Deep Dive scores Counter-Positioning 1/5), instead of leading with the unified system-of-record switching cost.
+- Under-resourcing compliance and security as a launch afterthought, which reopens the exact 3-6 month sales-cycle gate Discovery already flags.
+- Copying Ironclad's or Robin AI's negotiation-first GTM motion, which fits their single-product scale, not DocuSign's renewal-upsell distribution advantage.
+- Letting the weakest, most speculative testimonial (Priya Nair, Sales Ops, per Customer Quotes) justify cross-functional GTM investment before Discovery's assumption 5 test (40%+ Sales Ops adoption without a separate RFP) actually runs.
+
+**Sources**
+- Crossing the Chasm, Geoffrey Moore: beachhead concentration and Whole Product framing.
+- Bullseye Framework, Gabriel Weinberg and Justin Mares: channel prioritization logic.
+- Prior session modules (SETUP, ICP, JTBD, Market Sizing, Competitive Landscape, Positioning, Gap Analysis, Unit Economics, Moat Deep Dive, Customer Quotes, Discovery and Validation Plan): all figures, thresholds, and buyer/persona claims drawn directly from these outputs, not independently re-verified this session.

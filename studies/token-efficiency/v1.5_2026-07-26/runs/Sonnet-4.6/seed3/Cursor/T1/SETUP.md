@@ -1,0 +1,1 @@
+The background research agent lacked web access, but that does not affect the module output above, which was generated directly from my training knowledge of Cursor, Anysphere, and the competitive landscape. The analysis stands as delivered.

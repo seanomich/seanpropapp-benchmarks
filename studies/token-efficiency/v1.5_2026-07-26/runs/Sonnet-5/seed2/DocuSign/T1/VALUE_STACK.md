@@ -1,0 +1,36 @@
+The Value Stack maps where value is created and captured across the technology layers serving DocuSign's legal and commercial ICP, from the enterprise teams who transact down to the foundation models and cloud infrastructure underneath every vendor's product.
+
+| Value Stack Layer | DocuSign's Role | Current Value Capture | 24-Month Outlook |
+|---|---|---|---|
+| Enterprise Legal & Commercial Teams (End Customer) | Buyer/user of eSign, CLM, and prospective negotiation AI | Receives faster deal cycles, reduced outside-counsel spend; pays est $1.2-1.6B SAM (Market Sizing) into this stack | Holds - gains more AI-assisted leverage, but expects trust/audit proof before ceding negotiation authority |
+| In-House DIY (Word macros, Copilot redlining) | Threat DocuSign must out-pace, not a role it plays | Low but rising as GenAI drafting tools embed in Word/Outlook at near-zero cost | Winner (short-term) - basic redlining commoditizes fast; Loser long-term without proprietary data |
+| Outside Counsel / Legal Services Firms | Displaced by faster in-house negotiation | Est multi-billion in hourly redline/review billings tied to routine contracts | Loser - labor pool doing routine redlining faces real wage/hour pressure as AI first-pass review scales |
+| Enterprise CLM Incumbents (Ironclad, Icertis) | Direct competitors DocuSign must displace or coexist with | Est $50K-300K+ ACV per Competitive Landscape; own enterprise GC/CLO trust today | Holds/Winner - entrenched audit credibility is hard to replicate even as code gets cheap |
+| DocuSign eSign/CLM (System of Record) | DocuSign's proven moat: legally binding signed-document repository | Core of DocuSign's est $3B revenue base | Winner - signature/audit trail remains trust infrastructure, not easily commoditized |
+| AI-Native Negotiation Startups (Robin AI, Spellbook, Luminance) | Focused Applications competing for the negotiation layer Workspace targets | Early-stage, subscription/usage revenue, no repository/audit layer | Loser without a moat - redlining/clause-suggestion already commoditizing (per Competitive Landscape) |
+| Commodity eSign (Adobe Sign, PandaDoc, Dropbox Sign) | Category DocuSign is trying to rise above | Compressed pricing, feature parity | Loser - pure signature commoditizes further |
+| Horizontal Embeds (Salesforce, Microsoft, SAP) | Distribution partners, not depth partners | Capture platform-level value via bundling | Holds - own the workflow surface, indifferent to who supplies negotiation AI |
+| Foundation Models (OpenAI, Anthropic, Google) | Underlying capability DocuSign licenses, doesn't own | Captures disproportionate surplus as usage scales | Winner - essential, hard to substitute |
+| Cloud Infrastructure (AWS/Azure/GCP) | Utility layer | Steady, scale-based capture | Holds |
+
+DocuSign sits today as a **System of Record** (signed-document custody and audit trail, its real moat) attempting a **Focused Application** land-grab into negotiation, a layer it does not yet own and where Ironclad and Icertis hold enterprise trust. It is not yet Vertical SaaS with a real moat in negotiation; that status is unearned until audit-trail credibility is proven (Gap Analysis, JTBD).
+
+**Part B: Code Cost Curve Impact**
+The Code Cost Curve is the observed halving of the cost to produce equivalent code output roughly every 12 months, driven by GenAI coding tools ([When Code Gets Cheap: What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/)).
+
+1. **Gets cheaper:** clause-level redlining, first-pass drafting, basic risk-flagging, and Word-native suggestion UI, already commoditizing per Competitive Landscape (Spellbook, Robin AI ship these today). Building a "good enough" negotiation assistant is now an 18-30 month, not multi-year, effort for a well-funded competitor.
+
+2. **Gets more valuable:** the certified, legally defensible audit trail; cross-client negotiation benchmarks aggregated across 1.6M+ orgs (a data asset no new entrant can replicate); regulatory certification (SOC2, eIDAS); and the installed-base distribution enabling near-zero-cost cross-sell. These compound rather than commoditize.
+
+3. **Timeline pressure:** within 12 months, pricing power on standalone redlining features erodes further. By 24 months, point-solution negotiation startups without repository/audit layers face real substitution risk. By 36 months, if DocuSign has not shipped a certified audit trail, Ironclad and Icertis cement enterprise share and Workspace caps out as a mid-market feature, not a platform re-rating (consistent with Gap Analysis).
+
+**Part C: Winners and Losers (1-3 Years)**
+Winners: foundation model providers; owners of trust/audit infrastructure and proprietary transaction data (DocuSign's signature record, Icertis's clause library); distribution incumbents with warm cross-sell paths (DocuSign's mid-market base). Losers: point-solution AI negotiation startups lacking data or distribution moats; commodity eSign vendors; and the labor pool performing routine contract redlining, associates and paralegals, who face genuine near-term hour and wage pressure as first-pass AI review scales, even if Jevons-driven demand growth eventually expands total legal-tech spend. DocuSign sits between winner and loser today: strong on distribution and signature trust, unproven on negotiation-specific audit credibility. To move fully to the winning side it must ship the certified audit trail and cross-client benchmarking data asset before the 36-month window closes.
+
+**Part D: Jevons Paradox**
+The Jevons Paradox holds that as technology makes a resource more efficient to use, total consumption of that resource rises rather than falls ([Jevons paradox](https://en.wikipedia.org/wiki/Jevons_paradox)). As negotiation AI cuts the cost of producing contracts, total contract volume and negotiation activity will likely increase, more deals get papered, more vendors get formal agreements. The question is who captures that surplus. DocuSign sits closer to the commodity-pressure end today: negotiation-specific features are easily replicated, and pure signature has already commoditized against Adobe, Dropbox, and PandaDoc. It has a credible path toward surplus-capture economics if it builds the audit trail and proprietary benchmark data into a network effect, akin to a credit bureau for contract terms, where more participants make the data asset more valuable to every subsequent participant. Absent that, rising negotiation volume simply invites more competitors into an easily replicated layer.
+
+**Sources**
+- [When Code Gets Cheap: What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - Value Stack and Code Cost Curve framework applied throughout Parts A-B.
+- [Jevons paradox](https://en.wikipedia.org/wiki/Jevons_paradox) - definition applied in Part D.
+- Prior modules (Competitive Landscape, Market Sizing, JTBD, Gap Analysis) - figures and competitive positioning reused per anti-repetition rule.

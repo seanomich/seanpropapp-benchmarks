@@ -1,0 +1,20 @@
+**ICP Definition.** The ideal target is a mid-market to lower-enterprise organization (est 500–5,000 employees) in DocuSign's served geographies (North America, UK/EU, ANZ) that signs high volumes of repeatable commercial agreements (sales, procurement, NDAs, MSAs) and already runs DocuSign IAM or Lexion. Maturity sweet spot: a contract function past spreadsheet chaos but without a deployed enterprise CLM (Ironclad/Icertis territory). **Trigger events:** a redline backlog slowing sales cycles, an inbound IAM/Lexion renewal, a legal-headcount freeze forcing automation, an M&A integration creating contract volume, or a Copilot rollout that exposes how ad hoc negotiation currently is. **Budget holder:** General Counsel or Head of Legal Operations for the legal-led motion; VP Revenue Operations or CPO where negotiation pain sits in sales/procurement. Both already control DocuSign spend, making this a buying-office adjacency rather than a net-new budget fight.
+
+**Personas Table**
+
+| Persona (Role, Buy Influence) | Key Jobs & Pain Points | DocuSign Fit (1-5) |
+|---|---|---|
+| General Counsel / Legal Ops Lead (H) | Cut redline cycle time, enforce clause standards, reduce outside-counsel spend, control risk. Pain: no visibility into deviations, manual review. | 4 - strong fit; Lexion/Iris assets target this job, but Ironclad/Icertis own enterprise mindshare. |
+| VP Revenue Operations (H) | Accelerate deal velocity, stop legal bottlenecks killing quarter-end close. Pain: contracts stall in legal limbo. | 4 - high fit; closest to DocuSign's signature-adjacent value and installed-base relationship. |
+| Chief Procurement Officer (M) | Standardize supplier terms, benchmark clauses, push counter-positions. Pain: Icertis/Ariba already own this buyer. | 2 - weak fit; procurement budget largely captured by incumbents, low DocuSign incumbency. |
+| Contract Manager / Paralegal (Key User, M) | Daily drafting, redlining, version control, approval routing. Pain: copy-paste between Word, email, signature tools. | 5 - strong fit; daily-use champion whose workflow this directly automates. |
+| SMB Founder / Office Manager (M) | Self-serve cheap negotiation help without a lawyer. Pain: cost, but low willingness to pay. | 3 - moderate; validates PLG motion, low ARR, Copilot-substitution risk. |
+| Integration Engineer / Agentic Tool Builder (L now, rising) | Wire negotiation into CRM/CPQ/ERP; build agents that auto-draft and counter clauses via API. | 3 - emerging; API depth unproven, but 12-month relevance is high. |
+
+**Agentic Tool Builder assessment.** Within 12 months this persona shifts from peripheral to strategic. Buyers will expect negotiation workflows callable by AI agents (auto-redline against a clause library, agent-to-agent term exchange). DocuSign's defensibility depends on exposing Iris/Lexion clause data and approval logic through a robust API before Harvey, Ironclad, or Copilot-embedded agents make negotiation a commodity capability. Treat this as a build priority, not a future option.
+
+**Who Are We Missing?** The internal hypothesis over-indexes on legal/GC. Three blind spots: (1) the real day-one buyer may be RevOps/sales, not legal, because that is where cycle-time pain converts to budget fastest; (2) **internal resistance** from legal teams who view AI redlining as a liability and professional threat could block adoption even where ops demand exists; (3) the channel risk is Microsoft, not a competitor persona: if Copilot absorbs redlining inside Word, no persona here pays separately. Adjacent overlooked segments: legal-ops consultancies and systems integrators as a distribution layer, and outside-counsel firms as both threatened incumbents and potential resellers.
+
+Sources
+- [Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - persona jobs-and-pains framing.
+- [Docusign IAM/Lexion disclosures](https://investor.docusign.com) - installed-base and product-asset basis for fit scoring.

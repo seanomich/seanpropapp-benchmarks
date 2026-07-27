@@ -1,0 +1,31 @@
+**Selected Personas and Selection Rationale**
+
+1. VP Engineering, enterprise SaaS (Buying Office) - controls LaunchDarkly spend directly; highest consequence if combined platform integration fails
+2. CPO/VP Product, enterprise SaaS (Buying Office) - controls Pendo spend directly; the primary cross-sell target and the persona that closes the analytics-to-release feedback loop
+3. Senior Product Manager, mid-market (Key User) - daily operator of both tools in the designated beachhead segment; highest-frequency friction with the manual analytics/flag join
+4. Platform/DevOps Engineer (Key User) - SDK owner and flag governance gatekeeper; determines whether the combined stack passes technical due diligence inside engineering teams
+5. CI/CD Pipeline Integrator (Agentic/Integration) - programmatic flag automation user; proxy for API maturity risk and forward engineering automation demand
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| VP Engineering | When I deploy a feature, I want to control rollout by user cohort, so I can contain blast radius and revert without a full redeploy | Fear: a 2am incident page from an uncontrolled release. Wants to be known as the leader who ships fast without breaking production | LaunchDarkly flags plus separate Datadog dashboards; no shared context with product analytics | Production incident that controlled flags would have prevented; or a finance-driven vendor consolidation mandate |
+| CPO/VP Product | When I launch a feature, I want adoption data at the flag-targeting level, so I can know which segments actually used what I shipped | Fear: presenting roadmap impact to the board without reliable outcome data. Wants to be a CPO known for evidence-based decisions, not intuition | Pendo analytics plus manual cross-reference with engineering on which flags were live; slow and error-prone | A planning cycle where feature impact is unmeasurable because analytics and flag targeting do not share a user model |
+| Senior Product Manager | When I complete a rollout, I want adoption broken down by the same targeting rules used in the flag, so I can report outcomes not just activity | Fear: being asked "how is the feature performing?" with no credible answer. Wants to be seen as data-driven, not just opinionated | Manual export of Pendo data and LaunchDarkly targeting lists into a spreadsheet; loses accuracy and time | Losing credibility at a quarterly review because the data join took two weeks and the answer was still approximate |
+| Platform/DevOps Engineer | When I audit flags across environments, I want automated lifecycle tracking and stale flag detection, so I can reduce flag debt before it creates incident risk | Fear: inheriting 200 undocumented flags and removing the wrong one. Wants to be the engineer who prevents technical debt, not the one who inherits it | Manual flag audits in spreadsheets; ad-hoc peer review of flag age; no automated governance tooling in either product today | A flag conflict causing a production rollback; or a new engineering lead mandating flag hygiene before the next release cycle |
+| CI/CD Pipeline Integrator | When I trigger a release pipeline, I want programmatic flag promotion between environments via REST API, so I can automate promotion without manual review bottlenecks | Wants pipelines as the source of truth for releases; seen as the platform engineer who eliminated the human handoff slowing deployment frequency | LaunchDarkly REST API plus custom scripts; Pendo has no equivalent programmatic surface today | A deployment frequency SLA that manual flag promotion cannot meet; or an internal platform mandate to consolidate tooling APIs |
+
+**Agentic/Integration Note**
+
+The CI/CD Pipeline Integrator depends on LaunchDarkly's REST API remaining stable and well-documented through the integration period, which it currently is. The risk is that the combined platform introduces API versioning complexity or deprecates endpoints during post-close integration work, breaking automation already running in production pipelines. If the combined entity cannot demonstrate API coherence within 12 months of close, engineering teams will bypass the combined platform and call LaunchDarkly's standalone API directly, undermining the consolidation thesis at precisely the persona most fluent in evaluating it.
+
+**Critical Assessment**
+
+The combined platform most directly solves the CPO and Senior PM personas' JTBD (closing the analytics-to-release feedback loop), and this is a genuine gap in the current market. However, the VP Engineering and Platform Engineer personas reveal a structural problem: their primary job is release risk containment, a problem LaunchDarkly already solves well as a standalone product, and the combined platform's incremental value for these personas is additive rather than transformative. The most important signal for investors is that the two Buying Office personas (VP Engineering and CPO) sit in separate budget lines with separate renewal cycles, and realizing combined-platform value requires them to align on consolidation proactively rather than reactively. That alignment typically requires a vendor rationalization mandate from the CTO or CFO level, which is not yet a primary sales motion for either company. The evidence that customers will consolidate budget voluntarily based on user-level product integration alone is weak, and the thesis depends heavily on a consolidation narrative that neither company has yet demonstrated at scale.
+
+**Sources**
+
+- [Know Your Customers' Jobs to Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - Clayton Christensen's JTBD framework; used for persona job structure and functional/emotional JTBD distinction
+- [LaunchDarkly REST API documentation](https://apidocs.launchdarkly.com) - referenced for CI/CD Pipeline Integrator persona API maturity assessment
+- Prior module outputs (ICP, Initial Framing, Market Sizing) - personas, budget influence ratings, combined platform fit scores, and GTM sequence used as direct input

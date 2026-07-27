@@ -1,0 +1,23 @@
+**RECOMMENDED POSITIONING**
+"DocuSign AI Contract Negotiation Workspace is the trusted agreement intelligence layer that lets mid-market legal and revenue teams get to signed faster without absorbing risk, by negotiating every redline against the company's own approved positions. Unlike Ironclad, Icertis, or Microsoft Copilot in Word, DocuSign unites AI-assisted negotiation, an explainable playbook the General Counsel can audit, and binding signature in one system of record where the negotiated corpus already lives."
+
+**POSITIONING IF WE WERE 10x BOLDER**
+"DocuSign is the system of record for every commercial decision a company commits to. Where we once captured the signature, we now govern the negotiation, the obligations, and the agents that act on them, so that no enterprise agreement is created, contested, or renewed outside a trusted, auditable corpus. Unlike point CLM tools and embedded AI assistants that draft text, DocuSign owns the data, the governance, and the API surface that every negotiation agent must plug into to be trusted."
+
+**Critique**
+Recommended: Strong because it anchors on the one job the two highest-budget personas share (velocity plus trust) and on the corpus/SoR moat, not a redline UI Copilot can commoditize within 12 months. Risk: "trusted layer" is invisible to a buyer who experiences negotiation inside Word. Assumption that must hold: DocuSign can make cross-document approved-position history and explainable governance felt as daily value, not back-office plumbing.
+10x Bolder: Strong because it reframes DocuSign from execution tool to decision system of record, the exact investor question, and claims the agent-API control point. Risk: enormous education and integration burden; Microsoft owns the surface where work happens. Assumption that must hold: enterprises will route agentic negotiation through a governed corpus rather than direct LLM access in Word.
+
+**10x Alternative Positioning**
+"DocuSign AI Contract Negotiation Workspace is the only place a redline is checked against what your company has already agreed to a thousand times before. Every counterparty edit is scored against your approved positions and your own negotiation history, so your weakest contract manager negotiates like your General Counsel, and your General Counsel can prove why every term was accepted." This is riskier because it stakes the brand on cross-customer and cross-deal corpus accuracy being materially better than a generic LLM, an unvalidated claim. It is more effective because it is uncomfortably specific: it names the measurable outcome (consistency at the level of your best lawyer, audit-ready justification) instead of the soft "velocity plus trust," and it is the one claim Copilot structurally cannot make because it has no governed corpus.
+
+**What are we NOT?**
+Not an e-signature product (that category is mature and commoditizing). Not a general-purpose legal LLM or BigLaw research tool (Harvey/Legora territory). Not a procurement-obligation suite for supplier paper (Icertis). Not a replacement for Microsoft Word as a drafting surface; we connect to where negotiation happens, we do not try to relocate it. A prospect expecting heavy procurement workflow, deep legal research, or a Word replacement is the wrong fit, and sales should disqualify fast.
+
+**Category Design**
+Category to own: governed agreement negotiation, the trusted layer between drafting and signature. Frame of reference today: buyers compare us to "CLM plus an AI redline assistant" or "Copilot in Word." Value-innovation axes: eliminate ungoverned redlining in email/Word; reduce implementation weight and legal review bottleneck; raise explainability, auditability, and consistency to GC standard; create a clause-level read/write and playbook API that agents and Word must plug into. Education burden: buyers must come to believe that negotiation outcomes, not just signatures, belong in a system of record, and that a governed corpus beats a generic model.
+
+Sources
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - shared velocity-plus-trust job anchoring positioning.
+- Blue Ocean / Kim and Mauborgne (eliminate-reduce-raise-create): https://www.blueoceanstrategy.com - value-innovation axes for category design.
+- Sean O'Neill, When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - corpus and API data-gravity moat framing.

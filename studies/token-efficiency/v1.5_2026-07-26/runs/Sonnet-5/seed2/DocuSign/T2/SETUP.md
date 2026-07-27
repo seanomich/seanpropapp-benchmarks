@@ -1,0 +1,17 @@
+DocuSign built its business on eSignature and has spent the past several years extending into contract lifecycle management (CLM, via the 2018 SpringCM acquisition) and, more recently, Intelligent Agreement Management (IAM), a platform layer that bundles CLM, Navigator (an AI-powered contract repository and data-extraction tool launched 2024), Maestro (workflow orchestration), and emerging AI agent capabilities. The "AI Contract Negotiation Workspace" initiative under review sits in this newer layer: AI-assisted redlining, clause suggestion, and negotiation collaboration for pre-signature contract work. I have no confirmation this is a formally shipped, named DocuSign product as of mid-2026 rather than a roadmap concept; this is flagged below as a key unknown.
+
+No competitor URLs were supplied. Based on independent knowledge of the contract-AI and CLM space, the relevant competitive set includes Ironclad (CLM plus AI redlining, reportedly having acquired Lexion's AI contract-intelligence team in 2024), LinkSquares, Juro, ContractPodAi (Orbit AI), Icertis (enterprise-grade CLM, SAP/Microsoft-aligned), Agiloft, SirionLabs, Evisort (acquired by Workday, 2024, now embedded in Workday's HR/finance suite), and AI-native legal drafting tools like Spellbook and Robin AI, plus Luminance for contract review. These vendors compete more directly on "negotiation intelligence" than DocuSign's historical signature-centric positioning, and several (Workday/Evisort, Icertis/SAP) are backed by adjacent enterprise-suite distribution DocuSign lacks.
+
+On revenue mix: DocuSign's disclosed segmentation is Enterprise & Commercial vs. self-serve; self-serve/SMB is a small minority of revenue despite high logo counts, meaning enterprise and mid-market contracts drive most revenue. Partnerships with Salesforce, Microsoft, SAP, Google, and ServiceNow function primarily as distribution and embedded-integration channels rather than deep joint R&D. Less obvious capabilities include a developer API platform (Click, Identify, ID Verification/Notary) and Maestro's agentic workflow orchestration, both of which extend DocuSign into adjacent workflow-automation and trust-infrastructure categories beyond signature.
+
+**Input Information Key Unknowns**
+- Whether the "AI Contract Negotiation Workspace" is a live shipped product, beta, or unfunded concept, and its actual name/positioning inside DocuSign's IAM suite
+- Whether it targets internal redlining only or extends to external counterparty negotiation
+- Primary buyer: legal ops/GC vs. procurement/sales ops
+- Pricing and packaging: standalone SKU vs. IAM bundle
+- The specific competitor set the analysis should benchmark against (none provided)
+- Contributors, version, and any prior internal validation work on this initiative
+
+**Business model classification:** B2B (sold to businesses via seat/subscription pricing, no consumer or marketplace dynamic); Digital value chain (pure software, no physical operations); Primary Revenue Mechanism is subscription, shifting toward usage-based IAM pricing; Analysis Shape is Repositioning within an established category, since CLM and legal-negotiation tooling already have defined buyer budgets and incumbents, though DocuSign is chasing an emergent AI-native negotiation sub-segment within that category.
+
+**Use Case:** AI Contract Negotiation Investment Thesis

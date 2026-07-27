@@ -1,0 +1,25 @@
+These are hypothetical customer quotes that imagine what Cursor's key personas might say if the proposition fully solved their pain points. They are illustrative, not validated testimonials. Three of these quotes will be carried into the Future Press Release module.
+
+**Quote Coverage Assessment**
+
+The five personas span the proposition's core benefit set: measurable velocity uplift (VP Eng), enterprise trust and control (CISO), in-flow whole-codebase productivity (individual dev), neutral owned agent-runtime (agentic builder), and output-per-engineer economics (founder). Coverage is strong on the two best-funded buying-office jobs and on the PLG wedge. Two gaps: cost-to-serve/overage predictability (a real elasticity concern flagged in JTBD) is only lightly touched via the founder quote, and no quote represents the regulated/on-prem buyer, which is intentional since that segment is out of near-term scope. No persona is over-represented; the VP Eng and CISO carry two rows each because they hold the budget and the veto, which is appropriate weighting for a B2B defensibility thesis.
+
+**CUSTOMER QUOTE TABLE**
+
+| Persona & Key Pain Point | Proposition Benefit | Draft Customer Quote | Quote Strength |
+|---|---|---|---|
+| VP Eng / DevEx — can't prove AI spend lifts output | Measurable per-dev velocity uplift | "I was defending an AI budget I couldn't measure, fielding the same 'is this worth it' question every renewal. After standardizing on Cursor, cycle time on our core service dropped about 40% and features-per-engineer is finally a number I can put in front of the board," said Priya Raman, VP Engineering at a fintech scale-up. | Strong — ties to budget-holder job and a quantified, board-relevant metric |
+| VP Eng / DevEx — onboarding new hires is slow | Whole-codebase context | "New engineers used to spend weeks lost in a million-line monolith before shipping anything. With codebase-aware context they open meaningful PRs in their first week," said Priya Raman, VP Engineering at a fintech scale-up. | Medium — credible but onboarding is a secondary buying driver |
+| CISO / Compliance — shadow AI usage, no control | Enterprise trust: SSO, audit, no-train guarantees | "Engineers were already pasting our code into AI tools and I had zero visibility or audit trail. Now I get SSO, full logging and a contractual no-training guarantee, so I approved it instead of blocking it," said Daniel Osei, CISO at a healthcare SaaS company. | Strong — converts the veto-holder from blocker to sponsor |
+| CISO / Compliance — model data-flow risk | Model-neutral routing control | "I couldn't tell which model saw which code, which made every security review painful. Controlling model routing centrally turned an unmanaged risk into a governed one," said Daniel Osei, CISO at a healthcare SaaS company. | Medium — strong concern, but depends on unbuilt trust infra |
+| Individual developer — context-switching kills flow | In-flow agentic multi-file editing | "I lost half my day jumping between files, docs and a chat window to make one change. Now I describe the change and it executes across the codebase while I stay in flow; I genuinely don't want to code without it," said Marco Bauer, Senior Engineer at a consumer-internet company. | Strong — authentic user voice, captures the PLG emotional pull |
+| Agentic Tool Builder — locked into one provider's agent | Neutral, owned agent-runtime | "I didn't want to rebuild my whole agent workflow every time a model provider changed terms or pricing. A neutral runtime I can drive programmatically means I pick the best model per task instead of being captive," said Lena Fischer, Platform Engineer at an AI-native startup. | Strong — directly voices the core defensibility wedge |
+| Startup founder — ship roadmap without hiring | Maximum output per engineer | "We had an investor-sized roadmap and a seed-sized headcount. Instead of hiring six engineers we couldn't afford, our team of four is shipping what used to take twelve," said Tomas Veit, Co-founder at an early-stage B2B startup. | Medium — compelling but small-ACV segment, demand is price-elastic |
+
+**Recommended Top 3**
+
+1. **VP Eng / DevEx (Priya Raman)** — the velocity-uplift quote anchors the press release in the single benefit that defends budget and renewal; it gives the board a quantified outcome (cycle time, features-per-engineer) rather than enthusiasm.
+2. **CISO / Compliance (Daniel Osei)** — addresses the defensibility gap most investors will probe: it shows the veto-holder converted by trust infrastructure (SSO, audit, no-train), signaling enterprise readiness rather than bottom-up-only adoption.
+3. **Agentic Tool Builder (Lena Fischer)** — voices the neutral owned-runtime wedge that is the thesis's durability bet; it differentiates Cursor from model-provider tools in a customer's own words.
+
+These three come from distinct personas (buyer, security gatekeeper, technical user) addressing distinct concerns (ROI, trust, defensibility), giving the press release balanced coverage of the proposition's most investable claims.

@@ -1,0 +1,31 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive Summary.** We are validating whether deal-intensive mid-market companies will pay an attach premium for a negotiation layer they may expect bundled free into IAM, and whether DocuSign's placement-and-data advantage substitutes for the redlining quality it does not have. This matters because the entire est $40–80M incremental-ARR thesis rests on monetizing the installed base without net-new conquest, and one wrong assumption (free expectation, deskilling veto, weak data moat) collapses it. We run two tracks: Early Adopter validation first (weeks 1–4) with high-pain mid-market sales ops already attempting DIY, to generate fast signal and a reference case; then Core TAM validation (weeks 3–8) across the broader sales-ops and procurement budget pools that justify the PE business case.
+
+**Track definitions.** Core TAM = the est $1.0B mid-market sales & procurement ops segment (150K+ orgs), the budget pool underwriting the thesis. Early Adopter = the subset already cobbling together GenAI redline checks or drowning in contract-volume spikes (post-M&A, new sales motion), with acute cycle-time pain and low switching cost because they have no incumbent CLM.
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Mid-market buyers will pay a separate attach premium rather than expecting negotiation bundled free into IAM **[Viability + Desirability]** — Core TAM + Early Adopter | Entire $40–80M ARR thesis collapses; becomes a free retention feature, not a revenue line | 12–15 interviews with VP Sales Ops/Deal Desk in installed base; van Westendorp + sequential price-anchor test; cross-check against 5 churned/competitor buyers. Evidence today is attitudinal only | ≥40% accept a quantified attach price at or above floor in a paid pilot LOI, not just "yes I'd pay." Weeks 3–8 |
+| The real job is speed/auto-clearance, not legal-rigor redlining **[Desirability]** — Early Adopter | We build the wrong product; buyers benchmark us against Ironclad/Spellbook and we lose on craft | 10–12 discovery interviews + concept test of auto-clear-80%/escalate-20% workflow with high-pain sales ops; observe current workaround behavior, not stated preference | ≥60% rank cycle-time/auto-clearance above clause-drafting depth AND have a DIY workaround we can replace. Weeks 1–4 |
+| In-house counsel will not veto adoption over deskilling/defensibility fear **[Desirability + Feasibility]** — both | Silent adoption-killer; sales ops buys, legal blocks rollout, expansion stalls | Interview 8–10 in-house counsel/contract managers at target accounts; present auto-clearance mechanism; probe escalation-control comfort and audit needs | ≤2 of 10 raise blocking objection once escalation/audit trail is shown. Weeks 2–5 |
+| Navigator's 1.6M-customer executed-agreement data produces benchmarks/defaults a standalone tool cannot match **[Feasibility]** — Core TAM | Loss of the only durable moat vs DIY GenAI; differentiation reduces to UI placement | Technical proof-of-value: generate playbook defaults from Navigator corpus; blind-test usefulness vs generic-LLM defaults with 6–8 procurement/legal ops reviewers | Reviewers prefer Navigator-derived defaults in ≥2 of 3 blind comparisons. Weeks 3–7 |
+| New ARR is incremental, not cannibalizing eSignature/CLM renewals **[Viability]** — Core TAM | Reported growth is illusory; NDR lift is reclassification, not expansion | Cohort analysis of existing IAM accounts in a paid pilot; compare pre/post total contract value vs matched control cohort | Pilot cohort net ACV expansion exceeds control by a material margin with no offsetting eSign discount pressure. Weeks 4–8 |
+
+**SAY/DO discipline.** Assumptions 1, 2, and 3 currently rest on attitudinal evidence only and are flagged higher-risk: every one must convert to behavioral proof (signed paid-pilot LOI, observed replacement of a DIY workaround, actual rollout past legal) before capital commitment. Apply a 30–50% discount to any stated willingness-to-pay; treat the price floor as confirmed only when backed by a pilot commitment, not a survey number. Validate in-market (North America, UK, ANZ separately) rather than extrapolating across geos.
+
+**Interview script for the #1 assumption (attach premium vs. free-bundle expectation).** Open-ended, for VP Sales Ops/Deal Desk in the installed base:
+1. Walk me through the last time a contract stalled in negotiation. What did it cost you in days and in deals?
+2. What are you doing today to speed up or control counterparty redlines? What did you try and abandon?
+3. If your DocuSign signature workflow could auto-clear standard terms and flag only the off-policy 20%, where would that fit in how you work now?
+4. When you've added capabilities to your DocuSign subscription before, how was that priced and how did you decide it was worth it?
+5. What would you expect to come included in your IAM renewal versus pay for as a separate line item, and why?
+6. If this were a paid add-on, who signs off, what would you need to see to justify the spend, and what is too expensive?
+7. What would have to be true after 90 days for you to renew and expand it?
+
+Listen for whether speed/quota language or "should be free" language dominates question 5; treat any "I'd definitely pay" without a number or a sign-off path as unvalidated.
+
+**Sources**
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - risk-type classification.
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - discovery script design.
+- Hidden Revenue Leaks: https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ - testing pricing/attach assumptions behaviorally.

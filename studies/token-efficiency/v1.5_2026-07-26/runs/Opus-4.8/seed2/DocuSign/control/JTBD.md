@@ -1,0 +1,30 @@
+**Selected Personas for JTBD Deep Dive**
+
+1. **Legal Ops Manager (User)** - Strongest daily-use fit (5/5); the workspace directly removes their versioning busywork, so adoption lives or dies here.
+2. **In-house Counsel / Reviewer (User)** - Does the actual redlining; if AI markup is not genuinely better than Word, this persona quietly blocks rollout.
+3. **General Counsel / Head of Legal (Buying Office)** - Controls the negotiation-workspace budget line and the DocuSign relationship; the economic buyer.
+4. **VP RevOps / Deal Desk (Buying Office)** - Co-funder for revenue use cases and the alternative GTM wedge if legal resists; closest to deal-cycle ROI.
+5. **Integration Engineer / Agentic Tool Builder (Agentic)** - The 12-month swing risk; determines whether agents amplify or route around the workspace.
+
+Procurement was excluded (low accessibility, gated by Icertis/SAP). Selection prioritizes the largest accessible budget pool (mid-market legal + revenue ops) and the most intense daily pain (Legal Ops, Reviewer).
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| Legal Ops Manager | When contracts ping-pong across Word and email, I want one tracked workspace with playbooks and audit trail, so I can stop manually reconciling versions and report status instantly. | Eliminate the anxiety of losing the latest version or missing a fallback breach; be seen as the team that runs a tight, defensible process. | Word track-changes, shared drives, email threads, manual version-naming, spreadsheet status trackers. | A near-miss (wrong version signed) or a CLM rollout that stalled; a DocuSign renewal where workspace is bundled at low friction. |
+| In-house Counsel / Reviewer | When I redline the same clauses repeatedly, I want AI to propose playbook-aligned markup I can trust, so I can turn deals faster without re-reading boilerplate. | Remove fear of approving off-playbook language; be respected as a fast, commercial lawyer, not a bottleneck. | Word + Copilot, personal clause banks, copy-paste from prior deals, memory of standard positions. | AI redline demonstrably better/safer than Word+Copilot on their own contracts; peer endorsement. Habit inertia is the main barrier. |
+| General Counsel / Head of Legal | When I cannot see in-flight negotiations, I want visibility into terms, exceptions, and cycle time, so I can control risk and prove legal's efficiency to the board. | Avoid being blindsided by a bad term post-signature; be seen as a strategic, data-driven GC, not a cost center. | Status meetings, asking the team, post-hoc review, fragmented CLM dashboards if any. | Board pressure to quantify legal throughput; a costly term leakage; trust that DocuSign is more than signature. |
+| VP RevOps / Deal Desk | When legal review stalls a deal, I want transparent approval status and faster term turnaround, so I can close on time and protect quarter-end forecast. | Remove dread of deals slipping on legal; be seen as the unblocker who hits the number. | CRM notes, Slack-chasing legal, CPQ approval flows, escalation. | Quantified deal-cycle drag; CLM/CPQ tool gaps; legal endorsing a shared workspace. Default loyalty is to CLM/CPQ, not a legal-led tool. |
+| Integration Engineer / Agentic Tool Builder | When I build agents to draft and compare contracts, I want a robust negotiation API, so I can automate redline and approval inside our own stack. | Avoid being locked into a closed UI; be credited for shipping automation that scales. | Word automation, document parsers, point legal-AI APIs (Harvey, Spellbook), custom scripts. | A documented, stable DocuSign negotiation API with sandbox; otherwise they integrate around it via Word. |
+
+**Agentic/Integration Note:** The workspace must expose a first-class negotiation API (draft, redline, compare, clause-extract, approval-status webhooks) with a sandbox and clear auth scopes, not just a UI. If the product cannot be driven programmatically, legal-AI agents (Harvey, Spellbook, Robin AI) will treat Word as the integration surface and route around DocuSign entirely, commoditizing the workspace to a viewer and eroding willingness to pay. An open API converts this persona into a distribution multiplier; a closed one makes it the single largest displacement risk.
+
+**Critical Assessment**
+
+The functional JTBD are real and well-matched: Legal Ops and Reviewer pain (version chaos, repetitive redlining) is acute and underserved, and the workspace addresses it directly, which supports the mid-market beachhead thesis. The risk is that DocuSign is solving the *collaboration and tracking* job (where it has a credible right to win via its installed base) while the higher-value job buyers increasingly care about is *AI-quality redline and clause judgment*, where Word+Copilot and legal-AI natives are setting the bar and DocuSign is unproven post-Lexion. If the AI is merely adequate, the initiative wins on workflow convenience but not on the job Reviewers value most, capping it as a "nice upsell" rather than a category re-rating. The sharpest mismatch is the GC's strategic-visibility job versus Reviewer habit: the GC funds it, but value only materializes if Reviewers actually abandon Word, and nothing in the current concept overcomes that inertia. Honest verdict: right problem for Legal Ops, secondary problem for everyone else unless the AI redline is demonstrably best-in-class.
+
+Sources
+- Jobs To Be Done (Christensen): https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - JTBD situation/motivation/outcome framing
+- [Hidden Cost of Unusable B2B Software](https://www.linkedin.com/pulse/hidden-cost-unusable-b2b-software-sean-o-neill-mpiue/) - Reviewer adoption inertia and habit-driven blocking
+- [DocuSign IAM](https://www.docusign.com/products/iam) - initiative scope (marketing source, treat with skepticism)

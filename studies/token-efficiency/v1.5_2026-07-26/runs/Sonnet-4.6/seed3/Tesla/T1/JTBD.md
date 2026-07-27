@@ -1,0 +1,34 @@
+**Selected Personas**
+
+The following five are selected under B2B rules with B2B2C overlay per the Initial Framing override, prioritizing budget authority, pain intensity, and proximity to the largest spend pools.
+
+1. Assisted Living COO/CFO (Buying Office) - controls the largest capex decision ($150-500K) and faces the most immediate procurement trigger in CMS staffing mandates.
+2. Home Health Ops Director (Buying Office) - fleet-scale buyer in the beachhead segment with direct budget authority and acute labor turnover pain.
+3. Director of Nursing (User/Veto) - highest persona fit score from prior analysis; clinical veto holder whose validation is required for any institutional deployment.
+4. CNA/Home Aide (User) - adoption chokepoint; frontline resistance from this persona can defeat a capital commitment already made by the buying office.
+5. Private-Pay Family (Consumer/Buyer) - the B2B2C consumer layer with outright purchase authority and the fastest path to a recurring software revenue model at scale.
+
+**JTBD Analysis**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| Assisted Living COO/CFO | When I face CMS staffing mandates and 60% annual turnover, I want a reliable labor alternative, so I can protect margins without reducing occupancy or closing wings. | Fear of regulatory citation and facility closure; wants to be the operator who solved care's hardest structural problem, not the one who surrendered capacity. | Agency staffing at $28-35/hr, overtime mandates, geographic wage competition, accepting reduced census. | ≥2 peer-validated case studies; confirmed sub-$30K unit economics; explicit liability indemnification from Tesla. |
+| Home Health Ops Director | When I'm managing routes for 50+ caregivers with 40%+ turnover, I want a robot for routine in-home tasks, so I can redeploy skilled aides to higher-acuity clients. | Anxiety about no-shows and service gaps; wants to be recognized as operationally excellent, not perpetually managing a staffing crisis. | Agency fill-ins, family coverage requests, service cancellations accepted as normal, constant overtime strain. | Safety data for unstructured home environments; insurance carrier approval; caregiver retention pilot results. |
+| Director of Nursing | When I'm managing skeleton staff overnight, I want automated monitoring and basic ambulation support, so I can direct clinical focus to acute resident needs. | Fear of an adverse event (fall, missed medication) on her watch; anxiety that robot deployment signals she accepted fewer human staff. | Bed sensors, call lights, delegating to overloaded CNAs; reactive coverage rather than proactive monitoring. | EMR integration with PointClickCare or MatrixCare; fall-reduction study with ≥100 residents; explicit clinical liability framework. |
+| CNA/Home Aide | When I'm managing 8-10 residents alone at peak, I want help with heavy repositioning tasks, so I can reduce injury risk and spend more time with each resident. | Fear of hurting a resident or themselves; professional pride in personal caregiving; deep anxiety that robot presence signals replacement or surveillance. | Working solo, skipping non-urgent tasks, asking family to assist, or leaving the profession entirely. | Explicit augmentation framing (not replacement); peer testimonials from comparable facilities; published musculoskeletal injury reduction data. |
+| Private-Pay Family | When my parent needs daily support but refuses assisted living, I want a 24/7 monitored in-home assistant, so I can reduce caregiver burden without compromising dignity. | Guilt about absence; fear robotic care feels cold or dehumanizing; wants parent and siblings to see them as resourceful and caring, not absent. | Private caregivers at $25-35/hr with unreliable scheduling, or personally providing care at cost to their own career and health. | Peer or neighbor adoption; remote monitoring app with clear alerts; 2+ years of published safety data; explicit liability clarity. |
+
+**Critical Assessment**
+
+The JTBD analysis surfaces a structural problem investors must weight heavily: the personas with the most acute functional pain (Director of Nursing, CNA) hold no capex authority, while the budget holders (COO/CFO, Home Health Ops Director) are making probabilistic cost reduction bets rather than responding to an operational emergency - a buying dynamic that lengthens sales cycles and creates pilot-paralysis risk with no committed second purchase. The CNA adoption problem is the most underestimated investment variable: frontline resistance rooted in displacement anxiety can defeat a purchase order already signed at the COO level, and the fit score of 2 from the ICP analysis reflects precisely that barrier - augmentation perception cannot be credibly established at Optimus's current product maturity, without clinical evidence and union-environment case studies. For the Private-Pay Family, the emotional JTBD (preserving dignity, reducing guilt) is the most commercially compelling signal in the full analysis and represents the fastest path to a $5K/year recurring software revenue stream, but the SAY/DO gap in elder care technology adoption is extensively documented in behavioral research: stated willingness to adopt assistive robots in surveys consistently overstates actual purchase behavior, as SoftBank Pepper's consumer market exit and ElliQ's limited household penetration both demonstrate. Across all five personas, the foundational unmet job is identical and precedes every functional or emotional job listed above: confidence that this technology will not harm a vulnerable person. No currently public Optimus evidence - clinical validation studies, regulatory clearances, liability frameworks - begins to address that gap, which means the demand reflected in these JTBDs is, at this stage, aspirational rather than commercial.
+
+**Sources**
+
+Jobs To Be Done framework:
+- [Know Your Customers' Jobs To Be Done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) - Clayton Christensen, HBR 2016; primary framework for persona job formulation and the functional/emotional/social job structure
+
+CMS staffing mandates:
+- [CMS Minimum Staffing Standards for Long-Term Care Facilities](https://www.cms.gov/newsroom/fact-sheets/cms-establishes-minimum-staffing-standards-long-term-care-facilities-and-enhance-transparency) - regulatory trigger informing COO/CFO switching trigger and procurement urgency framing
+
+SAY/DO gap and assumption testing:
+- [Hidden Revenue Leaks](https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/) - Sean O'Neill; applied to critical assessment on consumer stated versus revealed behavior in elder care technology adoption

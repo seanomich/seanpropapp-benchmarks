@@ -1,0 +1,32 @@
+**NIHITO - Nothing Important Happens In The Office.** These hypotheses MUST be validated with real prospects and clients, not by internal consensus. The world is full of failed companies with well-built products that the universe did not want. The press release we just wrote is a hypothesis document, not a strategy document. Every claim in it must be tested with real people who would actually pay for this.
+
+**Executive summary.** We are validating whether affluent families and, longer-term, payers will pay 100x a pendant for an unproven humanoid that physically touches a frail parent, and whether certified, insurable human contact is even achievable. This matters because the entire investment thesis rests on three unproven binary gates (self-pay willingness, safety certification, payer reimbursement), any one of which is a kill switch. The two-track approach de-risks sequentially: Early Adopter validation (affluent US self-pay households, weeks 1-4) buys fast behavioral signal and first case studies, then Core TAM validation (Medicare Advantage and long-term-care payers, weeks 3-8) confirms the durable budget that justifies the PE case. If the early-adopter signal is weak, we stop before spending on the payer pitch.
+
+**Two-track structure.** *Early Adopter* = affluent self-pay families with a parent who is mobility-limited but cognitively sharp: highest pain intensity, no reimbursement-code dependency, innovation-friendly, already DIY-stitching pendants and cameras. *Core TAM* = payer budget pools (MA plans, LTC insurers) that fund avoided institutionalization at scale but are gated on outcomes evidence. The tracks are different segments, so early adopters go first to generate the evidence the payer pitch requires.
+
+**Top 5 riskiest assumptions**
+
+| Assumption to Test | Risk if Wrong | Validation Approach (who + method) | Success Criteria & Timeline |
+|---|---|---|---|
+| Affluent families will pay est $25k + est $3-5k/yr for physical assistance, not just monitoring. Early Adopter. **[Desirability + Viability]** | The whole self-pay beachhead is illusory; product collapses to a $30/mo-monitoring competitor with no premium. Evidence today is attitudinal only. | 25-30 in-depth interviews with adult children of seniors living alone, matching ICP wealth. Then a behavioral test: paid pre-order or refundable deposit landing page; conjoint on price/feature trade-offs. Apply 30-50% discount to stated WTP. | 15%+ of qualified prospects place a refundable deposit at real price (behavioral, not survey). Weeks 1-4. |
+| Certified, liability-grade safety for unsupervised human contact is achievable and an underwriter will insure it. Both tracks. **[Feasibility + Viability]** | No certification or insurer means no hands-on product at any price; thesis reduces to a telemetry device. Binary gate, no one has cleared it. | Structured interviews with robotics-safety certification bodies, product-liability underwriters, and FDA/regulatory counsel. Map the actual certification pathway and timeline. | A named underwriter willing to quote a path, plus a credible certification roadmap under the planning horizon. Weeks 2-6. |
+| Cognitively sharp seniors will accept a humanoid in physical contact in their home. Early Adopter. **[Desirability]** | End-user rejection kills adoption regardless of the adult child's intent. High SAY/DO risk; acceptance is purely attitudinal. | In-home concept/prototype tests (Wizard-of-Oz teleop) with 10-15 seniors; observe actual interaction and consent over days, not stated willingness. | Majority complete a multi-day trial and request continued use (behavioral acceptance). Weeks 2-5. |
+| Payers will fund it once outcomes exist, and a reimbursement path can form. Core TAM. **[Viability]** | Largest durable budget pool never opens; SAM collapses to the self-pay subset and PE multiple shrinks. | Interviews with 8-12 MA medical directors, actuaries, LTC insurers on avoidable-admission economics and what evidence/code they require. Analyze existing RPM reimbursement precedents. | 3+ payers commit to a structured outcomes pilot conditional on safety. Weeks 3-8. |
+| In-home autonomy works without heavy teleoperation at est $25k cost-to-serve. Both tracks. **[Feasibility + Viability]** | Cost-to-serve (teleop staffing, home service) destroys unit economics even if demand is real. | Instrumented pilot units measuring intervention rate per care-hour and field-service cost. Competitor-customer interviews with 1X/Labrador early users on real reliability. | Intervention rate and service cost within a model that yields positive contribution margin. Weeks 4-8. |
+
+**Interview script - Assumption #1 (self-pay willingness, most devastating if wrong).** For the adult child caregiver:
+1. Walk me through the last time you worried about your parent living alone. What actually happened, and what did you do?
+2. What do you use today to keep them safe, and what does it cost you in money and in time each month?
+3. The last time you spent real money on their care, what was it, what did you pay, and what made you finally decide?
+4. If a care home was the alternative, what would that decision feel like, and what would you do to avoid or delay it?
+5. Imagine a robot that physically helps your parent up, steadies them, and responds to a fall. What is your honest first reaction, good and bad?
+6. What would it have to prove before you would let it physically touch your parent?
+7. (Show the real price.) At est $25,000 plus est $3,000-5,000 a year, would you put down a deposit today? If you hesitate, what is the number or the proof that changes your answer?
+
+Note: questions 1-3 and 7 probe revealed behavior (what they have paid, whether they deposit now); questions 5-6 surface the trust gate. Treat any "I would pay" in isolation as attitudinal and discount it.
+
+Sources
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - risk-type classification of each assumption
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - interview-script structure anchored on trigger and workaround
+- Hidden Revenue Leaks (S. O'Neill): https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ - testing assumptions with behavioral evidence over stated intent
+- [CMS Medicare Advantage](https://www.cms.gov/medicare/health-plans/medicareadvtgspecratestats) - payer outcomes/reimbursement context for the Core TAM track

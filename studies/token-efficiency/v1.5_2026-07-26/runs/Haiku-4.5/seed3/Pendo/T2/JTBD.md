@@ -1,0 +1,29 @@
+**Selected Personas for JTBD Deep Dive**
+
+VP/Senior Director of Product (H): Controls $150K-$400K analytics budget; primary job is measuring adoption impact and gating feature rollouts by segment—acquisition enables unified flag-to-analytics workflow.
+
+VP/Head of Engineering (H): Controls $500K-$1.2M flagging infrastructure budget; primary job is safe deployment without regressions—acquisition consolidates flagging and product metrics into one platform.
+
+Director of Platform Engineering (M-H): High technical influence on flag infrastructure and scalability; ensures flagging APIs and observability meet DevOps-first requirements and that integration doesn't degrade performance.
+
+Senior Product Manager (M): Daily power user of flags and adoption analytics; validates whether product workflows (A/B testing, segment rollouts) are tightly integrated and faster than best-of-breed alternatives.
+
+Platform/DevOps Engineer (M): Programmatic access to flag evaluation and adoption telemetry is increasingly required as CI/CD systems automate flag expansion decisions; represents emerging agentic disruption vector for flag management.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---------|--------------|----------------------|-------------------|-------------------|
+| VP/Senior Director of Product | When planning quarterly releases, I want to test features with specific segments before full rollout so I can measure adoption impact and reduce release risk | Data-driven and customer-focused; avoids shipping features that don't get adopted or cause customer complaints | Separate analytics tools (Mixpanel, Amplitude) + manual feature gates in code + spreadsheets tracking segment results | Real-time analytics directly connected to feature flags; impact measured instantly and tied to rollout decisions |
+| VP/Head of Engineering | When deploying code to production, I want to safely roll out features without widespread regressions so I can maintain deployment frequency without on-call burden | Enabler of velocity and reliability, not a bottleneck; avoids being paged at 2am for a bad rollout | Feature flags (LaunchDarkly or Unleash) + manual canary deployments + quick-rollback procedures with complex cross-team coordination | Unified platform where flag decisions are integrated with deployment pipelines and correlated with production metrics so safety is measured directly |
+| Director of Platform Engineering | When managing flag infrastructure across multiple teams, I want clean APIs, low-latency evaluation, and observability so I can scale usage without performance degradation | Backbone of velocity—enables other teams without becoming a constraint or bottleneck | Custom flag wrapper + multiple flag systems + in-house monitoring and alerting infrastructure | Unified platform with clean APIs, built-in telemetry, and minimal operational overhead reducing maintenance burden |
+| Senior Product Manager | When designing A/B tests or rollouts, I want instant visibility into adoption and engagement as I vary segments so I can iterate on features quickly | Analytical and data-driven—ships winners through analysis, not guesses | Flags scattered across platforms (LaunchDarkly + in-code) + analytics in separate tools + manual joins and hypothesis testing | Unified interface where flags and analytics are tightly coupled so causation between rollout decisions and user behavior is immediately obvious |
+| Platform/DevOps Engineer | When building deployment pipelines, I want programmatic access to flag evaluation and adoption telemetry so I can automate flag expansion decisions and reduce manual coordination | Automation-focused and efficient—not manually coordinating flag changes or waiting for approvals | Uses flag APIs to read/evaluate flags + custom scripts to track adoption + manually triggers expansions, often waiting for platform team approval | APIs that expose adoption and safety signals alongside flag state, enabling autonomous recommendations (e.g., "expand to segment B—meets safety threshold") |
+
+**Agentic/Integration Note**
+
+The Platform/DevOps Engineer increasingly requires programmatic flag evaluation and adoption signals as CI/CD automation matures. Within 12 months, autonomous deployment systems will demand flag health recommendations—confidence to expand based on observed adoption, churn, and error rates. If LaunchDarkly is not accessible programmatically or lacks adoption telemetry APIs, competitors with better programmatic surfaces (Harness, GitHub Actions) will displace it in DevOps-heavy organizations.
+
+**Critical Assessment**
+
+The acquisition solves a real problem for product-forward enterprises: connecting feature deployment decisions with adoption outcomes. However, there is significant tension between the jobs being solved. VP of Product's primary job is "measure adoption impact of features"—LaunchDarkly alone does not do this; Pendo does. VP of Engineering's primary job is "deploy safely"—LaunchDarkly does this; Pendo does not. The acquisition creates defensibility only if integration is deep enough that choosing one platform becomes economically irrational without the other. If customers can use LaunchDarkly for safety while choosing Mixpanel or Amplitude for analytics, switching costs remain low. The greater risk: if the bundled Pendo+LaunchDarkly integration lags behind dedicated analytics platforms in speed or customization, Pendo risks losing product personas to best-of-breed tooling. The acquisition only strengthens defensibility if the combined platform's flag-to-analytics integration is demonstrably superior to any standalone alternative—a high execution bar.

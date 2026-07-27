@@ -1,0 +1,40 @@
+Hamilton Helmer's 7 Powers framework identifies the seven sources of durable competitive advantage that enable businesses to sustain above-normal returns over time—a critical lens for evaluating whether an AI-native coding environment can withstand commoditizing pressure from cost-curve dynamics, incumbent bundling, and feature parity across competing tools.
+
+**Cursor's 7 Powers Posture: Zero defensible Powers at 3 or above.** This is a high-velocity execution play with no durable structural competitive advantage. Cursor lacks scale economics (API costs scale with usage, not amortized across base), network effects (individual coding is not n²-dependent), switching costs rooted in data (project state is portable), or cornered resources (no model exclusivity, proprietary data, or regulatory licenses). Counter-positioning and branding are weak at 2; Process Power is absent at 1. The company has a 12-18 month window to build proprietary moats (semantic indexing, agentic API, enterprise trust layer) before Microsoft's Copilot parity and open-source model convergence collapse margins. Without defensibility by month 18, this is an acqui-hire or commodity SaaS trajectory trading at 3-5x revenue multiples, not growth valuations.
+
+| Power | Score | Trend | Assessment |
+|---|---|---|---|
+| Cornered Resource | **1** | ↑ | Proprietary semantic indexing deferred to v1.5; no model exclusivity. Team talent is strong but not scarce. Potential moat emerging in cross-client data and agentic API, but not yet realized. Positive trajectory depends on execution and avoiding Microsoft parity within 12-15 months. |
+| Branding | **2** | → | Early-adopter community recognizes multi-turn UX superiority over Copilot. Brand lacks trust premium in regulated/enterprise domains (SOC2/audit explicitly out-of-scope v1). Switching to GitHub Copilot bundling is frictionless. Zero pricing power. |
+| Counter-Positioning | **2** | ↓ | Philosophical differentiation (multi-turn vs. single-line) is not business-model counter-positioning. Microsoft can layer multi-turn into Copilot without cannibalizing GitHub bundling (ecosystem value is the moat, not completion model). JetBrains platform-lock is weak constraint. Trend weakens as Copilot parity accelerates. |
+| Switching Costs | **2** | ↓ | Project history and agent state provide minimal lock-in on commodity-priced tooling. No proprietary data accumulation. IDE switching takes <1 week; freemium users have zero migration costs. Erosion accelerates per Code Cost Curve dynamics (cheaper tools = lower switching friction). |
+| Scale Economics | **1** | ↓ | No structural cost advantage at scale. Per-customer API costs (Anthropic/OpenAI) scale with usage. Cloud infrastructure is commodity. Freemium conversion requires massive scale for profitability; margins compress as model costs rise or incumbents force pricing down. |
+| Network Effects | **1** | → | Individual coding workflows do not exhibit n² value creation. Team coordination value exists but is not network-dependent. No cross-client data effects or marketplace dynamics. Stable at 1. |
+| Process Power | **1** | → | Strong engineering execution, but no proprietary operational capabilities (audit, certification, compliance) that competitors cannot replicate. Enterprise maturity lags incumbents significantly. Upside (process power) emerges only post-SOC2 (18-24 months downstream). |
+
+**Part B - DIY and Agentic Replication Risk**
+
+**Capability Replication:**
+
+| Capability | DIY Risk | Assembly Time vs. Cursor | What DIY Misses |
+|---|---|---|---|
+| Multi-turn refactoring agent | MEDIUM | 4-8 weeks to 70-80% parity | Semantic depth; team state persistence; edge cases in codebase-specific logic |
+| Semantic indexing | MEDIUM-HIGH | 8-12 weeks to match Cursor depth | Incremental re-indexing efficiency; architectural insight extraction |
+| IDE integration UX | LOW-MEDIUM | 3-6 weeks mock; 12+ weeks production quality | Polish, multi-file context switching, perceived speed psychology |
+| Team workflow guardrails | MEDIUM | 10-14 weeks with prompt engineering expertise | Compliance audit trails; output validation for regulated codebases |
+
+**Pitch to Skeptical CIO:** A small team could assemble 70-80% of Cursor's value in 6-8 weeks using Claude API and open-source indexing libraries. You'd miss semantic depth and team-state persistence, but basic refactoring and debugging agents are DIY-viable. The math: if this takes 8 weeks of specialist time ($50K-$100K cost) vs. $20/mo per developer, ROI only clears if your team has GenAI expertise (rare) and the velocity gain is real (unvalidated). Competitive threat is MEDIUM over 12-18 months and accelerates if Codeium or GitHub ship open-source agentic frameworks by mid-2027. The real risk: autonomous agents commoditize routine development work (20-30% of output) by 2027-28, forcing Cursor to compete on specialized architectural reasoning (elite principal-level work), not commodity refactoring.
+
+**Part C - Riskiest Assumptions**
+
+1. **3x Developer Velocity in Production Workflows (CRITICAL):** Cursor's core value prop remains unvalidated in sustained real-world environments. Gap between demo performance and live refactoring workflows is high. Requires semantic indexing depth Cursor v1 may not yet possess. **Must be true:** 70%+ of early customers report 2-3x velocity in ≥2 workflows by month 3. If <2x materialized, narrative shifts to "nice-to-have incremental improvement" and pricing collapses to $10-15/mo commodity levels, compressing to DIY or free alternatives. **Credibility:** MEDIUM-HIGH. Founder execution velocity is proven; but validation timeline (8-12 weeks pilot) is tight and market is unforgiving of modest velocity claims (1.5x does not justify $20/mo premium).
+
+2. **SMB Switching Cost vs. GitHub Bundling (HIGH RISK):** GitHub Enterprise SSO/CI/CD integration is already paid for in target SMB orgs. Cursor requires platform re-architecture and vendor switching despite superior multi-turn reasoning. Budget holders optimize for convenience and TCO, not marginally superior AI. **Must be true:** 50%+ of target SMB adopt Cursor within 12-18 months by prioritizing velocity ROI over migration friction. If GitHub lock-in is stronger than predicted, adoption stalls; TAM contracts 40-50%. **Credibility:** MEDIUM. Gap Analysis flags bundling lock-in as "Major" risk; requires 5-8 SMB pilot validation. If migration cost >$5K or timeline >4 weeks, adoption fails.
+
+3. **Microsoft Does NOT Ship Multi-Turn Copilot by Late 2027 (EXISTENTIAL RISK):** Platform risk. Microsoft has distribution dominance, model partnerships, and engineering capacity. Shipping multi-turn into native VS Code/Copilot is straightforward; adoption bundled into IDE. Cursor's 18-24 month claimed moat evaporates in 12-15 months. **Must be true:** Cursor locks proprietary moats (semantic indexing + agentic API) AND ships before Microsoft parity, OR occupies defensible vertical niche (fintech AI, healthcare compliance) by month 18. Unlikely given Microsoft's execution track record. **Credibility:** HIGH RISK. Timeline is Cursor's only advantage now. If Microsoft's engineering is faster (highly probable), Cursor faces existential SAM contraction (30-40%) by late 2027 unless strategic repositioning is complete.
+
+**Verdict:** Cursor is a founder/team execution bet, not a defensibility bet. Investment thesis depends entirely on founder speed and strategic pivots (vertical specialization, trust infrastructure, agentic API licensing) before Microsoft's inevitable catch-up. Without those moves locked in by month 18, this is an acqui-hire, not a scaled independent company.
+
+**Sources**
+- [Hamilton Helmer's 7 Powers](https://7powers.com) - strategic competitive advantage framework
+- [When Code Gets Cheap, What Comes After SaaS?](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - Code Cost Curve and moat erosion dynamics

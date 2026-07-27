@@ -1,0 +1,50 @@
+**GTM diagnosis (one line)**
+The operator decision: do we go to market now on a safety-and-independence promise the hardware cannot yet keep, or sell a single narrow, provably-safe job to self-pay early adopters and earn the right to the larger safety category later? Choose the latter; anything else is unfinanceable.
+
+**Current GTM baseline**
+There is limited public signal on Optimus's current go-to-market; it has no external care motion. Optimus today is pre-mass-production with internal factory pilots only, no external shipments, no clearances. The only relevant motion analog is Tesla's vehicle business: direct-to-consumer (DTC) online configurator, brand and founder-driven earned media (Musk reach), minimal showroom touch, no dealer network, no field salesforce. Economic buyer there is the consumer; deal size est $40-80K capex; cycle short and self-serve. That muscle is DTC, brand, and manufacturing scale, not consultative or care-channel selling.
+
+**Initiative fit and GTM reconsideration**
+Tesla's DTC-plus-brand motion half-fits, then breaks on trust. The affluent self-pay household overlaps Tesla's demographic and its DTC strength, so demand capture online is feasible. But three mismatches force a different motion. First, buyer split: the economic buyer is the adult-child funder (daughter, 45-60), the user is the senior, and a clinician or discharge planner often gates the decision; Tesla's single-buyer self-serve flow does not address a multi-stakeholder, anxiety-laden purchase. Second, motion: a safety-critical in-home device needs consultative, trust-led selling plus in-home assessment, install, and references, not a frictionless cart. Third, channel: Tesla holds zero care-distribution or clinical credibility. Net (per the reclassification to B2B2C / Physical-Operational / new-category, not the app's B2B/Digital tag): the motion shifts from self-serve DTC to trust-led, locally-supported DTC with a professional-referral layer.
+
+**Beachhead and deferrals**
+Win affluent self-pay aging-in-place households first, with VA and disability cohorts as early-priority adjacents, in a few US metros. Why now (from ICP/TAM): they self-fund, tolerate immaturity, and generate the safety/outcomes data that unlocks everything else. Apply Crossing the Chasm concentration logic (Geoffrey Moore): the bowling-alley pin is fully serving one JTBD (Clayton Christensen, Jobs To Be Done) in this one customer type before expanding. Deliberate deferrals, each "later, because": care agencies/facilities (later, because liability, SEIU resistance, and no validation); payers/Medicaid (later, because no CPT/HCPCS codes and 3-5 year outcomes evidence required); Japan/Korea (later, because regulatory and dexterity gaps); mass-market self-pay (later, because price elasticity). Investor read: this is a financeable beachhead with standalone economics; the deferred segments are milestone-gated option value, not the underwriting case.
+
+**Recommended motion and channels**
+Trust-led DTC at mid-ACV, not self-serve and not enterprise field sales. At est $20-30K capex or est $400/month RaaS (motion-by-ACV), the right motion is consultative DTC with in-home assessment, supported by professional referral; pure self-serve under-sells trust, enterprise field sales over-costs the deal. Three channels to test first, ranked (Bullseye, Weinberg and Mares), not sprayed:
+1. **Tesla brand and founder earned media plus live demos** - Awareness (AIDA). Lowest CAC reach; Musk amplification and public demos seed the category.
+2. **Eldercare professional referral** (geriatricians, hospital discharge planners, elder-law attorneys, senior-living advisors) - Interest and Desire (AIDA). Borrowed trust is the single highest-leverage move for a safety purchase.
+3. **Targeted digital to adult-child funders around trigger events** (a fall, hospital discharge, aide turnover), paid social/search retargeting into a refundable-deposit landing page - Desire and Action (AIDA).
+Messaging hooks (from POSITIONING/PITCHES): funder - "the last home-care hire you ever make; end the 2am unanswered-call dread"; senior - "stay in your own home, on your terms, not watched"; VA/disability - independence and assistive capability. Lead with the safety/independence job, never companionship.
+
+**Adoption readiness (B2C path)**
+The product must nail the customer's JTBD in a meaningfully superior way to every alternative for that job (Christensen, Jobs To Be Done); near-term Optimus wins only a secondary job (fetch-carry plus alerting), so readiness gaps are real. Unified list, most critical first:
+1. **JTBD competitive differentiation:** prove one provably-safe physical job (reliable fetch-carry plus seconds-to-alert fall detection) that clearly beats PERS pendants, Labrador, and an aide on coverage and reliability; do not promise transfers/lifting.
+2. **Distribution channel access:** the referral network plus trust-led DTC delivering qualified funder leads at a CAC the est 18-30 month payback can absorb.
+3. **Consumer trust, safety, and regulatory pathway:** an independently validated safety record, an insurable liability/indemnification wrapper, and honest disclaimed scope - what funders, seniors, clinicians, and insurers must believe before adoption.
+4. **Habit-formation triggers (Nir Eyal, Hooked):** cue (daily routine, voice summon), routine (fetch/reminder), reward (reassurance and preserved independence), investment (home mapping, personalization) to convert trial into repeat and survive the severe say/do 3-week drop-off in senior tech adoption.
+5. **Demand-creation across AIDA:** Awareness = earned media/demos; Interest = referral plus category-education content; Desire = in-home trial and named testimonials; Action = refundable deposit.
+
+**Leading indicators and first moves**
+First moves, each with a threshold: (1) Refundable-deposit landing page to affluent funders - early signal at 3-5% deposit conversion with the majority citing safety, not companionship. (2) 10-15 in-home Wizard-of-Oz trials - signal if a majority retain past 3 weeks without disabling the robot. (3) Stand up the liability/insurance wrapper and an independent safety bench - signal at near-zero incident rate plus a real insurer quote. (4) Recruit 5-10 referral partners - signal if at least 2 deliver qualified leads. Leading indicators to watch: deposit conversion, 3-week retention, CAC-to-payback trending under 30 months, safety incidents near zero.
+
+**Pitfalls**
+- Leading with companionship - loses to ElliQ on price elasticity (JTBD finding).
+- Scaling to agencies, payers, or international before the self-pay beachhead is proven.
+- Copying Tesla's vehicle self-serve motion - it fits aspirational cars, not a multi-stakeholder safety purchase.
+- Launching on a fall/transfer safety promise the hardware cannot keep - one public failure ends the category.
+- Ignoring CAC versus payback - a high-touch trust sale plus install can blow past the 18-30 month payback.
+- Counting stated willingness-to-pay as validation - discount stated WTP 30-50% and require deposits before believing demand.
+
+**Category Design (GTM lens)**
+All three triggers apply: new-category creation, no consumer price comparable, and no established mental model for "a humanoid that helps my parent live at home." This is demand creation, not demand capture: no one searches for a home-care robot, so the GTM must teach the category before it can sell. Execution (Category Design, Play Bigger): run a category-education content motion that reframes the buyer's comparison away from a $30K gadget or ElliQ's $30-60/month companion toward lifetime aide spend (est $50-150K/year), making "autonomous home care for aging-in-place" the frame. Evangelism comes from aging and clinical authorities - AARP, geriatricians, discharge planners, elder-care influencers - not pay-to-play IT analysts (Gartner/Forrester), who have no standing with this buyer. Recruit visible lighthouse/pioneer customers (a handful of named early families plus a VA pilot) as proof the category is real and safe. Price without comparables by anchoring to displaced human-aide cost and selling value-based RaaS at est $400/month with founder-tier early pricing; deliberately avoid being anchored to companionship-device pricing. The standard-setting play is the prize: pursue the first independent safety certification and a payer-accepted liability framework, so Optimus defines the category's safety standard and converts regulatory capture and compounding in-home data into the moat (the robot itself commoditizes; the standard does not). Investor read on financeability: a category-creation GTM is credible here only because Tesla can fund a multi-year education-and-validation slog peers cannot, and only if underwritten as a milestone-gated beachhead with the category upside priced as option value, not as the base case.
+
+**Sources**
+- Crossing the Chasm and Whole Product (Geoffrey Moore): https://www.geoffreyamoore.com - beachhead concentration and bowling-alley segment focus
+- Jobs To Be Done (Christensen): https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - readiness differentiation by job
+- Hooked (Nir Eyal): https://www.nirandfar.com/hooked - habit-formation trigger/routine/reward/investment
+- Bullseye channel framework (Weinberg and Mares, Traction): https://www.tractionbook.com - ranked channel testing
+- Category Design (Play Bigger): https://www.playbigger.com - demand creation, lighthouse customers, standard-setting
+- AIDA model (E. St. Elmo Lewis): https://en.wikipedia.org/wiki/AIDA_(marketing) - awareness-to-action demand funnel
+- [Intuition Robotics / ElliQ](https://elliq.com) - companionship price-anchor to avoid
+- When Code Gets Cheap, What Comes After SaaS? (Sean O'Neill): https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - moat shifts to trust, safety, and data as hardware commoditizes

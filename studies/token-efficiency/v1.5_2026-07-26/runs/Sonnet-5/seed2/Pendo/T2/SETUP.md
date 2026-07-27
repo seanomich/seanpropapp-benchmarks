@@ -1,0 +1,1 @@
+I need permission to search the web to research Pendo, LaunchDarkly, and this acquisition. Please grant WebSearch access so I can proceed with accurate, current research.

@@ -1,0 +1,13 @@
+**PITCH A - For Existing and Prospective Clients:**
+Your caregiver turnover runs 50–65% annually; every open shift is a fall risk or a lost resident. PERS pendants only alert after an incident; staffing agencies can't hire past a labor-constrained market. Optimus adds continuous, physical task assistance, mobility support, transfers, monitoring, without competing for the same caregiver labor pool. Early pilots target measurable outcomes: reduced fall-response time and lower overtime spend per resident. Building your own robotics program means years of hardware and safety R&D you lack; Optimus inherits Tesla's manufacturing cost curve instead. Waiting lets a competitor capture that safety data and family trust first.
+
+**#1 Likely Objection:** We can't deploy an unregulated robot around vulnerable residents before liability and insurance frameworks exist.
+
+**Rebuttal:** Pilots start as supervised, hybrid human-plus-robot deployments with capped liability scope, not unsupervised care, generating the safety data regulators will eventually require. Every competitor faces the identical regulatory gap, so waiting doesn't lower your risk, it only cedes the first-mover safety record to whoever pilots first.
+
+**PITCH B - For the PE Board, Executives, and Shareholders:**
+Elder care and home assistance is an est $135B US non-medical labor market Optimus can address without new factory capex, reusing Tesla's manufacturing cost curve and FSD data. A direct-to-consumer and senior-living pilot is capital-light: SOM is small (est $3–15M) but proves the safety and liability record institutional budgets require before the est $40B home health and est $25B senior living markets open at scale. Success expands Tesla's addressable market beyond vehicles, adds recurring subscription revenue, and improves exit optionality. Fund the pilot now, before 1X Technologies or a Chinese OEM claims the safety-data head start.
+
+**#1 Likely Objection:** This is a capital-intensive, unproven hardware bet with no near-term revenue, competing against higher-certainty vehicle initiatives for the same budget.
+
+**Rebuttal:** The pilot ask is small (est $3–15M) against a $650B global elder-care spend pool Tesla can address without new factory capex. The real return isn't year-one revenue, it's the safety and trust data asset that is the actual barrier to entry for every rival, and future acquirer, in this category.

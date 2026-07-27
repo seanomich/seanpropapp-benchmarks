@@ -1,0 +1,33 @@
+**Selected Personas for JTBD Deep Dive**
+
+General Counsel / VP Legal Ops (Buying Office): controls the existing CLM/Navigator budget line and carries the highest-intensity pain (justifying legal spend to the CFO), the largest and most accessible budget pool identified in the ICP.
+
+VP Sales Ops / Deal Desk Lead (Buying Office): commands a comparably large negotiation spend pool (est $150-300M segment) with acute cycle-time pain, even though this is a new buying relationship for DocuSign's legal-centric sales org.
+
+Senior Counsel / Contract Manager (Key User): the daily hands-on user of redlining; whether this persona's workflow actually improves determines renewal and expansion, not just initial sign-off.
+
+Account Executive (Key User): front-line user whose friction with slow redlines is the proximate trigger that pushes the Sales Ops budget holder to act.
+
+Integration Engineer / Agentic Tool Builder (Agentic/Integration): included despite its speculative status because the investor question of whether DocuSign becomes central to contract decision-making, rather than just signature, depends on programmatic access, not UI adoption alone. Procurement Manager was excluded: lowest buying influence (L) and weakest product fit (2/5) in the ICP module, a lower priority than the personas above given comparable or larger budget pools elsewhere.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---|---|---|---|---|
+| General Counsel / VP Legal Ops | When the CFO questions legal spend, I want to cut outside-counsel hours on routine redlines, so I can show a defensible cost-per-contract metric | Wants to be seen as a strategic cost operator, not a bottleneck; anxiety about being blamed for slow deal cycles | Outside counsel for complex redlines, in-house playbooks and manual Word markup for routine ones, DocuSign CLM/Navigator used for repository only | CLM/Navigator renewal forcing a build vs buy decision, or one high-profile deal delay traced to legal turnaround |
+| VP Sales Ops / Deal Desk Lead | When a non-standard deal term stalls in legal review, I want redlines resolved same-day, so I can protect quarter-end revenue recognition | Wants CRO recognition for removing friction, not adding process; anxiety about being blamed for missed quota | Escalation calls to legal, existing CLM approval workflows, occasional informal side-agreements under deal pressure | A quarter-end deal lost to slow legal turnaround, or a CRO mandate to cut deal-desk cycle time |
+| Senior Counsel / Contract Manager | When I receive a counterparty redline, I want clause-level risk flags and fallback language instantly, so I can turn contracts faster without missing risk | Fear of missing a liability-creating clause; wants peer recognition as thorough, not just fast | Manual Word track-changes, clause playbooks in spreadsheets, ad hoc use of unsanctioned AI review tools | Volume growth outpacing headcount, or a visible near-miss that makes manual review feel unsafe |
+| Account Executive | When a prospect pushes back on terms, I want a fast answer from legal, so I can keep the deal moving without looking unresponsive to the buyer | Anxiety about losing deal momentum and looking unprofessional to the customer; wants to appear in control of the sale | Slack/email escalation to legal or deal desk, manual chasing, informal verbal agreement pending sign-off | Repeated deals lost or delayed to contract friction, or being routed through a new tool deal desk adopts |
+| Integration Engineer / Agentic Tool Builder | When internal teams want contract data inside CRM or internal LLM workflows, I want a stable, documented negotiation API, so I can build without reverse-engineering the UI | Wants to avoid blame for fragile, unsupported integrations; pride in clean architecture over workarounds | Manual export/import, ad hoc scripts against Navigator's existing clause-extraction API, custom internal tooling | DocuSign shipping a documented negotiation-specific API with SLAs, or a competitor offering agent-ready access first |
+
+**Agentic/Integration Note**
+
+If the negotiation workspace is UI-only, with no documented API for negotiation state, clause changes, and approval status, the Integration Engineer persona has no path to embed contract data into CRM, ERP, or internal LLM workflows, and enterprise IT will build brittle scraping workarounds or route around DocuSign entirely. Given the 1-3 year horizon for agent-assisted internal tooling, API depth (not just clause-extraction, already partially covered by Navigator) becomes a gating requirement for this persona's adoption, not a nice-to-have.
+
+**Critical Assessment**
+
+The JTBD table exposes a likely mismatch: the two most intense, best-funded pains (GC cost justification, Sales Ops deal-desk delay) are as much about escalation speed, approval routing, and cross-functional visibility as about AI-generated redline quality, yet the initiative is framed as a legal-ops AI feature. If "AI Contract Negotiation Workspace" ships as a Navigator add-on sold through DocuSign's legal-focused sales org, it may satisfy Senior Counsel's workflow need while leaving the Sales Ops and Account Executive JTBD (arguably the more urgent, revenue-linked pain) unaddressed, since that budget and workflow sits outside legal entirely, a gap already flagged in the ICP module. Note also that the GC's current workaround (outside counsel plus templates) is expensive but functional, not broken, so the switching trigger is a renewal or cost mandate rather than an urgent unmet need; this is a weaker forcing function than the Sales Ops persona's active revenue-recognition pain. On the investor question of whether DocuSign can move beyond signature to become central to contract decision-making: the JTBD evidence supports a natural extension for legal ops, but "decision-making" for sales and procurement negotiation requires new buyer relationships and workflow ownership DocuSign has not yet built, meaning the initiative's current framing may capture the smaller, slower-growing part of the opportunity while leaving the larger, faster-moving one to Ironclad, Robin AI, or an internal build.
+
+Sources
+- Jobs To Be Done: https://hbr.org/2016/09/know-your-customers-jobs-to-be-done - framework applied throughout
+- Prior ICP and Market Sizing module outputs (this session) - persona selection, budget pool sizing, and DocuSign fit scores drawn directly from these

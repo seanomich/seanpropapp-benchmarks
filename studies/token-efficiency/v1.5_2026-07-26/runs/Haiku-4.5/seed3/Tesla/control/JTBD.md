@@ -1,0 +1,36 @@
+**Selected Personas**
+
+1. **Executive Director / COO** (Facility) - Buying Office decision-maker controlling $500K-2M capex; labor cost reduction directly improves EBITDA under fixed reimbursement.
+
+2. **Home Health Agency Owner / Regional Manager** - High leverage on unit economics with recurring subscription model; addressable to 30,000+ agencies with capital constraints.
+
+3. **Director of Nursing** (Facility) - User-side clinical validation gating; staff safety and care quality outcomes determine adoption despite executive budget authority.
+
+4. **Care Worker / Nursing Aide** (Facility) - End-user adoption friction point; job displacement anxiety and privacy concerns can block execution even when leadership approves.
+
+5. **Compliance Officer / Risk & Liability** (Facility) - Regulatory approval gates timeline independent of operational demand; FDA pathway for hands-on elderly care is unresolved.
+
+**JTBD Analysis Table**
+
+| Persona | Primary JTBD ("When I... I want to... so I can...") | Emotional/Social JTBD | Current Workaround | Switching Trigger |
+|---------|------|---------|--------|---------|
+| **Executive Director / COO** | When I face staff turnover >30% and wage pressure outpacing fixed reimbursement, I want to reduce direct care labor costs by 20-30%, so I can improve EBITDA and maintain care quality under Medicare/Medicaid rate caps | Anxiety: margin compression and hiring gaps; Social: leader solving workforce crisis operationally, not cutting jobs | Wage increases (margin pressure), hiring freezes, reduced administrative staff, consolidation of care shifts | Peer reference installations showing 25%+ labor savings with 18-month ROI; FDA regulatory approval; financing spreading capex over service life |
+| **Home Health Agency Owner** | When I compete in a fragmented 30,000-agency market with flat wage-per-visit economics, I want to deliver consistent service quality and build recurring revenue, so I can scale without proportional headcount growth | Anxiety: wage inflation margin squeeze; Social: innovator and forward-thinker, differentiated from legacy labor brokers | Manual scheduling, temp agency outsourcing, accepting 20-30% staff turnover, static per-visit pricing | Subscription model (est $2-5K/month per unit) improving fulfillment and quality consistency; evidence that payers (Medicare, insurance) will accept premium pricing for robot-assisted care |
+| **Director of Nursing** | When I manage rising patient acuity and staff burnout, I want to reduce physical and emotional burden on care workers, so I can maintain care quality and retain experienced staff | Anxiety: worker injuries and burnout-driven turnover; liability from resident incidents; Social: leader prioritizing staff wellness and resident safety above cost-cutting | Physical therapy programs, job rotation, mandatory overtime, accepting baseline injury rates as normal | Evidence of reduced worker injury rates; clinical outcomes validation (resident health metrics); staff perception that robots augment (not replace); structured training reducing resistance |
+| **Care Worker / Nursing Aide** | When I perform 50+ repetitive physical tasks daily (lifting, repositioning, transferring), I want assistance with mechanical work, so I can reduce back strain and focus on relational care and observation | Anxiety: job displacement and loss of autonomy; surveillance and privacy loss in intimate care spaces; Social: valued for skilled clinical judgment and empathy, not replaced by automation | Physical bracing and back supports, requesting colleague help (delaying resident care), accepting chronic back pain, living with job security fear | Proof that robots augment (not replace) work; involvement in design and training; explicit job security commitment from leadership; visible use by colleagues without subsequent layoffs |
+| **Compliance Officer / Risk & Liability** | When I evaluate regulatory and liability risk for autonomous hands-on elderly care, I want explicit FDA guidance and vendor liability insurance, so I can authorize deployment without unknown legal exposure to the facility | Anxiety: patient injury liability; privacy breach (camera footage in intimate care spaces); facility reputation damage; Social: risk steward preventing organizational harm | Delaying deployment pending regulatory precedent, requesting detailed vendor indemnification, engaging external legal counsel, monitoring competitor decisions | FDA clearance pathway explicitly defined; vendor liability insurance covering patient injury and privacy breach; published data privacy and security standards; successful legal precedent from certified pilot sites |
+
+**Agentic/Integration Note**
+
+By 12-18 months, third-party integrators will pressure Optimus for API access to billing systems, EMR records, and fleet scheduling. Home health agencies operate multi-vendor infrastructure and cannot adopt proprietary cloud lock-in; facility IT teams require integration pathways. If Optimus restricts access to proprietary dashboards and scheduling, adoption friction from agencies will be significant. Competitors offering open REST or GraphQL APIs (Boston Dynamics, Toyota) will gain advantage in enterprise and agency segments. Lack of API availability is not a beachhead blocker for facility pilots, but becomes a competitive liability by year two.
+
+**Critical Assessment**
+
+Optimus may solve Care Worker and Nursing Director JTBDs (physical assistance and staff safety), but the Executive Director's primary JTBD (20-30% labor cost reduction) is unvalidated and carries execution risk. Does robot-assisted care actually reduce net facility labor costs, or does it require ongoing technician staffing (repairs, software updates, recalibration) that offsets savings? Can home health agencies realistically pass subscription costs ($2-5K/month per unit) to payers (Medicare, insurance) without resistance, given intense price elasticity in elder care markets? More critically, will Care Workers accept robots genuinely as augmentation if margin pressure later incentivizes facilities toward full automation? The highest-risk blocker is the Compliance Officer's JTBD: FDA approval pathway for autonomous hands-on elderly care lacks precedent. Without evidence of FDA pre-submission meetings and a credible approval timeline (18-36 months), facility leaders cannot commit capex. Investor should require documented regulatory engagement and labor acceptance validation (revealed behavior from pilot sites, not survey intent) before capital deployment.
+
+**Sources**
+
+- Clayton Christensen, "Know Your Customers' Jobs To Be Done," Harvard Business Review (2016): https://hbr.org/2016/09/know-your-customers-jobs-to-be-done
+- US Bureau of Labor Statistics, "Occupational Outlook Handbook: Home Health and Personal Care Aides" (2024): https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.html
+- SEIU Healthcare, "Long-Term Care Labor and Workforce Conditions" (2024): https://www.seiu.org/
+- Sean O'Neill, "When Code Gets Cheap, What Comes After SaaS?": https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ (value stack and hardware moat disruption)

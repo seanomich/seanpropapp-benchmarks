@@ -1,0 +1,11 @@
+**DIGEST — Five Additional Ideas (ranked by risk-adj. impact; * = proprietary-data/relationship moat)**
+
+**1. Enterprise Trust & Governance Suite*** — SOC 2 Type II/FedRAMP-equiv + SSO/SCIM/admin console + ROI audit dashboard, single "Enterprise Trust" tier. Closes Critical gap blocking $4-6B regulated/enterprise pool. Target: CTO+CISO joint buyer (CISO fit 2/5). Price: $50-150K+/yr add-on, positioned as risk mitigation. Moat: cert alone copyable; ROI dashboard uses Cursor's cross-customer completion data (uncopyable) — converts sole confirmed Cornered Resource. Complexity: L (12-18mo audit + build). Judgment: single highest-priority lever gating enterprise NRR per Moat Deep Dive/Gap Analysis/GTM.
+
+**2. Engineering Benchmark Index*** — standalone DORA-like benchmarking product from anonymized cross-customer usage/completion data. Target: CTOs/VP Eng, customers + non-customers. Price: tiered subscription, $25-75K/yr, sold independent of seat license (opens non-user logo motion). Moat: cross-org corpus unreplicable in-house. Complexity: M. Judgment: second revenue line decoupled from seat/token economics; answers "6 of 7 Powers show no moat" finding.
+
+**3. Systems Integrator Co-Sell Program** — formal referrals w/ mid-tier SIs (Thoughtworks, Globant); uses Priya Anand pilot as collateral. Price: standard contract + referral/implementation fee-share. Complexity: S-M. Judgment: cheapest/fastest enterprise logo growth pre-exit, no AE buildout needed; 2-3 quarter payoff.
+
+**4. Agent Ops Governance Tier** — orchestration/audit/policy control plane across multi-agent workflows. Price: consumption-based fee. Moat: weakest of 5; requires neutral-layer positioning (flagged high-risk elsewhere). Complexity: XL. Judgment: treat as call option, not core underwriting assumption; 12-24mo window.
+
+**5. Vertical Compliance Context Packs** — fintech/healthcare regulatory pattern libraries as premium add-on on Business/Enterprise tier. Price: $10-30K/yr/org. Moat: narrower Cornered Resource instance (proprietary regulated-codebase patterns). Complexity: M-L. Judgment: reinforces beachhead/vertical stickiness; smaller TAM than #1-#3.

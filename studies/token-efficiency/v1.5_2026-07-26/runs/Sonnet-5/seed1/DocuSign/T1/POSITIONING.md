@@ -1,0 +1,27 @@
+**Recommended Positioning**
+
+DocuSign's AI Contract Negotiation Workspace is an AI-native negotiation layer inside the platform that already executes and stores the agreement, that cuts contract cycle time and outside counsel spend for enterprise legal ops teams by auto-flagging off-playbook clauses and drafting pre-approved fallback language before a human ever opens the redline. Unlike Ironclad and Icertis, which require a separate CLM implementation bolted onto whatever eSignature tool a company already uses, and unlike Spellbook or Robin AI, which draft inside Word with no execution layer or audit trail, DocuSign Workspace unifies draft, negotiate, sign, and obligation-tracking in one system of record, and improves with every negotiation that already runs through DocuSign's installed base.
+
+**Critique.** Strong: it leads with the two outcomes that actually gate the GC's budget decision (cycle time, outside counsel spend), consistent with prior JTBD findings, and it draws the moat from cross-client negotiation data DocuSign already sits on, not a feature list competitors can copy in a quarter. Risky: it states "cuts cycle time" as fact when Workspace's shipped scope, accuracy, and Counsel-trust track record are unverified; if redline quality lags Ironclad or Spellbook on complex clauses, the claim collapses on first pilot. Must hold true: legal ops budget owners, not procurement, control this spend, and Counsel accepts the audit trail as sufficient for liability sign-off. If a pilot cannot produce a hard number (days-to-signature reduced, $ outside counsel avoided) within one quarter, this positioning is not yet earned.
+
+**Positioning If We Were 10x Bolder**
+
+DocuSign is the AI negotiation partner that settles routine contracts in hours instead of weeks, for every legal, sales, and procurement team that touches an agreement. Unlike Ironclad, Icertis, and every CLM vendor still selling workflow software for humans to operate, DocuSign uses the pattern of how millions of real agreements were actually negotiated and settled to autonomously counter-propose and close standard contracts on a company's behalf, turning DocuSign from the place agreements get signed into the system that decides what gets agreed.
+
+**Critique.** Strong: it stakes out "central to contract decision-making," the exact question this investment thesis needs answered, and it's the only framing where DocuSign's 1.6M+ customer base becomes a genuine data moat rather than a distribution channel. Risky: full autonomous negotiation is 2-3+ years out and contested on liability grounds by this analysis's own agentic-threat assessment; claiming it today risks a credibility gap with GCs and Counsel, the two personas who must trust the product before it ships. Must hold true: DocuSign wins the Counsel trust gate first, then extends autonomy gradually, without one high-profile negotiation error becoming a liability headline.
+
+**10x Alternative Positioning**
+
+DocuSign is the only company that has watched enough contracts close to tell you, before you send the redline, what the other side will actually accept. This is riskier because it's a specific, falsifiable claim rather than a vision statement, and DocuSign has not yet proven its clause-outcome data predicts real counterparty behavior. But specificity is what makes a GC believe a vendor over their own outside counsel: "we know what closes" is testable in one pilot, and if true, it is far harder for Ironclad or Spellbook to counter than any workflow or UX advantage.
+
+**What We Are Not**
+
+DocuSign Workspace is not a greenfield CLM replacement for Global 2000 legal departments already deep in Icertis or Ironclad; that is a multi-year displacement sale DocuSign is not positioned to win today. It is not a law-firm drafting tool competing with Spellbook or Luminance for outside counsel seats. It is not a procurement or sales-CPQ negotiation tool; that buying center holds separate budget, and prior modules flag legal-ops-controls-this-spend as an unvalidated assumption. And it is not, yet, an autonomous negotiator; positioning it as one before the Counsel trust gate is won will cost credibility DocuSign cannot easily rebuild.
+
+**Category Design**
+
+Own the category "Agreement Intelligence," distinct from "CLM" (Ironclad, Icertis) and "AI drafting" (Spellbook, Luminance). Today buyers default to comparing Workspace against whichever CLM or drafting tool they already evaluated, judging it on redlining accuracy alone. Versus that comparison set: eliminate the separate CLM implementation project; reduce redline turnaround from days to hours and outside counsel spend on routine paper; raise auditability and cross-deal visibility for Counsel; create a negotiation-outcome data asset no single-purpose drafting tool or workflow-only CLM can build, because it requires execution-layer scale. Education burden: buyers must come to believe negotiation intelligence, not workflow orchestration or drafting speed, is the layer that decides who wins CLM budget, and that DocuSign, not a legal-ops incumbent, is credible in that layer.
+
+**Sources**
+- When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - informed the cross-client data moat argument in the Recommended and 10x positioning statements
+- Blue Ocean Strategy (Kim and Mauborgne) value innovation framework - informed the Category Design eliminate/reduce/raise/create axes

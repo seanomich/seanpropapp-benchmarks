@@ -1,0 +1,1 @@
+I need permission to use web search for this research. Could you approve the WebSearch tool so I can research DocuSign's current business and the AI Contract Negotiation Workspace initiative context?

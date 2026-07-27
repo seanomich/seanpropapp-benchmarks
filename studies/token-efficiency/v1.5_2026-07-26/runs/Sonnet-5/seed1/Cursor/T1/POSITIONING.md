@@ -1,0 +1,23 @@
+**RECOMMENDED POSITIONING**
+
+Cursor is an AI-native development environment that lets engineering teams ship production code at multiples of their prior velocity without proportional headcount growth, for venture-backed and public software companies scaling engineering organizations of 50-2,000 developers. Unlike GitHub Copilot's autocomplete bolted onto a legacy editor, and Anthropic/OpenAI's CLI-first agentic tools built for individual power users, Cursor pairs the fastest agentic-edit experience in the market with an enterprise trust layer (SSO, audit, admin controls), making it the default environment for how growth-stage software companies build, not just a productivity add-on.
+
+**POSITIONING IF WE WERE 10x BOLDER**
+
+Cursor is the operating layer for software creation, the interface where humans direct AI agents to build, test, and ship production systems, for every company whose product depends on code. Unlike IDEs built for humans who type (Copilot, JetBrains) and CLIs built for engineers who script agents (Claude Code, Codex), Cursor is the collaboration surface between people and agents, positioned to become as foundational to how software gets made as the browser is to how it gets distributed.
+
+**Critique**
+
+Recommended: strong because it matches validated demand (JTBD confirmed ICs and eng managers already pull Cursor bottoms-up) and names a real, defensible wedge (enterprise trust layer) against the two hardest threats identified in prior modules: Microsoft's free-bundling and model-provider disintermediation. Risk: the JTBD module found Cursor wins the IC's functional job but not the CTO/VP Eng's actual job (budget defensibility, governance risk), where Microsoft's bundling advantage may win regardless of product quality. This positioning must hold that Cursor closes the SSO/admin maturity gap faster than Copilot's default-bundled economics erode the beachhead, an assumption unverified in this analysis.
+
+10x Bolder: compelling as a platform narrative but assumes non-engineers will direct agentic coding at meaningful scale within the investment horizon. Nothing in the Market Sizing or ICP modules supports this; TAM is built entirely on professional-developer seat counts, and the "citizen builder" story board risks stated-aspiration vs. revealed-adoption gap. Attractive to investors as a multiple-expansion story, dangerous if used to justify near-term roadmap or spend.
+
+**10x Alternative Positioning:** Cursor is where the best engineers stop typing and start commanding, and if your organization is still hiring junior developers to write boilerplate, you are already paying for work Cursor eliminates. This is riskier because it's an explicit headcount-reduction claim, uncomfortable for enterprise sales conversations and for Cursor's own engineering-org customers to say out loud. But it is more effective than the vision-statement version because it gives CTOs a specific, board-ready justification (lower cost-per-feature-shipped, flatter hiring plans) rather than a productivity platitude, consistent with the capital-allocation logic in "You Don't Need More Engineers" (O'Neill).
+
+**What we are NOT:** Cursor is not a foundation-model company; it depends on Anthropic and OpenAI and does not control the underlying intelligence, a structural exposure, not a footnote. It is not a no-code/citizen-developer platform, that is the 10x-bolder path deliberately not chosen here. It is not an on-prem or air-gapped solution for regulated, compliance-locked buyers (per Market Sizing SAM exclusion). It is not a general DevOps/CI-CD suite. Prospects expecting proprietary models, on-prem deployment, or no-code simplicity are the wrong fit.
+
+**On defensibility:** neither positioning resolves the core investor risk flagged across ICP, JTBD, and Competitive Landscape: Cursor's moat is UX and enterprise trust, not model IP. That moat holds only if Cursor converts usage data into durable product advantage before its agentic-API gap lets Anthropic and OpenAI capture the fastest-growing developer segment directly.
+
+**Sources**
+- [You Don't Need More Engineers, S. O'Neill](https://www.linkedin.com/pulse/you-dont-need-more-engineers-better-strategic-bets-sean-o-neill-s0vze/) - headcount/capital-allocation framing for the 10x Alternative
+- [When Code Gets Cheap, What Comes After SaaS?, S. O'Neill](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) - moat/disintermediation logic in defensibility critique

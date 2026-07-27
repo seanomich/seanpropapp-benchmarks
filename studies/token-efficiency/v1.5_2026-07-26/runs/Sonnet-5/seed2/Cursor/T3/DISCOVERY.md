@@ -1,0 +1,32 @@
+**NIHITO - Nothing Important Happens In The Office.** Every hypothesis in the press release module (governance-layer positioning, enterprise premium pricing, the trust-gap thesis) was written internally and validated by no one. The world is full of well-built products the market did not want. This plan tests those hypotheses with real prospects and clients, not internal consensus.
+
+**Executive Summary:** We are validating whether Cursor's enterprise governance thesis (the core of the PE investment case) is a real, budgeted need or an internal assumption dressed as strategy, while confirming the SMB/mid-market beachhead can sustain land-and-expand economics under competitive pressure. This matters because the entire exit-multiple argument rests on closing the trust gap before Microsoft, Anthropic, or OpenAI bundle equivalent governance into distribution they already own. The two-track approach sequences Early Adopter validation first (weeks 1-4, faster signal, lower cost) to generate case studies and de-risk the pitch, then runs Core TAM validation in parallel from week 3 onward (weeks 3-8) to test whether the large enterprise budget pool is actually reachable at a defensible price.
+
+**Core TAM track:** VP Eng/CTO and Platform/Security Engineer personas at regulated/large enterprise accounts, the budget pools ($1.5-3B) that justify the governance-layer investment thesis.
+**Early Adopter track:** Founding Engineers (SMB/startup) and Head of Eng (mid-market), already showing PLG traction, lower switching costs, and "ship or die" pain intensity per the JTBD module.
+
+| Assumption to Test | Risk if Wrong | Validation Approach | Success Criteria & Timeline |
+|---|---|---|---|
+| Enterprise buyers will pay a real price premium for shipped governance (SOC2 Type II, VPC/on-prem, audit logging), not treat it as table stakes bundled free by Microsoft. (Core TAM) [Desirability + Viability] | Core revenue thesis and exit multiple collapse to a commoditized dev-tools comp; enterprise sales investment misallocated. | Interview 15-20 VP Eng/CTO and Security Engineers at ICP accounts (Copilot Enterprise customers preferred); concept-test governance tiers at proposed price points. | 60%+ name a specific premium tied to real budget authority (not stated interest); weeks 3-8. |
+| Security/platform objections reflect documented, non-negotiable policy, not generalized AI risk-aversion that softens over time. (Core TAM) [Desirability] | Roadmap spend (SOC2/VPC) solves a problem that resolves itself via normalization, wasting 12-18 months of engineering. | Interview 10-15 Platform/Security Engineers and CISOs at blocked-deal accounts; review lost-deal/procurement rejection notes in CRM. | 70%+ cite a written policy citation, not personal caution; weeks 1-6. |
+| Cursor can ship SOC2 Type II and VPC/on-prem before Microsoft, Anthropic, or OpenAI bundle equivalent governance into owned distribution. (Core TAM) [Feasibility] | Trust-gap positioning becomes moot; Cursor competes on UX craft alone against free/bundled incumbents. | Internal engineering capacity audit against the 12-21 month timeline; competitive tracking of MSFT/Anthropic/OpenAI enterprise roadmaps; interview compliance auditors on realistic pacing. | Verified internal roadmap beats earliest credible competitor signal by 2+ quarters; weeks 1-4. |
+| Bottom-up PLG adoption converts to formal enterprise contracts at a rate that justifies enterprise sales investment. (Both) [Viability] | SOM/enterprise projections overstated; the Slack/Datadog land-and-expand comp doesn't hold for this category. | Cohort analysis of existing seat-expansion data; interview 8-10 Head of Eng/mid-market who self-funded pilots on what triggered formal procurement. | Documented conversion benchmark of 15-25% of PLG accounts to paid team/enterprise within 6 months; weeks 3-8. |
+| Early adopter pain intensity and low switching cost sustain land-and-expand economics as Windsurf/Copilot pricing pressure intensifies. (Early Adopter) [Desirability + Viability] | Beachhead erodes before the enterprise trust gap closes, cutting off the funnel that feeds Core TAM. | Interview 10-12 adopting Founding Engineers/Head of Eng plus 5+ who churned or chose a competitor; G2/app-store review sentiment analysis. | Net retention holds above 110% despite competitive price moves; weeks 1-4. |
+
+All validation approaches above rely on direct interviews and behavioral data (usage, retention, CRM records) over stated intent, consistent with distinguishing revealed preference from survey response. Where only internal usage data exists (no external customer base yet for governance features), flag findings as directional, not confirmed.
+
+**Interview Script (Assumption #1: Enterprise willingness to pay a premium for governance)**
+Target: VP Eng/CTO and Security Engineers at ICP accounts, including current Copilot Enterprise customers.
+
+1. Walk me through how your organization currently evaluates and approves AI coding tools. Who signs off, and what stops a deal today?
+2. What specific data-handling, audit, or compliance requirement has blocked or slowed an AI tool purchase in the last 12 months?
+3. If a tool matched your current AI coding tool's compliance posture (SSO, audit logs, on-prem routing) exactly, would you pay more for it? How much, and why?
+4. Describe the last time you paid a premium for a security or compliance feature elsewhere in your stack. What made that worth it?
+5. What would you need to see (certification, reference customer, audit) before recommending a switch from your current tool?
+6. If your current tool added equivalent governance features for free next quarter, would that change your evaluation? Why or why not?
+7. Who else besides you needs to approve this kind of purchase, and what has historically been their biggest objection?
+
+**Sources**
+- Prior module outputs (Market Sizing, ICP, JTBD, Competitive Landscape, Future Press Release) - segment budget pools, persona fit scores, and unvalidated assumption list cited directly above.
+- Hidden Revenue Leaks (Sean O'Neill): https://www.linkedin.com/pulse/hidden-revenue-leaks-test-your-assumptions-sean-o-neill/ - framing for testing internal assumptions before treating them as strategy.
+- IDEO Desirability/Feasibility/Viability: https://designthinking.ideo.com - risk classification framework applied to each assumption in the table.

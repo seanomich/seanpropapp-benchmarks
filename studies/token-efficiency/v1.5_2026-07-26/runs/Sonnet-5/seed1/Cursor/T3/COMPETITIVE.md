@@ -1,0 +1,37 @@
+**Category Mapping (before benchmarking):** Cursor does not sit in one category. It spans (1) AI-native code editor/IDE (competing with VS Code + extensions, JetBrains), (2) inline autocomplete/copilot layer (competing with GitHub Copilot, Tabnine), (3) multi-file agentic workflow orchestration (competing with Devin, Claude Code, OpenAI Codex, Amazon Kiro), and increasingly (4) enterprise governance/admin layer (competing with GitHub Enterprise's native SSO/SCIM/audit stack). Vendor benchmarking below separates direct editor/autocomplete rivals from workflow-orchestration rivals, since a prospect may buy Cursor to displace Copilot on cost/UX while simultaneously evaluating Devin or Claude Code for a different budget line (autonomous task completion, not per-seat licensing).
+
+**PART A: Competitive Benchmarking**
+
+| Competitor | Target Customer | Value Prop & Differentiator | Pricing Model | Key Weakness |
+|---|---|---|---|---|
+| Cursor (Row A, current, w/o full agentic layer) | Individual devs, startup teams | VS Code fork; best-in-class Tab autocomplete + Cmd+K; fast, familiar UX | $20-40/user/mo (Pro/Business) + usage-based model overage | Weak certification/SSO story; model-provider dependent margin; limited ROI proof for enterprise buyers |
+| Cursor (Row B, future, full agentic layer realized) | Adds enterprise/regulated eng orgs | Agent mode handles multi-step tasks end-to-end; codebase-aware orchestration; potential ROI instrumentation | Adds enterprise tier + possible outcome/task-based pricing | Execution risk; must still close SOC2/FedRAMP gap; agent reliability at scale unproven vs. Devin's narrower claims |
+| GitHub Copilot (Microsoft) | All segments, esp. enterprise | Bundled into existing GitHub/Microsoft 365 enterprise agreements; native SOC2/FedRAMP trail | Per-seat, bundled discounts common | Weaker multi-file agentic reasoning historically; incumbency, not product quality, likely decides renewals (per JTBD finding) |
+| Anthropic Claude Code | Power users, agentic-first teams | Terminal-native, strong multi-step agent reasoning; direct access to frontier Claude models | Usage/token-based, Pro/Max/Enterprise tiers | Same model supplier as Cursor creates margin-compression risk for Cursor if Anthropic prioritizes its own channel |
+| Windsurf (Cognition, post-2025 Google licensing deal) | Startups, mid-market | Agentic IDE; absorbed talent/IP via Google's non-exclusive license deal after OpenAI acquisition talks collapsed | Subscription, freemium tiers | Organizational disruption from the Google deal and subsequent Cognition acquisition; roadmap continuity uncertain |
+| Cognition Devin | Eng orgs seeking autonomous task completion | Positions as an "AI software engineer" completing tickets end-to-end, not an editor | Task/credit-based, enterprise contracts | Narrower scope (task automation vs. daily-driver IDE); reliability/cost-per-task scrutiny persists |
+| Amazon Q Developer / Kiro | AWS-committed enterprises | Deep AWS service integration; spec-driven agentic workflows (Kiro) | Bundled into AWS commitments, per-user tiers | Weak outside AWS ecosystem; lower developer mindshare than Cursor/Copilot |
+| JetBrains AI Assistant | JetBrains IDE loyalists (Java, Kotlin, .NET shops) | Native integration with existing JetBrains toolchain, no editor-switch required | Add-on subscription to JetBrains licenses | Weaker agentic depth; tied to JetBrains' slower release cadence |
+| OpenAI Codex/ChatGPT agentic coding | ChatGPT Enterprise accounts, cloud task delegation | Cloud-based async agent for parallel coding tasks; leverages GPT frontier models | Included/add-on to ChatGPT Enterprise, usage-based | Less IDE-native flow; async model suits batch tasks more than in-editor pair-programming |
+
+*Note: Microsoft and Amazon do not break out Copilot or Q Developer economics as distinct segments in 10-K/10-Q filings; both are absorbed into broader "AI/cloud services" MD&A commentary, not itemized notes. This opacity is itself a competitive signal: incumbents can cross-subsidize AI coding tools from platform margins in a way Cursor, a single-product company, cannot. Anysphere is private; no filings exist to scan.*
+
+**PART B: Prospect DIY & Agentic Tool Threats (Digital value chain)**
+
+*GenAI-powered custom development:* **Medium**. A well-resourced enterprise eng org using Copilot/Cursor internally could build a bespoke internal coding-assistant wrapper around frontier APIs, but replicating Cursor's tuned retrieval/context engine, Tab's low-latency prediction model, and Agent mode's reliability took Anysphere multiple years of iteration. Realistic DIY horizon: 12-24 months for a "good enough" internal tool, not weeks.
+
+*Autonomous agentic tools (Devin-class, Codex-class):* **Medium-High**. These aren't DIY threats but direct substitution risk: an enterprise could route budget to Claude Code, Devin, or Codex instead of Cursor without building anything, since the underlying model capability is commoditizing faster than Cursor's UX moat can compound.
+
+**Most vulnerable:** Tab autocomplete and Cmd+K inline edit are the most replicable layers, since underlying model quality (not Cursor's UX) drives most of the perceived value, and frontier labs (OpenAI, Anthropic, Google) ship comparable capability directly.
+
+**Hardest to replicate:** the integrated context/retrieval engine tuned across millions of real edit sessions, low-latency prediction infrastructure, and (if built) enterprise governance/ROI instrumentation. None of these are pure model capability; they're systems-and-data moats built over time.
+
+**Velocity distinction:** pricing pressure is already visible (12-month horizon), as Copilot, Claude Code, and Codex all now offer credible agentic tiers near Cursor's price point. A full credible replacement of Cursor's product experience is a 2-3 year horizon given the compounding UX/context advantage, consistent with the [Code Cost Curve](https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/) thesis that code is cheap but integrated, trusted systems are not.
+
+**PART C: Competitive Position**
+
+Cursor's genuine right to win is with individual developers and startup teams where product UX and model-agnostic flexibility beat incumbency (confirmed by the JTBD module's 5/5 IC fit). Its biggest gap is the enterprise/regulated buying office: CISO fit (2/5) and missing certification/governance parity with GitHub's native console remain unresolved and are the primary blocker to converting bottom-up traction into enterprise ARR. An underserved beachhead exists in mid-market digital-native fintechs already off Copilot's Microsoft bundle but too small for Devin-style enterprise agent contracts, a segment where Cursor's PLG-to-Business conversion path is already proven. The one thing Cursor must get right: building a defensible, non-model layer (proprietary context/retrieval systems, cross-org usage data, and verifiable ROI/governance instrumentation) before Copilot, Claude Code, and Codex commoditize the editor experience itself.
+
+**Sources**
+- Analysis relies on training-knowledge (cutoff January 2026); live web research was unavailable this session (WebSearch permission not granted). Pricing, funding, and roadmap details should be independently verified before external use.
+- When Code Gets Cheap, What Comes After SaaS?: https://www.linkedin.com/pulse/when-code-gets-cheap-what-comes-after-saas-sean-o-neill-kfsve/ - framing for DIY/agentic replication threat and moat durability
