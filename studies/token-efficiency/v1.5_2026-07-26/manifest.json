@@ -59,7 +59,12 @@
       "INSIGHT",
       "CONSISTENCY"
     ],
-    "scale": "0 to 10"
+    "scale": "0 to 10",
+    "consistency": {
+      "rule": "Every cell in the study is judged by BOTH judges. Judging design is identical across all model tiers.",
+      "verified": "216 opus verdicts and 216 codex verdicts per model (3 seeds x 4 companies x 18 modules), for all four models.",
+      "why_it_matters": "Cross-judging only some tiers would confound judge identity with model tier and make between-tier comparisons unsound. Deferring the second judge in time is a scheduling choice; skipping it for a tier is a design defect."
+    }
   },
   "drift_audit": {
     "harness": "scripts/study-drift.ts (proposition-app)",
@@ -178,6 +183,10 @@
     {
       "what": "aborted or superseded runs",
       "why": "defects, not evidence"
+    },
+    {
+      "what": "_stale_2way_backup directories (288 files)",
+      "why": "superseded 2-way verdicts predating the 4-way judging, retained locally as a backup. Removed after initial publication: they are discarded intermediate state, and a reader could mistake them for data. The analysis never read them, since the loader constructs exact verdict paths, which is why removal left the results byte-identical."
     }
   ],
   "cost_basis": "Est cost is the app's assembled prompt at provider list price with no caching, which is what a bring-your-own-key user actually pays. CLI harness cost fields are present in measurements.jsonl but are not the published basis.",
