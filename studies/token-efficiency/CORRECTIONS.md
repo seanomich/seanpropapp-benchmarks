@@ -6,6 +6,37 @@ and linked from the affected slice.
 
 ---
 
+## 2026-07-28: the study's own token cost was understated by roughly half
+
+**What was published.** The study page stated the experiment "consumed roughly 50 million
+tokens of generation and judging". That figure was written from recollection, not measured.
+
+**What the measurements say.** Summed from every `measurements.jsonl` in this corpus:
+
+| | Tokens in | Tokens out | Total |
+|---|--:|--:|--:|
+| Generation, 3,456 outputs across 4 models | 47,583,900 | 21,848,950 | **69,432,850** |
+| Judging, 1,728 calls (864 per judge, two judges) | ~20,420,000 | ~432,000 | **~20,850,000** |
+| **Total** | | | **~90,300,000** |
+
+Generation is exact and reproducible from the published rows. Judging is an estimate:
+judge calls are not instrumented, so per-call input is derived from the real byte sizes of
+the fixed foundation reference plus the four arm outputs a judge receives, at roughly four
+characters per token.
+
+**Why it matters.** The figure appears in the passage arguing that repeating this study per
+vendor is unaffordable, and therefore that ChatGPT tiers run uncompressed until measured.
+Understating it by half weakens the very argument it supports, and a reader checking the
+arithmetic against the published corpus would have found the discrepancy.
+
+**No finding changes.** This is a cost-of-experiment figure, not a result. Every effect
+estimate, interval and verdict in the study is unaffected.
+
+Corrected on the study page to ~90 million, with the generation and judging split shown so
+the number can be checked against this corpus rather than taken on trust.
+
+---
+
 ## 2026-07-27: the "compression is free" headline was too strong
 
 **What was published.** The study headline, and the `v1.0_2026-07-02` slice, stated that
